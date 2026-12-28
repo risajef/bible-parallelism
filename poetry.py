@@ -60,6 +60,7 @@ def add_book(data,code,title,count,book,root):
     # Nach Sichtung verworfene Treffer, u.a. Redeeinleitungen, reine
     # Erzählfolgen und Formeln ohne korrespondierende Glieder (MT).
     skip={
+        'Joel':'1.15 2.19 4.12', 'Nah':'1.14', 'Zeph':'1.7 2.5 2.7',
         'Jer':'1.2 1.7 3.1 4.16 5.15 6.17 7.2 7.11 7.13 7.30 11.7 11.16 15.4 16.14 16.15 18.3 18.10 19.3 19.9 21.13 22.1 23.2 23.7 25.29 31.34 33.14 48.35 50.25 51.61',
         'Eccl':'1.17 2.15 4.3 6.9 8.16',
         'Hab':'2.2',
@@ -89,7 +90,7 @@ def add_book(data,code,title,count,book,root):
         i,a,b=result
         A,B=words[:i],words[i:]
         links=align(A,B,'')
-        if code in ('Jer','Eccl','Hab'):
+        if code in ('Jer','Eccl','Hab','Joel','Nah','Zeph'):
             links=[p for p in links if p['art']!='Wiederholung' or p['a']['wort'][0]['strong'] not in ('H3068','H559','H3808','H408','H3541','H5002','H1696','H4100','H3651','H310','H1115','H1157','H3966')]
             if not links or (len(words)>19 and len(links)<2):continue
         t=rule(a,b,links)

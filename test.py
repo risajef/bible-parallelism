@@ -141,7 +141,8 @@ for r in L:
 print(len(L),sum('–' in r['mt'] for r in L),collections.Counter(r['sicherheit'] for r in L),collections.Counter(p['ebene'] for r in L for p in r['paare']),len(used))
 
 for code,title,count,chapters in [('Song','Hohelied',117,8),('Amos','Amos',146,9),('Hos','Hosea',197,14),('Mic','Micha',105,7),
-                                 ('Jer','Jeremia',1364,52),('Hab','Habakuk',56,3),('Eccl','Prediger',222,12)]:
+                                 ('Jer','Jeremia',1364,52),('Hab','Habakuk',56,3),('Eccl','Prediger',222,12),
+                                 ('Joel','Joel',73,3),('Nah','Nahum',47,3),('Zeph','Zephanja',53,3)]:
     verses=rows(title.lower()+'-verse')
     lookup={v['Elb1905']:v for v in verses}
     assert len(lookup)==len({v['MT'] for v in verses})==count
@@ -175,3 +176,8 @@ for n in range(2,9):
         assert any(p['art']=='Gegensatz' for p in r['paare'][:-1])
 for key,stelle in [('Jer.9.22','Jeremia 9,23'),('Eccl.5.1','Prediger 5,2'),('Eccl.6.12','Prediger 6,12')]:
     assert byref[key]['stelle']==stelle
+
+for key,stelle in [('Joel.3.1','Joel 2,28'),('Joel.4.10','Joel 3,10'),('Nah.2.1a','Nahum 1,15'),('Nah.2.10','Nahum 2,9'),('Zeph.3.14–17','Zephanja 3,14–17')]:
+    assert byref[key]['stelle']==stelle
+assert any(p['a']['wort'][0]['strong']=='H2472' and p['b']['wort'][0]['strong']=='H2384'
+           for p in byref['Joel.3.1']['paare'][:-1])

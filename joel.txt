@@ -1,0 +1,45 @@
+1.2|1:3:7|Höret~und nehmet~ Ist solches|k|Die Aufforderung zum Hören weitet sich von den Alten auf alle Bewohner aus.|1:4 hören/zu Ohren nehmen;3~6 Alte/Bewohner
+1.4a|1:4:8|Was der Nager~und was die Heuschrecke~; und was der Abfresser|k|Die Heuschrecke wechselt von der letzten zur zweiten Position der wiederkehrenden Folge. Was sie übrig lässt, wird erneut gefressen.|1=5 Rest/Rest;3=7 fressen/fressen;4=6 Heuschrecke/Heuschrecke;4~8 Heuschrecke/Abfresser
+1.4b|5:8:12|und was die Heuschrecke~und was der Abfresser|k|Der Abfresser wird aus dem zweiten Glied ins dritte übernommen. Der Vertilger schließt die Reihe.|8=10 Abfresser/Abfresser;7=11 fressen/fressen;8~12 Abfresser/Vertilger
+1.7|1:3:5|Sie hat~und meinen Feigenbaum~; sie|e|Der Schaden trifft zwei wichtige Nutzpflanzen. Das Verb des ersten Gliedes gilt für beide.|2~4 Weinstock/Feigenbaum
+1.10|1:2:4|Das Feld~es trauert~; denn|s|Im Bild des trauernden Bodens erhält die Verwüstung eine menschliche Stimme.|2:4 Feld/Erdboden;1~3 verwüstet sein/trauern
+1.12a|1:2:4|der Weinstock~und der Feigenbaum~; Granate|s|Beide Fruchtpflanzen zeigen den gleichen Verfall.|1~3 Weinstock/Feigenbaum;2:4 verdorren/verwelken
+1.12b|9:12:18|alle Bäume~ja, verdorrt|v|Die Freude der Menschen verdorrt wie die Bäume. Das Bild überträgt die Trockenheit auf das Innere.|10~15 Bäume/Freude;12=14 verdorren/verdorren
+1.13|1:3:6|Umgürtet~heulet~ Kommet|s|Die zweite Anrede beschreibt die Priester durch ihren Dienst.|2:4 wehklagen/heulen;3~5-6 Priester/Diener des Altars
+1.19|4:8:13|denn ein Feuer~und eine Flamme|s|Feuer und Flamme treffen Weiden und Bäume gleichermaßen.|5:9 Feuer/Flamme;6~10 verzehren/versengen;7~12 Auen/Bäume
+2.1|1:3:6|Stoßet~und blaset~ Beben|s|Zwei Alarmrufe gelten demselben Ort, der einmal beim Namen und einmal als heiliger Berg genannt wird.|1~4 stoßen/Lärm blasen;3~5-6 Zion/heiliger Berg
+2.3a|1:3:6|Vor ihm~und nach ihm~; vor ihm|e|Feuer und Flamme umgeben den Zug von beiden Seiten.|1!4 vor ihm/nach ihm;3:6 Feuer/Flamme
+2.3b|7:10:13|vor ihm ist~und nach ihm~, und auch|g|Der Durchzug verwandelt eine Landschaft wie Eden in eine Wüste.|7!12 Garten/Wüste;10!11 vor ihm/nach ihm
+2.7|7:9:12|und sie ziehen~und ihre Pfade|s|Die verneinte Abweichung bekräftigt den geordneten Marsch.|8:12 Weg/Pfad
+2.10a|1:3:5|Vor ihnen~erzittert~; Sonne|s|Erde und Himmel reagieren mit derselben Bewegung.|2:4 erbeben/erzittern;3~5 Erde/Himmel
+2.10b|6:8:11|Sonne und Mond~und die Sterne|s|Das Erlöschen des Lichts wird bei den Sternen als Zurückhalten des Glanzes ausgedrückt.|6-7~9 Sonne und Mond/Sterne;8~10-11 sich verfinstern/Glanz zurückhalten
+2.13|1:2:4|Und zerreißet~und nicht eure Kleider~, und kehret|g|Das gemeinsame Verb zerreißen stellt die innere Umkehr der sichtbaren Trauergeste gegenüber.|2~4 Herz/Kleider
+2.21|1:3:5|Fürchte~frohlocke~ Denn|g|An die Stelle der Furcht soll eine doppelt ausgesprochene Freude treten.|2!5 sich fürchten/sich freuen
+2.24|3|und die Kufen|k|Auf gefüllte Tennen folgen überfließende Kufen. Die Fülle wird im zweiten Bild gesteigert.|1~4 voll werden/überfließen;2~5 Tennen/Kufen;3~6-7 Getreide/Most und Öl
+2.28|13:15:18|eure Greise~eure Jünglinge|e|Zwei Altersgruppen erfahren die Gabe des Geistes in Traum und Vision.|13~16 Greise/Jünglinge;14~17 Träume/Gesichte;15~18 träumen/sehen
+2.28-29|e|Die wiederholte Ausgießung des Geistes schließt ausdrücklich auch Knechte und Mägde ein.|4=8 ausgießen/ausgießen;6=10 Geist/Geist;11~3 Söhne/Knechte;12~5 Töchter/Mägde
+2.31|1:3:5|die Sonne~und der Mond~, ehe|e|Das zweite Himmelszeichen setzt das Verb der Verwandlung voraus.|1~4 Sonne/Mond;3~5 Finsternis/Blut
+3.10|1:3:5|Schmiedet~und eure Winzermesser~; der Schwache|s|Beide Geräte werden zu Waffen. Die Richtung des Umschmiedens ist gegenüber Micha 4,3 umgekehrt.|2~4 Pflugmesser/Winzermesser;3~5 Schwerter/Speere
+3.15|3|und die Sterne|s|Wie in Joel 2,10 erläutert das zurückgehaltene Sternenlicht die Verfinsterung.|1-2~4 Sonne und Mond/Sterne;3~5-6 sich verfinstern/Glanz zurückhalten
+3.16a|1:3:6|Und Jehova brüllt~und läßt~, und Himmel|s|Das Brüllen wird als Erheben der Stimme beschrieben. Die Ortsnamen entsprechen einander.|2~4 Zion/Jerusalem;3~5-6 brüllen/Stimme erschallen lassen
+3.16b|10:12:15|Und Jehova ist~und eine Feste|s|Das Bild der Feste konkretisiert den Schutz für das Volk.|11:13 Zuflucht/Feste;12~15 Volk/Israel
+3.18|4:6:9|da werden die Berge~und die Hügel~, und alle|s|Zwei Landschaftsformen und zwei Getränke veranschaulichen den Überfluss.|5:7 Berge/Hügel;6~9 Most/Milch;4~8 triefen/fließen
+3.19|1:3:7|Ägypten~und Edom~ wegen der|s|Die Wiederholung der Verödung verbindet die beiden Länder.|1~4 Ägypten/Edom;2=6 Einöde/öde
+3.20|3|und Jerusalem|s|Die Abfolge der Generationen umschreibt die Dauer der Besiedlung.|1~4 Juda/Jerusalem;2~5-6 ewiglich/von Geschlecht zu Geschlecht
+1.3|1:3:5|Erzählet~und eure Kinder~, und ihre Kinder|k|Die Empfänger werden selbst zu Erzählern für die nächste Generation.|2=4 Kinder/Kinder
+1.5|1:3:7|Wachet~Und heulet~, über den Most|s|Das Heulen verstärkt die Aufforderung zum Weinen. Die Angeredeten werden über das Weintrinken beschrieben.|2~6-7 Trunkene/Weinsäufer;3:4 weinen/heulen
+1.6|9:11:14|ihre Zähne~und sie hat|s|Zähne und Gebiss greifen das Bild der beiden Raubtiere auf.|9:12 Zähne/Gebiß;11~13 Löwe/Löwin
+1.14|1:2:4|Heiliget~rufet~; versammelt|e|Die Ausrufung der Versammlung macht das Fasten zum gemeinschaftlichen Ereignis.|1~3 heiligen/ausrufen;2~4 Fasten/Festversammlung
+1.16|5|Freude und Frohlocken|e|Das Wegnehmen gilt sowohl der Nahrung als auch der Freude beim Gottesdienst.|4~8-9 Speise/Freude und Frohlocken
+1.18|4:10:14|Die Rinderherden~auch die Kleinviehherden|e|Der Weidemangel betrifft beide Herdentiere. Im Hebräischen wird das Wort Herden wiederholt.|5=12 Herden/Herden;6~13 Rinder/Kleinvieh
+2.4|3|und wie Reitpferde|e|Der erste Vergleich gilt der Gestalt, der zweite dem Lauf.|2~4 Rosse/Reitpferde
+2.9|1:2:4|Sie laufen~rennen auf~, steigen|e|Die Bewegung in der Stadt setzt sich auf der Mauer fort.|2:4 laufen/rennen;1~3 Stadt/Mauer
+2.15|4:5:7|heiliget~rufet|e|Die beiden Aufrufe wiederholen die Verbindung von Fasten und Versammlung aus Joel 1,14.|4~6 heiligen/ausrufen;5~7 Fasten/Festversammlung
+2.16|11:13:15|der Bräutigam~und die Braut|s|Für beide Brautleute gilt derselbe Ruf, den privaten Raum zu verlassen.|12~14 Bräutigam/Braut;13:15 Kammer/Gemach
+2.21-22|w|Der Zuspruch an die Erde gilt auch den Tieren, deren Nahrung wieder wächst.|2=2 sich fürchten/sich fürchten;3~3 Erde/Tiere
+2.22|9:12:16|denn der Baum~der Feigenbaum|p|Die zweite Zeile benennt zwei konkrete Fruchtpflanzen und erläutert das Tragen als Geben.|10~13 Baum/Feigenbaum;11~15 tragen/geben;12~16 Frucht/Ertrag
+2.23|7:12:18|Denn er gibt~und er läßt|p|Die Wiederholung des Frühregens wird durch den Spätregen ergänzt.|8~13 geben/herabkommen lassen;11=16 Frühregen/Frühregen
+3.9|6:7:12|erwecket~es sollen|e|Die zweite Aussage beschreibt die Bewegung der aufgerufenen Kämpfer.|7~11-12 Helden/Kriegsmänner
+3.13|1:5:12|Leget~kommet~ Denn groß|s|Die reife Ernte und die volle Kelter geben jeweils den Anlass zum Handeln.|5~10 Ernte/Kelter;4~9 reif sein/voll sein
+3.14|4|denn nahe|b|Die wiederholte Ortsangabe verbindet den Menschenauflauf mit der Nähe des Tages Jehovas.|3=9 Tal/Tal;4=10 Entscheidung/Entscheidung
+3.17|6:9:12|der auf Zion~Und Jerusalem~, und Fremde|e|Die Heiligkeit des Berges wird auf die Stadt übertragen.|7~11 Zion/Jerusalem;9=12 heilig/heilig

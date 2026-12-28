@@ -1,0 +1,38 @@
+1.2-3|p|Die Wiederholung des Wegraffens entfaltet das einleitende „alles“ in einer Reihe von Lebewesen.|2:1 wegraffen/wegraffen;6=17 Erdboden/Erdboden
+1.3|1:3:8|ich werde Menschen~ich werde wegraffen~, und die Ärgernisse|e|Auf die Lebewesen des Landes folgen Tiere des Himmels und des Meeres.|1=4 wegraffen/wegraffen
+1.10|6:9:12|wird ein Geschrei~und ein Geheul~, und lautes|s|Die Klage erfasst nacheinander verschiedene Teile der Stadt.|7:10 Geschrei/Geheul;8-9~12 Fischtor/Unterstadt
+1.13a|1:3:5|Und ihr Vermögen~und ihre Häuser~; und sie|e|Dem Verlust des Besitzes entspricht die Verwüstung der Häuser.|2~4 Vermögen/Häuser;3~5 Raub/Wüste
+1.13b|6:9:15|und sie werden Häuser~und Weinberge|s|Die Erbauer können nicht wohnen, die Pflanzer nicht trinken. Beide verlieren den Ertrag ihrer Arbeit.|6~10 bauen/pflanzen;7~11 Häuser/Weinberge;9~13 wohnen/trinken
+1.14|1:4:7|Nahe ist~er ist nahe~ Horch|k|Die wiederholte Nähe erhält durch die Eile des Tages zusätzliche Dringlichkeit.|1=5 nahe/nahe
+1.15a|5:7:10|ein Tag der Drangsal~ein Tag des Verwüstens~, ein Tag der Finsternis|k|Zur persönlichen Bedrängnis tritt das Bild der Zerstörung.|5=8 Tag/Tag;6~9 Drangsal/Verwüsten
+1.15b|11:13:16|ein Tag der Finsternis~ein Tag des Gewölks|s|Die Wolken geben der zuvor genannten Dunkelheit eine konkrete Gestalt.|11=14 Tag/Tag;12~15 Finsternis/Gewölk;13:16 Dunkelheit/Wolkendunkel
+1.15-16|e|Die wiederkehrende Tagesformel verbindet das Dunkel mit den hörbaren Zeichen des Angriffs.|14=1 Tag/Tag
+1.16|4:6:9|wider die festen~und wider|p|Die hohen Zinnen stehen für die Befestigung der Städte.|5~8 Städte/Zinnen;6~9 fest/hoch
+1.17|8:10:12|und ihr Blut~und ihr Fleisch|s|Beide Vergleiche beschreiben die Erniedrigung der Getöteten.|9~11 Blut/Fleisch;10~12 Staub/Kot
+2.3|10:11:13|suchet Gerechtigkeit~suchet Demut~; vielleicht|e|Die beiden Aufforderungen konkretisieren das Suchen Jehovas durch eine Handlung und eine Haltung.|10=12 suchen/suchen;11~13 Gerechtigkeit/Demut
+2.4a|1:4:6|Denn Gasa~und Askalon~; Asdod|s|Verlassenheit und Verödung beschreiben das Geschick der beiden Städte.|2~5 Gasa/Askalon;3~6 verlassen/Wüste
+2.4b|7:9:11|Asdod~und Ekron|s|Der Vertreibung entspricht das Bild des Entwurzelns.|7~10 Asdod/Ekron;9~11 vertreiben/entwurzeln
+2.9a|9:12:15|soll Moab~und die Kinder Ammon~, ein Besitztum|v|Für jedes Nachbarvolk wird eine der beiden untergegangenen Städte zum Vergleich herangezogen.|10~14 Moab/Ammon;11~15 Sodom/Gomorra
+2.9b|23:25:28|Der Überrest~und das Überbleibsel|s|Für die Überlebenden und ihre Gemeinschaft stehen jeweils zwei verschiedene hebräische Ausdrücke.|23:26 Überrest/Überbleibsel;24:27 Volk/Nation;25~28 berauben/beerben
+2.13|5:7:13|und wird Assyrien~und Ninive|p|Das zweite Glied beschreibt die Vernichtung des Reiches am Beispiel seiner Hauptstadt.|7~10 Assyrien/Ninive;5~8,11 vernichten/zur Wüste machen
+3.2a|1:3:6|Sie hat~keine Zucht~; auf Jehova|s|Das fehlende Hören zeigt sich darin, dass die Stadt keine Zurechtweisung annimmt.|2~5 hören/annehmen;3~6 Stimme/Zucht
+3.2b|7:9:13|auf Jehova~ihrem Gott|s|Das Bild der fehlenden Annäherung beschreibt den Mangel an Vertrauen.|7~11 Jehova/Gott;9~13 vertrauen/sich nahen
+3.3|4|ihre Richter|s|Fürsten und Richter werden als Raubtiere dargestellt. Der zweite Vergleich entfaltet das Bild der Gier.|1~5 Fürsten/Richter;3~6 Löwen/Wölfe
+3.4|5:7:9|ihre Priester~tun dem Gesetze|s|Die Priester verletzen sowohl das Heiligtum als auch die Weisung.|6~8 entweihen/Gewalt antun;7~9 Heiligtum/Gesetz
+3.3-4|e|Auf die politischen und richterlichen Amtsträger folgen die religiösen. Die Anklage erfasst vier Gruppen.|1~1 Fürsten/Propheten;5~5 Richter/Priester
+3.9|8:11:14|damit sie alle~und ihm|e|Dem gemeinsamen Anrufen entspricht der einmütige Dienst.|8~12 anrufen/dienen
+3.13a|1:5:8|Der Überrest~und keine Lüge~, und in ihrem|e|Der Verzicht auf Unrecht umfasst Handeln und Reden.|4~7 tun/reden;5~8 Unrecht/Lüge
+3.13b|6:8:13|und keine Lüge~und in ihrem~; denn|s|Die Zunge des Truges greift die verneinte Lüge in einem Körperbild auf.|8:13 Lüge/Trug
+3.14|1:3:5|Jubele~jauchze~ Freue|s|Die angeredete Gemeinschaft erhält zwei Namen und zwei Aufforderungen zum Jubel.|1:4 jubeln/jauchzen;3~5 Zion/Israel
+3.15|1:3:5|Jehova hat~deinen Feind~; der König|s|Die Befreiung von den Gerichten wird durch das Entfernen des Feindes anschaulich.|1:4 wegnehmen/wegfegen;3~5 Gerichte/Feind
+3.16|6|Zion, laß|s|Die Aufforderung gegen die Furcht wird im Bild der nicht erschlaffenden Hände konkret.|4~7 Jerusalem/Zion;6~9 sich fürchten/erschlaffen
+3.14-17|e|Erst wird Jerusalem zum Jubel aufgerufen, dann jubelt Gott über die Stadt. Verwandte hebräische Wörter für Freude verbinden die beiden Rollen.|1~13 jubeln/Jubel;6~8 sich freuen/Wonne;7~11 frohlocken/frohlocken
+3.19|8:10:12|und die Hinkenden~und die Vertriebenen~; und ich|e|Die Rettung erreicht die Gehbehinderten und führt die Vertriebenen zusammen.|8~12 retten/sammeln;10~11 Hinkende/Vertriebene
+1.5|9:10:12|welche dem Jehova~und bei ihrem König|g|Das wiederholte Schwören zeigt die geteilte Loyalität.|9=11 schwören/schwören;10~12 Jehova/König
+1.18|1:2:4|auch ihr Silber~auch ihr Gold~ wird sie|e|Die doppelte Einleitung verbindet die zwei Edelmetalle als Zeichen des Reichtums.|2~4 Silber/Gold
+2.2|7:13:20|ehe denn über euch komme die Glut~ehe denn über euch komme der Tag|w|In der wiederholten Warnung wechselt die Glut zum Tag des Zorns.|9=16 kommen/kommen;11~18 Glut/Tag;12=19 Zorn/Zorn
+2.8|1:3:6|Ich habe~und die Lästerungen~, womit|s|Beiden Nachbarvölkern wird dieselbe Art der Herabsetzung vorgeworfen.|2:4 Schmähung/Lästerungen;3~6 Moab/Ammon
+3.5|1:3:6|Jehova ist~er tut~; Morgen|s|Die Verneinung von Unrecht erklärt die positive Aussage über Gottes Gerechtigkeit.|2!6 gerecht/Unrecht
+3.6|5:8:14|ich habe ihre Straßen~ihre Städte|k|Die leeren Straßen weiten sich zum Bild gänzlich menschenleerer Städte aus.|5:9 verwüsten/verheeren;6~10 Straßen/Städte
+3.20|1:4:7|In jener Zeit~und zu der Zeit~; denn|s|Die wiederholte Zeitangabe verbindet die Rückführung mit der Sammlung.|1=5 Zeit/Zeit;3:6 herbeibringen/sammeln
+3.19-20|w|Der zweite Vers kehrt die Reihenfolge von Lob und Namen um und wiederholt das Versprechen der Sammlung.|12=6 sammeln/sammeln;14=12 Lob/Lob;15=11 Name/Name

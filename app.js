@@ -50,6 +50,9 @@ function suggest(all=false){
  $('options').hidden=false
 }
 const books=[
+ ['Joel','Joel',3,'73','joel|joe|jl'],
+ ['Nah','Nahum',3,'47','nahum|nah'],
+ ['Zeph','Zephanja',3,'53','zephanja|zefanja|zeph|zef'],
  ['Jer','Jeremia',52,'1.364','jeremia|jer'],
  ['Hab','Habakuk',3,'56','habakuk|hab'],
  ['Eccl','Prediger',12,'222','prediger|pred|kohelet|koh|eccl'],
@@ -194,7 +197,7 @@ $('query').onkeydown=e=>{
 $('lookup').onsubmit=e=>{e.preventDefault();if(!$('options').hidden&&options.length)choose(options[0])}
 $('filters').onchange=e=>{if(e.target.id==='book')chapters();limit=20;render()}
 $('passage').oninput=()=>{limit=20;render()}
-fetch('data/suche.json?v=propheten2').then(res=>res.json()).then(data=>{
+fetch('data/suche.json?v=propheten3').then(res=>res.json()).then(data=>{
  ;[names,rows]=data
  prepare();chapters()
  $('totals').innerHTML=books.map(([k,title,ch,v])=>{

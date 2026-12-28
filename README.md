@@ -13,7 +13,23 @@ Untersucht werden Parallelismen innerhalb von Versen und zwischen benachbarten V
 
 [Wörter auswählen](https://retoweber.info/bible-parallelism/#wort/H6666) · [Bibelstellen](https://retoweber.info/bible-parallelism/#verses) · [Arbeitsplan](https://retoweber.info/bible-parallelism/#plan)
 
-Die Startseite gruppiert 1.357 auswählbare Strong-Nummern aus zwölf Büchern nach ihren belegten Beziehungen. Deutsch ist voreingestellt. Hebräische Wortformen können eingeblendet werden. Die Formen stammen aus den Belegen und sind keine normalisierten Wörterbucheinträge. Die deutschen Stichwörter sind kontextabhängige Kurzglossen. Die Suche liest Zuordnungen in beiden Richtungen und zählt jede Belegstelle je Gruppe einmal. Die Kategorien unterscheiden sich nach Kontext. Eine Wortgruppe wird zusammen angezeigt und nicht in ungesicherte Einzelpaare aufgelöst. Eine reine grammatische Übereinstimmung, ein Zusatz ohne Gegenstück oder das Vorkommen im selben Fragment erzeugen keine Wortbeziehung.
+Die Startseite gruppiert 1.441 auswählbare Strong-Nummern aus fünfzehn Büchern nach ihren belegten Beziehungen. Deutsch ist voreingestellt. Hebräische Wortformen können eingeblendet werden. Die Formen stammen aus den Belegen und sind keine normalisierten Wörterbucheinträge. Die deutschen Stichwörter sind kontextabhängige Kurzglossen. Die Suche liest Zuordnungen in beiden Richtungen und zählt jede Belegstelle je Gruppe einmal. Die Kategorien unterscheiden sich nach Kontext. Eine Wortgruppe wird zusammen angezeigt und nicht in ungesicherte Einzelpaare aufgelöst. Eine reine grammatische Übereinstimmung, ein Zusatz ohne Gegenstück oder das Vorkommen im selben Fragment erzeugen keine Wortbeziehung.
+
+## Joel, Nahum und Zephanja
+
+| Buch | Verse erfasst | Verse mit Zuordnung | Einzelanalysen | Verspaare |
+|---|---:|---:|---:|---:|
+| [Joel](data/joel-verse.csv) | 73 | 39 | 43 | 2 |
+| [Nahum](data/nahum-verse.csv) | 47 | 27 | 33 | 0 |
+| [Zephanja](data/zephanja-verse.csv) | 53 | 29 | 33 | 5 |
+
+Die Auswahl umfasst 116 Kandidaten mit 210 Wortpaaren und 17 Beziehungen mit Wortgruppen. Alle sind in den drei Buchdateien einzeln beschrieben. Die Verzeichnisse enthalten auch Verse ohne Zuordnung. Weitere Parallelismen sind möglich, die Deutungen sind fachlich ungeprüft.
+
+Die Suche folgt der Elberfelder Zählung. Joel 2,28–32 entspricht MT 3,1–5, das deutsche Kapitel 3 dem hebräischen Kapitel 4. Nahum 1,15 entspricht MT 2,1 und Nahum 2,1–13 entspricht MT 2,2–14. Die Buchstaben a und b unterscheiden mehrere Analysen desselben Verses.
+
+* [Träume H2472](https://retoweber.info/bible-parallelism/#wort/H2472) stehen in Joel 2,28 neben Gesichten, also Visionen. In Joel 3,10 kehrt sich die Richtung des Umschmiedens aus Micha 4,3 um.
+* Nahum 2,10 stellt das zerfließende Herz und die wankenden Knie als körperliche Zeichen der Furcht nebeneinander.
+* In Zephanja 3,14 und 3,17 wechseln die Rollen. Zuerst soll die Stadt jubeln, dann jubelt Gott über sie.
 
 ## Jeremia, Habakuk und Prediger
 
@@ -94,7 +110,7 @@ Die Eingaben stehen in psalm-details.txt, psalm-paare.txt und psalm-lexikon.txt.
 
 ### Weitere Bücher
 
-Vorgesehen sind Joel, Nahum und Zephanja. Die Reihenfolge richtet sich nach dem erwarteten Ertrag aus dichterischen Passagen und der Vielfalt der Parallelformen. Die Liste beschreibt den Plan, es läuft kein automatischer Folgeauftrag.
+Vorgesehen sind Obadja, Jona und Sacharja. Die Reihenfolge richtet sich nach dem erwarteten Ertrag aus dichterischen Passagen und der Vielfalt der Parallelformen. Die Liste beschreibt den Plan, es läuft kein automatischer Folgeauftrag.
 
 ## Sprüche 1–31
 

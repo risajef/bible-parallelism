@@ -1,0 +1,33 @@
+1.2a|1:4:8|Ein eifernder~ein Rächer~; Jehova|w|Die erneute Verbindung des Gottesnamens mit dem Rächen führt zum Bild des Grimms.|3=5 rächend/Rächer;4=6 Jehova/Jehova
+1.2b|9:11:14|Jehova übt~und trägt|s|Das Nachtragen nimmt die Ankündigung der Rache mit einem zweiten Ausdruck für die Gegner auf.|11:14 Widersacher/Feinde;9~12 Rache üben/nachtragen
+1.4a|1:3:6|Er schilt~und alle Flüsse~; Basan|s|Die Austrocknung betrifft Meer und Flüsse gleichermaßen.|2~5 Meer/Flüsse;3:6 trockenlegen/versiegen lassen
+1.4b|7:9:12|Basan~und es verwelkt|w|Das wiederholte Welken verbindet die Landschaften mit der Blüte des Libanon.|7=12 verwelken/verwelken;9~11 Karmel/Libanon
+1.5|1:3:5|Vor ihm~und zerfließen~, und vor|k|Die Hügel zerfließen sogar, während die Berge erbeben.|1:4 Berge/Hügel;2~5 erbeben/zerfließen
+1.6|1:4:8|Wer kann~und wer~ Sein Grimm|s|Die zweite Frage verstärkt den Grimm durch das Bild der Glut.|3=5 wer/wer;4:6 bestehen/standhalten;2~7-8 Grimm/Glut des Zornes
+1.7|5|und er kennt|e|Das Bild der Feste wird durch die Menschen ergänzt, die dort Schutz suchen.|3~7 Feste/vertrauen
+1.8|5|und Finsternis|e|Flut und Finsternis sind zwei Bilder für die Bedrohung der Feinde.|1~8 Flut/Finsternis
+1.12|11:11:14|Und habe ich~ich werde|g|Die Verneinung desselben Verbs markiert das Ende der Bedrängnis.|11=13 niederbeugen/niederbeugen
+1.15a|5:5:7|der gute Botschaft~der Frieden~ Feiere|p|Die zweite Beschreibung des Boten benennt den Inhalt der guten Nachricht.|5~6 gute Botschaft bringen/verkündigen
+1.15b|8:10:12|Feiere~bezahle~ Denn der|e|Zwei Aufforderungen beschreiben die wieder mögliche Feier in Juda.|8~11 feiern/bezahlen;10~12 Feste/Gelübde
+2.1|9:10:13|stärke~befestige|s|Die körperliche Aufforderung zum Stärken der Lenden wird als Sammlung der Kraft wiederholt.|9:11 stärken/befestigen;10~12 Lenden/Kraft
+2.3|1:3:6|Die Schilde~die tapferen~, die Wagen|s|Die rote Farbe verbindet Schilde und Kleidung der Kämpfer.|2~4-5 Helden/tapfere Männer;3~6 gerötet/in Karmesin gekleidet
+2.4a|1:3:5|Die Wagen~sie rennen~, ihr Aussehen|s|Die Bewegung der Wagen greift von den Straßen auf die Plätze über.|1~5 Straßen/Plätze;2:4 rasen/rennen
+2.4b|6:7:9|ihr Aussehen~wie Blitze|k|Zu den leuchtenden Fackeln tritt die Geschwindigkeit der Blitze.|7~8 Fackeln/Blitze
+2.9|1:2:4|Raubet~raubet~ Denn|w|Der zweite Befehl tauscht nur das Edelmetall aus.|1=3 rauben/rauben;2~4 Silber/Gold
+2.10|4:5:7|Und das Herz~und die Knie~, und in|e|Die Angst wird an zwei körperlichen Reaktionen sichtbar.|4~7 Herz/Knie;5~6 zerfließen/wanken
+2.12a|1:4:6|Der Löwe~und erwürgte~, und er|e|Die Beute des Löwen dient den Jungen und den Löwinnen.|2~5 rauben/erwürgen;4~6 Junge/Löwinnen
+2.12b|7:9:11|und er füllte~und seine Wohnungen|s|Zwei Ausdrücke für Beute und zwei für die Unterkunft stehen in umgekehrter hebräischer Reihenfolge.|9:10 Höhlen/Wohnungen;8:11 Raub/Geraubtes
+3.2|6:7:9|und jagende~und aufspringende|e|Die Pferde und die Wagen werden jeweils mit einem Bewegungswort beschrieben.|6~8 Rosse/Wagen;7~9 jagen/aufspringen
+3.3|3:4:6|und flammendes~und blitzender~ Und Mengen|s|Die Lichtbilder verbinden zwei Waffen.|3~5 Flamme/Blitz;4~6 Schwert/Speer
+3.5|10:12:14|und die Nationen~und die Königreiche|s|Das Bild der Bloßstellung wird im zweiten Glied als Schande gedeutet.|11~13 Nationen/Königreiche;12~14 Blöße/Schande
+3.7|9:11:15|Wer wird~Woher soll|s|Beide Fragen lassen Ninive ohne Beistand zurück.|10~14 Beileid bezeigen/Tröster
+3.15a|1:3:5|Dort wird~wird das Schwert~, dich verzehren|s|Zwei Ursachen der Zerstörung werden durch verwandte Tätigkeiten verbunden.|2~4 verzehren/ausrotten;3~5 Feuer/Schwert
+3.15b|8:9:11|Vermehre~vermehre|w|Der identische Aufruf wechselt das Wort für das verglichene Insekt.|8=10 sich vermehren/sich vermehren;9~11 Jelek/Heuschrecken
+3.17|1:2:5|Deine Auserlesenen~und deine Kriegsobersten~, die sich|s|Die zweite Gruppe von Amtsträgern wird mit ganzen Schwärmen verglichen.|1~3 Auserlesene/Kriegsoberste;2~4-5 Heuschrecken/Heuschreckenschwärme
+3.18|1:4:6|Deine Hirten~deine Edlen~; dein Volk|s|Die reglosen Edlen erklären, wen das Bild der schlafenden Hirten meint.|1~5 schlafen/liegen;2~6 Hirten/Edle
+3.19|1:3:5|Keine Linderung~dein Schlag~ Alle,|k|Auf die fehlende Linderung folgt die Aussage über den tödlichen Ausgang.|3:5 Wunde/Schlag
+1.13|4|und deine Bande|s|Zwei Bilder der Befreiung verbinden das Joch mit den Fesseln.|2:6 zerbrechen/zerreißen;3~5 Joch/Bande
+2.2|5:6:8|die Herrlichkeit Jakobs~wie die Herrlichkeit~ wieder her|v|Die beiden Volksnamen stehen in der gleichen Verbindung mit dem Wort Herrlichkeit.|5=7 Herrlichkeit/Herrlichkeit;6~8 Jakob/Israel
+3.8|9:11:13|Das Meer~aus Meer|s|Bollwerk und Mauer schildern die schützende Wirkung des Wassers.|10:13 Bollwerk/Mauer;11=12 Meer/Meer
+3.10|12:15:19|und über ihre Vornehmen~und alle ihre Großen|e|Die beiden Gruppen von Würdenträgern erleben Losentscheid und Fesselung.|13:17 Vornehme/Große;15~19 Los/Ketten
+3.14|7:8:10|Tritt~stampfe~, stelle|s|Zwei Handgriffe bei der Ziegelherstellung verbinden Ton und Lehm.|8:10 Ton/Lehm;7~9 treten/stampfen
