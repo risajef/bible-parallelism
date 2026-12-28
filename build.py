@@ -40,4 +40,6 @@ for line in open('analyse.txt'):
   r['paare'].append(dict(a=L,b=R,art=name))
  D.append(r)
 from expand import expand
-expand(D,b[19],ET.fromstring(z.read(z.namelist()[0]+'wlc/Prov.xml')))
+expand(D,b[19],ET.fromstring(z.read(z.namelist()[0]+'wlc/Prov.xml')),b[18],ET.fromstring(z.read(z.namelist()[0]+'wlc/Ps.xml')))
+from wordindex import build
+build(D)

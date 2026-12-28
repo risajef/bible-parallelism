@@ -1,86 +1,60 @@
-<!doctype html><html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Parallelismen · Altes Testament</title>
-<style>
-body{background:#f7f5ef;color:#173c38;font:16px/1.5 system-ui;margin:0 auto;padding:4vw;max-width:960px}
-h1,h2,blockquote{font-family:Georgia,serif;font-weight:400;margin:10px 0}
-h1{font-size:clamp(36px,6vw,64px)}small,a{color:#526761}header{border-top:4px solid;padding-top:18px}
-nav{float:right}a{margin-left:10px}article{background:white;border:1px solid #dedfd7;border-radius:12px;padding:4%;margin:16px 0}
-input,select,button{font:inherit;border:1px solid #bfcfc7;background:white;color:inherit;border-radius:6px;padding:10px;max-width:100%;box-sizing:border-box}
-input{flex:1;min-width:180px}form{display:flex;gap:8px;flex-wrap:wrap;margin:24px 0 12px}
-button{padding:3px 6px;font-size:13px;background:#edf4ee;cursor:pointer}button:hover,.hit{background:#ffdfa6}
-.row{display:grid;grid-template-columns:1fr 26% 1fr;align-items:center;gap:4px;border-top:1px solid #eee;padding:12px 0;overflow-wrap:anywhere}
-.row div:last-child{text-align:right}.row small{text-align:center;color:#96511e}blockquote{font-size:21px;border-left:3px solid #cb945c;padding-left:14px}
-bdi{font-size:20px}p{margin:10px 0}footer{padding:20px 0}
-</style>
-<style>
-#status{font-size:1.06em;margin-bottom:6px}select{max-width:100%}label{display:flex;flex-direction:column;font-size:13px;color:#526761;gap:4px;flex:1 1 145px}label:first-child{flex:2 1 230px}input,select{font-size:16px;width:100%}form{align-items:flex-end}
-form button{padding:12px}summary{cursor:pointer;color:#376256;padding:10px 0}details{margin-top:6px}bdi{display:inline-block}mark{background:#ffe2ac}#more{font-size:16px;padding:10px 24px}blockquote div+div{margin-top:6px}
-</style>
-<header><nav><a href="data/parallelismen.json">JSON</a><a href="data/parallelismen.csv">CSV</a></nav>
-<small>ALTES TESTAMENT</small><h1>Parallelismen</h1>
-<div id="status">Lade Daten …</div>
-<small>Elberfelder 1905 · Hebräischer Text nach OSHB · KI-Analyse ohne fachliche Prüfung</small>
-<details><summary>Bearbeitungsstand und Leseschlüssel</summary>
-<p id="stats"></p>
-<p>Die Sicherheit bewertet das ganze Paar. Eine ähnliche Wortart ist nur ein grammatischer Hinweis. Auch ein Gegensatz zwischen zwei Satzteilen gilt nicht automatisch für alle darin enthaltenen Wörter. Die Glossen geben mögliche Bedeutungen im Kontext an.</p>
-<a href="data/verse.csv">Verzeichnis aller 915 Verse als CSV</a></details></header>
-<form onsubmit="return false">
-<label>Suche<input type="search" id="q" placeholder="H6662, Weisheit oder 15,1"></label>
-<label>Kapitel<select id="chap"><option value="">Alle Kapitel</option></select></label>
-<label>Ebene<select id="level"><option value="">Alle Ebenen</option><option value="lex">Wort / Wortgruppe</option><option>Fragment</option><option value="Form">Wortart</option></select></label>
-<label>Beziehung<select id="rel"><option value="">Alle Beziehungen</option></select></label>
-<label>Sicherheit<select id="confidence"><option value="">Alle Stufen</option><option value="plus">Hoch und mittel</option><option>hoch</option><option>mittel</option><option>niedrig</option></select></label>
-<label>Umfang<select id="span"><option value="">Alle Paare</option><option value="1">Versübergreifend</option><option value="0">Innerhalb eines Verses</option></select></label>
-<button type="reset">Zurücksetzen</button></form>
-Beispiele <button onclick="findCode('H6662')">H6662 · Gerechter</button> <button onclick="findCode('H8135')">H8135 · Hass</button>
-<p id="count" aria-live="polite"></p><main></main><button id="more" hidden>Weitere Treffer</button>
-<footer><small>MT bezeichnet die hebräische Verszählung. Psalmen 1 und 19 sind in Auswahl enthalten.</small><br>
-<a href="https://github.com/risajef/bible-parallelism">GitHub und Quellen</a> · OSHB, D. Owens & D. Troidl · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></footer>
-<script>
-const $=id=>document.getElementById(id)
-const q=$('q'),rel=$('rel'),chap=$('chap'),level=$('level'),spanFilter=$('span'),more=$('more')
-let data=[],limit=20
-function findCode(s){q.value=s;$('confidence').value=rel.value=level.value=chap.value=spanFilter.value='';resetResults();q.scrollIntoView({block:'center'})}
-const norm=s=>s.toLowerCase().replaceAll('ß','ss').replace(/[\u0591-\u05c7]/g,'')
-function resetResults(){limit=20;render()}
-function render(){
- const s=norm(q.value.trim()),code=/^h?0*(\d+)$/.exec(s),ref=/^(?:sprüche )?(\d+)[,:.]\s*(\d+)$/.exec(s)
- let n=0,html=''
- const match=w=>code&&w.strong==='H'+code[1]
- function part(u){return '<div>'+u.glosse+'<br>'+u.wort.map(w=>'<span style="white-space:nowrap"><bdi lang="he">'+w.he+'</bdi> '+(w.strong?'<button class="'+(match(w)?'hit':'')+'" onclick="findCode(this.textContent)">'+w.strong+'</button>':'')+'</span>').join(' ')+'</div>'}
- for(const r of data){
-  const [book,c,v]=r.mt.split('.')
-  const conf=$('confidence').value
-  if(conf&&(conf==='plus'?r.sicherheit==='niedrig':r.sicherheit!==conf))continue
-  if(chap.value&&chap.value!==book+'.'+c)continue
-  if(spanFilter.value&&Number(spanFilter.value)!==Number(v.includes('–')))continue
-  if(ref&&(book!=='Prov'||c!==ref[1]||!v.split('–').includes(ref[2])))continue
-  const pairs=r.paare.filter(p=>{
-    if(rel.value&&rel.value!==p.art)return false
-    if(level.value&&(level.value==='lex'?!['Wort','Wortgruppe'].includes(p.ebene):level.value!==p.ebene))return false
-    if(!s||ref)return true
-    const words=p.a.wort.concat(p.b.wort)
-    if(code)return words.some(match)
-    return norm([r.stelle,r.mt,p.a.glosse,p.b.glosse,...words.map(w=>w.he),...(!rel.value&&!level.value?[r.a,r.b]:[])].join(' ')).includes(s)
-  })
-  if(!pairs.length||++n>limit)continue
-  const row=p=>'<div class="row">'+part(p.a)+'<small>'+p.art+'<br>'+p.ebene+'</small>'+part(p.b)+'</div>'
-  const main=pairs.filter(p=>p.ebene!=='Fragment'),fr=pairs.filter(p=>p.ebene==='Fragment')
-  html+='<article><small>'+r.typ+' · Sicherheit '+r.sicherheit+' · '+r.methode+' · MT '+r.mt.replace('Prov.9.4–16','Prov.9.4 und 9.16')+'</small><h2>'+r.stelle.replace('9,4–16','9,4 und 9,16')+'</h2><blockquote><div>'+r.a+'</div><div>'+r.b+'</div></blockquote><p>'+r.grund+'</p>'+main.map(row).join('')+(fr.length&&main.length?'<details><summary>Beide Fragmente mit Strong-Nummern</summary>'+fr.map(row).join('')+'</details>':fr.map(row).join(''))+'</article>'
- }
- document.querySelector('main').innerHTML=html
- $('count').textContent=n+' Treffer · '+Math.min(n,limit)+' angezeigt'
- more.hidden=n<=limit
-}
-more.onclick=()=>{limit+=20;render()}
-fetch('data/parallelismen.json?v=31').then(r=>r.json()).then(d=>{
- data=d
- const prov=d.filter(r=>r.mt.startsWith('Prov.')),verses=new Set(prov.flatMap(r=>r.mt.split('.')[2].split('–').map(v=>r.mt.split('.')[1]+'.'+v)))
- $('status').textContent='Sprüche · 31 von 31 Kapiteln durchgesehen · '+prov.length+' Kandidaten'
- $('stats').textContent='Von 915 Versen sind '+verses.size+' mindestens einem Paar zugeordnet. '+prov.filter(r=>r.mt.includes('–')).length+' Paare verbinden verschiedene Verse. '+prov.filter(r=>r.methode==='Einzelanalyse').length+' Einträge haben eine Einzelanalyse. Die übrigen beruhen auf Gliederung, Wortlisten und ergänzenden Versvergleichen.'
- for(let i=1;i<=31;i++)chap.add(new Option('Sprüche '+i,'Prov.'+i))
- for(let i of [1,19])chap.add(new Option('Psalm '+i,'Ps.'+i))
- for(let x of [...new Set(d.flatMap(r=>r.paare.map(p=>p.art)))].sort())rel.add(new Option(x,x))
- document.forms[0].oninput=resetResults;document.forms[0].onreset=()=>setTimeout(resetResults);render()
-}).catch(e=>{$('status').textContent='Daten konnten nicht geladen werden.';console.error(e)})
-</script></html>
+<!doctype html>
+<html lang="de"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wortbeziehungen · Parallelismen im Alten Testament</title>
+<link rel="stylesheet" href="stil.css?v=150">
+</head><body>
+<header><div class="brand"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M3 6q7-1 13 4 6-5 13-4v19q-7-1-13 3-6-4-13-3zM16 10v18M7 12l5 1m-5 4 5 1m8-5 5-1m-5 6 5-1"/></svg>Parallelismen</div>
+<nav><button data-view="words">Wörter</button><button data-view="verses">Bibelstellen</button><button data-view="plan">Fortschritt</button></nav></header>
+<div id="loading" role="status">Wortverzeichnis wird geladen …</div>
+<main hidden>
+<section id="words">
+<div class="eyebrow">Sprüche und Psalmen</div>
+<h1>Wortbeziehungen</h1>
+<form id="lookup">
+<label for="query">Wort oder Strong-Nummer wählen</label>
+<div class="search"><span aria-hidden="true">⌕</span><input id="query" type="search" placeholder="z. B. Gerechtigkeit oder H6666" autocomplete="off" aria-controls="options"><button id="browse" type="button" aria-label="Wortverzeichnis öffnen">⌄</button></div>
+<div id="options" hidden></div></form>
+<div class="examples"><button data-code="H6666">Gerechtigkeit</button><button data-code="H2617">Güte</button><button data-code="H8135">Hass</button><button data-code="H3820">Herz</button></div>
+</section>
+<section id="verses" hidden>
+<div class="eyebrow">Elberfelder 1905</div><h1>Bibelstellen</h1>
+<label for="passage">Bibelstelle, Wort im Vers oder Strong-Nummer</label>
+<input type="search" id="passage" placeholder="Psalm 23,2 oder Sprüche 10,1">
+</section>
+<section id="filters">
+<label>Buch<select id="book"><option value="">Beide Bücher</option><option value="Ps">Psalmen</option><option value="Prov">Sprüche</option></select></label>
+<label>Beziehung<select id="rel"><option value="">Alle Arten</option></select></label>
+<details><summary>Filter</summary><div class="filters">
+<label>Kapitel<select id="chapter"></select></label>
+<label>Sicherheit des Paars<select id="conf"><option value="">Alle Stufen</option><option value="plus">Hoch und mittel</option><option>hoch</option><option>mittel</option><option>niedrig</option></select></label>
+<label>Umfang<select id="range"><option value="">Alle Paare</option><option value="1">Versübergreifend</option><option value="0">Innerhalb eines Verses</option></select></label>
+<label id="levelbox">Ebene<select id="level"><option value="">Alle Ebenen</option><option value="lex">Wörter und Wortgruppen</option><option>Fragment</option><option value="Form">Wortart</option></select></label>
+<button id="reset">Filter löschen</button></div></details>
+<label class="switch"><input type="checkbox" id="he"> Hebräisch anzeigen</label>
+</section>
+<section id="result" aria-live="polite"></section>
+<section id="plan" hidden>
+<div class="eyebrow">Altes Testament</div><h1>Bearbeitungsstand</h1>
+<div id="totals"></div>
+<h2>Reihenfolge der nächsten Bücher</h2>
+<p>Die Auswahl priorisiert längere poetische Abschnitte und häufige Parallelformen. Sie ist eine Arbeitsplanung. Die weiteren Bücher wurden noch nicht ausgezählt.</p>
+<ol>
+<li><b>Hiob</b> · Die Reden ab Kapitel 3 enthalten viele parallele Fragen, Bilder und Gegensätze.</li>
+<li><b>Jesaja</b> · Prophetische Dichtung, Trostworte und wiederholte Anreden, besonders ab Kapitel 40.</li>
+<li><b>Klagelieder</b> · Dicht gebaute Versgruppen und wiederkehrende Klageformen.</li>
+<li><b>Hohelied</b> · Paarige Bilder, Körperbeschreibungen und Wechselreden.</li>
+<li><b>Amos</b> · Wiederholte Gerichtsworte, Zahlenfolgen und rhetorische Fragen.</li>
+<li><b>Hosea</b> · Bildpaare und Kontraste von Untreue und Zuwendung.</li>
+<li><b>Micha</b> · Parallel formulierte Anklagen und Verheißungen.</li>
+<li><b>Jeremia</b> · Zunächst die poetischen Reden und persönlichen Klagen.</li>
+<li><b>Habakuk</b> · Weherufe und das Gebet in Kapitel 3.</li>
+<li><b>Prediger</b> · Gegensatzpaare und vergleichende Weisheitssprüche.</li>
+</ol>
+<h2>Daten und Methode</h2>
+<p>Die Wortansicht berücksichtigt ausdrücklich zugeordnete Wörter und Wortgruppen. Die Zuordnung gilt für die jeweilige Stelle. Gleichartige Satzteile und gleiche Wortarten allein belegen keine Bedeutungsverwandtschaft. Die deutschen Stichwörter sind kurze Orientierungshilfen. Die hebräischen Formen stammen aus den einzelnen Belegen.</p>
+<p>Die Sicherheit gilt für das ganze Paar. Automatische Vorschläge können auch einfache Satzfolgen enthalten. Alle Analysen sind fachlich ungeprüft.</p>
+<div class="examples"><a href="data/parallelismen.json">JSON</a><a href="data/parallelismen.csv">CSV</a><a href="data/psalmen-verse.csv">Psalmen · Verse</a><a href="data/verse.csv">Sprüche · Verse</a></div>
+</section></main>
+<footer>Elberfelder 1905 · OSHB, D. Owens und D. Troidl · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a><br>KI-Analyse ohne fachliche Prüfung · <a href="https://github.com/risajef/bible-parallelism">GitHub und Quellen</a></footer>
+<script src="app.js?v=150"></script></body></html>

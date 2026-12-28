@@ -1,0 +1,59 @@
+: 1471=Nation 5971=Volk 3816=Völkerschaft
+: 3478=Israel 3290=Jakob
+: 6726=Zion 3389=Jerusalem
+: 776=Erde 8398=Erdkreis
+: 8064=Himmel 7549=Ausdehnung 7834=Wolken
+: 3068=Jehova 430=Gott 410=Gott 136=Herr 5945=Höchster 3050=Jah
+: 1964=Tempel 4908=Wohnung 1004=Haus
+: 2022=Berg 1389=Hügel
+: 8179=Tor 6607=Eingang
+: 5104=Strom 4325=Wasser 3220=Meer
+: 7891=singen 2167=Psalmen_singen 1984=loben 3034=danken 7623=rühmen 7442=jubeln 7321=jauchzen 1288=preisen
+: 8416=Lob 7892=Lied 2172=Gesang 4210=Psalm
+: 8055=sich_freuen 1523=frohlocken 5937=jubeln 7442=jubeln 7797=sich_freuen
+: 8057=Freude 7440=Jubel 8342=Freude 2304=Jubel
+: 8085=hören 238=zu_Ohren_nehmen 7181=aufmerken
+: 7121=rufen 6817=schreien 7768=um_Hilfe_rufen 2199=schreien
+: 8605=Gebet 8467=Flehen 7775=Hilferuf 7440=Ruf 6963=Stimme
+: 5046=verkünden 5608=erzählen 1319=verkündigen
+: 3444=Rettung 3468=Heil 8668=Rettung
+: 5337=befreien 3467=retten 6403=entkommen_lassen 4422=erretten 1350=erlösen 6299=loskaufen
+: 4581=Zuflucht 4869=hohe_Feste 6697=Fels 5553=Fels 4686=Burg 4043=Schild 4582=Schutz
+: 982=vertrauen 2620=Zuflucht_suchen
+: 3176=harren 6960=warten 2442=harren
+: 5769=Ewigkeit 5703=immer 5331=Dauer
+: 2719=Schwert 7198=Bogen 2671=Pfeil
+: 341=Feind 6862=Bedränger
+: 7563=Gesetzloser 2400=Sünder
+: 6041=Elender 34=Bedürftiger 1800=Geringer 6035=Sanftmütiger
+: 5771=Ungerechtigkeit 6588=Übertretung 2403=Sünde
+: 2534=Grimm 639=Zorn 7110=Zorn 5678=Grimm
+: 571=Wahrheit 530=Treue
+: 2617=Güte 7356=Erbarmen
+: 8451=Gesetz 5715=Zeugnis 6490=Vorschriften 4687=Gebot 2706=Satzung 2708=Satzung 1697=Wort 565=Rede
+: 3925=lehren 3384=unterweisen
+: 5027=blicken 7200=sehen 2372=schauen
+: 3027=Hand 3225=Rechte 2220=Arm 3709=Handfläche
+: 3027=Hand 676=Finger
+: 7272=Fuß 6471=Schritt 838=Schritt 6806=Schritt
+: 3519=Herrlichkeit 1926=Pracht 1935=Majestät 8597=Schönheit
+: 5797=Stärke 1369=Macht 3581=Kraft
+: 3372=fürchten 6342=erschrecken
+: 7853=anfeinden
+: 6213=machen 6466=wirken 3335=bilden 1254=schaffen
+: 4639=Werk 6467=Tun 5950=Tat
+: 2142=gedenken 6485=achtgeben
+~ 2617=Güte 571=Wahrheit 530=Treue 6666=Gerechtigkeit 4941=Recht
+~ 8121=Sonne 3394=Mond
+~ 241=Ohr 5869=Auge
+~ 5315=Seele 1320=Fleisch 3820=Herz 3824=Herz
+~ 4467=Königreich 4428=König
+~ 1732=David 4899=Gesalbter
+~ 1288=segnen 1984=loben
+! 1242=Morgen | 6153=Abend 3915=Nacht
+! 3117=Tag 3119=tagsüber | 3915=Nacht
+! 216=Licht | 2822=Finsternis
+! 1058=weinen 1065=Weinen 1832=Tränen | 7440=Jubel 8057=Freude 7442=jubeln
+! 3381=hinabsteigen | 5927=hinaufsteigen
+! 7311=erheben | 8213=erniedrigen
+! 2232=säen | 7114=ernten

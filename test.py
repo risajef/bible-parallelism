@@ -30,3 +30,32 @@ for field in ['methode','sicherheit']:
     print(collections.Counter(r[field] for r in prov))
 print(collections.Counter(p['ebene'] for r in prov for p in r['paare']))
 print(len(prov),sum('–' in r['mt'] for r in prov),len(set(w['strong'] for r in prov for p in r['paare'] for s in 'ab' for w in p[s]['wort'] if w['strong'])))
+
+ps=rows('psalmen-verse')
+assert len(ps)==len({v['Elb1905'] for v in ps})==2461
+P=[r for r in data if r['mt'].startswith('Ps.')]
+assert set(range(1,151))=={int(r['mt'].split('.')[1]) for r in P}
+names,compact=json.loads(Path('data/suche.json').read_text())
+assert len(compact)==len(data)
+assert all(k==r['mt'] for k,r in zip((v['mt'] for v in compact),data))
+lookup={v['Elb1905']:v for v in ps}
+for r in P:
+    c,n,*end=map(int,re.findall(r'\d+',r['stelle']))
+    a=lookup[f'Psalm {c},{n}']
+    assert r['mt'] in a['Zuordnungen']
+    if end:
+        b=lookup[f'Psalm {c},{end[0]}']
+        assert r['mt'] in b['Zuordnungen'] and a['Elberfelder 1905'].endswith(r['a']) and b['Elberfelder 1905'].endswith(r['b'])
+    else:
+        assert a['Elberfelder 1905'].endswith(r['a']+' '+r['b']),r['mt']
+    for p in r['paare']:
+        if p['ebene'] in ('Wort','Wortgruppe'):
+            for s in 'ab':
+                assert all(w['strong'] in names for w in p[s]['wort'] if w['strong'])
+    fr=[p for p in r['paare'] if p['ebene']=='Fragment']
+    if fr:
+        for s in 'ab':
+            assert all(w in fr[0][s]['wort'] for p in r['paare'] for w in p[s]['wort'])
+assert {r['stelle']:r['mt'] for r in P}['Psalm 51,10']=='Ps.51.12'
+print(len(P),collections.Counter(r['sicherheit'] for r in P),collections.Counter(r['methode'] for r in P),len(names))
+print(collections.Counter(p['ebene'] for r in P for p in r['paare']))

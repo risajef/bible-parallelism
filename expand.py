@@ -4,7 +4,8 @@ from collections import Counter
 types=dict(s='Ähnlichkeit',p='Präzisierung',g='Gegensatz',e='Ergänzung',f='Folge',b='Begründung',v='Vergleich',k='Steigerung',n='Zahlenfolge')
 relations={'!':'Gegensatz',':':'Ähnlichkeit','~':'Entsprechung','=':'Wiederholung'}
 lex={}
-for line in open('wortfelder.txt'):
+def load_lex(path):
+ for line in open(path):
     typ,rest=line.strip().split(' ',1)
     groups=[{int(p.split('=')[0]):p.split('=')[1].replace('_',' ') for p in side.split()} for side in rest.split(' | ')]
     for x,a in groups[0].items():
@@ -12,6 +13,7 @@ for line in open('wortfelder.txt'):
             if x!=y:
                 lex.setdefault((x,y),(typ,a,b))
                 lex.setdefault((y,x),(typ,b,a))
+load_lex('wortfelder.txt')
 # Bei diesen Versen fehlt der Atnach oder die untersuchte Zäsur liegt an anderer Stelle.
 cuts={'1.21':3,'2.11':3,'3.15':3,'7.7':2,'8.13':4,'8.23':2,'8.33':3,'13.20':4,'16.19':5,'22.3':4,'22.25':3,'24.10':3,'28.8':4,'25.13':4,'20.12':4,'31.7':3,'1.22':5,'1.27':3,'4.5':2,'6.10':2,'6.13':2,'6.14':2,'6.17':2,'6.22':3,'6.23':3,'7.12':2,'8.16':4,'23.29':6,'23.35':3,'24.12':11,'24.31':4,'24.33':2,'30.14':3,'30.17':6,'30.19':7,'31.2':2,'31.12':2,'17.15':2}
 def code(w):
@@ -93,7 +95,7 @@ def structural(A,B,links):
         item['ebene']='Form'
         links.append(item)
 
-def expand(D,book,root):
+def expand(D,book,root,psbook,psroot):
     german={f"{c['chapter']}.{v['verse']}":v['text'].strip() for c in book['chapters'] for v in c['verses']}
     heb={}
     for v in root.iterfind('.//{*}verse'):
@@ -152,6 +154,8 @@ def expand(D,book,root):
             key,*tail=r['mt'][5:].split('–')
             index[key].append(r['mt'])
             if tail:index[key.split('.')[0]+'.'+tail[0]].append(r['mt'])
+    from psalms import add_psalms
+    add_psalms(D,psbook,psroot)
     assert len(D)==len(set(r['mt'] for r in D))
     D.sort(key=lambda r:(r['mt'].startswith('Ps'),*map(int,re.findall(r'\d+',r['mt']))))
     with open('data/verse.csv','w',encoding='utf-8-sig',newline='') as f:
