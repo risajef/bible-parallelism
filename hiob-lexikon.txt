@@ -1,0 +1,30 @@
+: 410=Gott 433=Gott 7706=Allmächtiger 430=Gott 3068=Jehova
+: 120=Mensch 376=Mann 1397=Mann 582=Mensch
+: 4405=Wort 1697=Wort 561=Rede 565=Ausspruch
+: 5397=Odem 7307=Geist
+~ 1320=Fleisch 6106=Gebein 5785=Haut
+: 4194=Tod 6757=Todesschatten 7585=Totenreich 7845=Grube
+: 2822=Finsternis 6757=Todesschatten 652=Dunkel
+: 216=Licht 5216=Leuchte 5051=Glanz
+: 5645=Wolke 6051=Wolke 7834=Wolken 6205=Wolkendunkel
+: 4941=Recht 6664=Gerechtigkeit 6666=Gerechtigkeit 8537=Unsträflichkeit
+: 2451=Weisheit 998=Verstand 8394=Verständnis 7922=Einsicht
+~ 6041=Elender 34=Bedürftiger 3490=Waise 490=Witwe
+: 7563=Gesetzloser 2611=Ruchloser
+: 3117=Tag 8141=Jahr
+: 5999=Mühsal 205=Unheil 6869=Bedrängnis 4341=Schmerz
+: 7358=Mutterleib 990=Schoß
+: 4191=sterben 1478=verscheiden
+: 3045=wissen 995=verstehen
+: 6030=antworten 559=sagen 1696=reden
+~ 241=Ohr 2441=Gaumen
+~ 241=Ohr 5869=Auge
+~ 5869=Auge 7272=Fuß
+~ 8064=Himmel 776=Erde
+~ 8121=Sonne 3394=Mond 3556=Stern
+~ 3220=Meer 8415=Tiefe
+~ 6499=Stier 6510=Kuh
+! 3117=Tag | 3915=Nacht
+! 2896=gut | 7451=böse
+! 5414=geben | 3947=nehmen
+! 7311=erhöhen | 8213=erniedrigen

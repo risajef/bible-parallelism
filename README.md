@@ -13,7 +13,17 @@ Untersucht werden Parallelismen innerhalb von Versen und zwischen benachbarten V
 
 [Wörter auswählen](https://retoweber.info/bible-parallelism/#wort/H6666) · [Bibelstellen](https://retoweber.info/bible-parallelism/#verses) · [Arbeitsplan](https://retoweber.info/bible-parallelism/#plan)
 
-Die Startseite gruppiert 630 auswählbare Strong-Nummern aus beiden Büchern nach ihren belegten Beziehungen. Deutsch ist voreingestellt. Hebräische Wortformen können eingeblendet werden. Die Formen stammen aus den Belegen und sind keine normalisierten Wörterbucheinträge. Die deutschen Stichwörter sind kontextabhängige Kurzglossen. Die Suche liest Zuordnungen in beiden Richtungen und zählt jede Belegstelle je Gruppe einmal. Die Kategorien unterscheiden sich nach Kontext. Eine Wortgruppe wird zusammen angezeigt und nicht in ungesicherte Einzelpaare aufgelöst. Eine reine grammatische Übereinstimmung, ein Zusatz ohne Gegenstück oder das Vorkommen im selben Fragment erzeugen keine Wortbeziehung.
+Die Startseite gruppiert 764 auswählbare Strong-Nummern aus drei Büchern nach ihren belegten Beziehungen. Deutsch ist voreingestellt. Hebräische Wortformen können eingeblendet werden. Die Formen stammen aus den Belegen und sind keine normalisierten Wörterbucheinträge. Die deutschen Stichwörter sind kontextabhängige Kurzglossen. Die Suche liest Zuordnungen in beiden Richtungen und zählt jede Belegstelle je Gruppe einmal. Die Kategorien unterscheiden sich nach Kontext. Eine Wortgruppe wird zusammen angezeigt und nicht in ungesicherte Einzelpaare aufgelöst. Eine reine grammatische Übereinstimmung, ein Zusatz ohne Gegenstück oder das Vorkommen im selben Fragment erzeugen keine Wortbeziehung.
+
+## Hiob 1–42
+
+[Versverzeichnis](data/hiob-verse.csv) · [Allmächtiger H7706](https://retoweber.info/bible-parallelism/#wort/H7706)
+
+Alle 1.070 Verse sind im Verzeichnis erfasst. 837 Verse gehören zu mindestens einem der 854 Kandidaten. 75 Einzelanalysen, 21 Verspaare und 758 regelgestützte Vorschläge ergeben den ersten Durchgang. Die Sicherheit ist 75-mal hoch, 225-mal mittel und 554-mal niedrig. Auf Wortebene gibt es 403 Zuordnungen und 31 Beziehungen zwischen Wortgruppen. Die Erzählabschnitte in Kapitel 1–2 und ab 42,7 sind von der automatischen Paarbildung ausgenommen. Einzelne Aussagen der Figuren sind gesondert analysiert.
+
+Die Suche und die Kapitelfilter folgen der Elberfelder Datei. Hiob 41,1–8 entspricht in der OSHB Hiob 40,25–32. Die deutschen Verse 41,9–34 entsprechen 41,1–26. Abweichende Klammerangaben der GetBible-Datei werden im Text ausgeblendet. In 36,27–28 und 38,6–7 liegen Versgrenzen innerhalb des jeweils anderen Verses. Das Verzeichnis kennzeichnet die Teilverse. Bei 21,23 und 21,25 werden die beiden Endpunkte verglichen.
+
+Die Dateien hiob-details.txt und hiob-paare.txt enthalten die Einzelanalysen und versübergreifenden Bezüge. hiob-lexikon.txt ergänzt die Wortlisten für Hiob. Die automatische Gliederung nutzt dieselben hebräischen Akzente und deutschen Satzgrenzen wie bei den Psalmen. Gleichartige Wortformen, Bildsprache und rhetorische Fragen erfordern eine weitere fachliche Prüfung.
 
 ## Psalmen 1–150
 
@@ -25,7 +35,7 @@ Die Eingaben stehen in psalm-details.txt, psalm-paare.txt und psalm-lexikon.txt.
 
 ### Weitere Bücher
 
-Vorgesehen sind Hiob, Jesaja, Klagelieder, Hohelied, Amos, Hosea, Micha, Jeremia, Habakuk und Prediger. Die Reihenfolge richtet sich nach dem erwarteten Ertrag aus dichterischen Passagen und der Vielfalt der Parallelformen. Die Liste beschreibt den Plan, es läuft kein automatischer Folgeauftrag.
+Vorgesehen sind Jesaja, Klagelieder, Hohelied, Amos, Hosea, Micha, Jeremia, Habakuk und Prediger. Die Reihenfolge richtet sich nach dem erwarteten Ertrag aus dichterischen Passagen und der Vielfalt der Parallelformen. Die Liste beschreibt den Plan, es läuft kein automatischer Folgeauftrag.
 
 ## Sprüche 1–31
 

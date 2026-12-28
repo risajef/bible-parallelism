@@ -59,3 +59,31 @@ for r in P:
 assert {r['stelle']:r['mt'] for r in P}['Psalm 51,10']=='Ps.51.12'
 print(len(P),collections.Counter(r['sicherheit'] for r in P),collections.Counter(r['methode'] for r in P),len(names))
 print(collections.Counter(p['ebene'] for r in P for p in r['paare']))
+
+job=rows('hiob-verse')
+assert len(job)==len({v['Elb1905'] for v in job})==1070
+J=[r for r in data if r['mt'].startswith('Job.')]
+assert {int(r['stelle'].split(',')[0][5:]) for r in J if r['methode']=='Einzelanalyse'}==set(range(1,43))
+lookup={v['Elb1905']:v for v in job}
+assert lookup['Hiob 41,1']['MT']=='Job.40.25'
+assert lookup['Hiob 41,9']['MT']=='Job.41.1'
+for r in J:
+    c,n,*end=map(int,re.findall(r'\d+',r['stelle']))
+    v=lookup[f'Hiob {c},{n}']
+    assert r['mt'] in v['Zuordnungen']
+    text=v['Elberfelder 1905']
+    if end:
+        v=lookup[f'Hiob {c},{end[0]}']
+        assert r['mt'] in v['Zuordnungen']
+        text+=' '+v['Elberfelder 1905']
+    assert r['a']+' '+r['b'] in text,r['mt']
+    main=r['paare'][-1]
+    assert main['ebene']=='Fragment'
+    for p in r['paare'][:-1]:
+        for s in 'ab':
+            assert all(w in main[s]['wort'] for w in p[s]['wort']),r['mt']
+            if p['ebene']!='Form':assert all(w['strong'] in names for w in p[s]['wort'] if w['strong'])
+        if p['art']=='Wiederholung':
+            assert [w['strong'] for w in p['a']['wort']]==[w['strong'] for w in p['b']['wort']]
+used={k for r in compact for _,level,a,b in r['pairs'] if level in ['Wort','Wortgruppe'] and all(any(w[0] for w in u[1]) for u in [a,b]) for u in [a,b] for k,f in u[1] if k}
+print(len(J),collections.Counter(p['ebene'] for r in J for p in r['paare']),len(used))

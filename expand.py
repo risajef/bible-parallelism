@@ -95,7 +95,7 @@ def structural(A,B,links):
         item['ebene']='Form'
         links.append(item)
 
-def expand(D,book,root,psbook,psroot):
+def expand(D,book,root,psbook,psroot,jobbook,jobroot):
     german={f"{c['chapter']}.{v['verse']}":v['text'].strip() for c in book['chapters'] for v in c['verses']}
     heb={}
     for v in root.iterfind('.//{*}verse'):
@@ -156,6 +156,8 @@ def expand(D,book,root,psbook,psroot):
             if tail:index[key.split('.')[0]+'.'+tail[0]].append(r['mt'])
     from psalms import add_psalms
     add_psalms(D,psbook,psroot)
+    from hiob import add_job
+    add_job(D,jobbook,jobroot)
     assert len(D)==len(set(r['mt'] for r in D))
     D.sort(key=lambda r:(r['mt'].startswith('Ps'),*map(int,re.findall(r'\d+',r['mt']))))
     with open('data/verse.csv','w',encoding='utf-8-sig',newline='') as f:

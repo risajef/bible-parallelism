@@ -1,0 +1,75 @@
+1.21|10|und Jehova hat genommen|g|Der Gottesname bleibt derselbe, während die Verben die entgegengesetzten Erfahrungen von Gabe und Verlust benennen.|9=11 Jehova/Jehova;10!12 gegeben/genommen
+2.10|12|und das Böse|g|Hiob stellt dem angenommenen Guten das Böse gegenüber. Die Wiederholung von „annehmen“ macht die Frage nach der eigenen Haltung hörbar.|9!14 Gute/Böse;10=16 annehmen/annehmen
+3.3|4|und die Nacht|e|Hiobs Wunsch reicht von der Geburt zurück bis zur Empfängnis. Tag und Nacht umspannen beide Anfänge.|2!5 Tag/Nacht;3~7 geboren/empfangen
+3.11|4|kam aus|s|Die zweite Frage formuliert den ersehnten Tod bei der Geburt mit zwei verwandten Ausdrücken neu.|3:5 Mutterleib/Schoß;4:7 starb/verschied
+4.8|4|und Mühsal|e|Das Bild der Feldarbeit verbindet Unheil und Mühsal. Die Ernte schließt die Folge aus Pflügen und Säen ab.|3~5 pflügen/säen;4~6 Unheil/Mühsal
+5.9|4|Wunder|s|Was sich der Erforschung entzieht, lässt sich auch nicht zählen. Zwei Grenzen menschlicher Erkenntnis beschreiben die Werke Gottes.|2~5 Großes/Wunder;3-4~7-8 Unerforschliches/Unzahl
+6.2|4|und man|s|Hiob denkt sich seinen Kummer als Gewicht. Die zweite Zeile nennt das Instrument der Messung.|2-3~6-7 gewogen/auf die Waagschale legen;4~5 Gram/Mißgeschick
+7.6|4|und schwinden|e|Die Geschwindigkeit des Weberschiffchens führt zum Bild der schwindenden Lebenszeit. Die zweite Hälfte benennt den Verlust der Hoffnung.|2~5 gleiten schneller/schwinden
+8.3|3|oder wird|s|Bildad stellt dieselbe Frage zweimal. Beim zweiten Mal wechseln Gottesbezeichnung und Rechtsbegriff, während das Verb erhalten bleibt.|1~5 Gott/Allmächtiger;2=6 beugen/beugen;3:7 Recht/Gerechtigkeit
+9.8|3|und einherschreitet|e|Himmel und Meer bilden die beiden Schauplätze göttlicher Macht. Ausspannen und Schreiten beschreiben unterschiedliche Tätigkeiten.|1~4 ausspannt/einherschreitet;2~7 Himmel/Meer
+10.8|5|und du verschlingst|g|Hiob hält seinem Schöpfer vor, dass derselbe, der ihn geformt hat, ihn nun vernichtet.|2-3!6 gebildet und gestaltet/verschlingst
+11.7|3|oder das Wesen|s|Zophar wiederholt die Frage nach der Grenze menschlichen Erkennens. Dasselbe hebräische Verb erscheint im Deutschen in zwei Übersetzungen.|1~6 Tiefe/Wesen;2~7 Gott/Allmächtiger;3=8 erreichen/ergründen
+12.7|5|und das Gevögel|s|Vieh und Vögel erhalten dieselbe Aufgabe als Lehrer des Menschen.|4~6-7 Vieh/Gevögel des Himmels;5:8 lehren/kundtun
+12.11|4|wie der Gaumen|v|Das Schmecken von Speise veranschaulicht die Prüfung gehörter Worte.|2~5 Ohr/Gaumen;3~6 Worte/Speise;4~7 prüfen/kosten
+12.13|3|sein ist|e|Beide Zeilen schreiben Gott Fähigkeiten zu. Die zweite ergänzt Weisheit und Macht durch Rat und Einsicht.|2:6 Weisheit/Einsicht;3~5 Macht/Rat
+13.1|4|mein Ohr|e|Hiob beruft sich auf zwei Sinne und fügt dem Hören das Verstehen hinzu.|3~5 gesehen/gehört;4~6 Auge/Ohr
+14.2|3|und er flieht|s|Blume und Schatten veranschaulichen die Kürze des Lebens. Dem Verwelken entspricht der fehlende Bestand.|1~5 Blume/Schatten;3~6-7 verwelkt/hat keinen Bestand
+15.14|4|und der vom|s|Eliphas beschreibt den Menschen im zweiten Glied durch seine Geburt und verbindet Reinheit mit Gerechtigkeit.|2~7-8 Mensch/vom Weibe Geborener;4~6 rein sein/gerecht sein
+16.19|5|und der mir|s|Für den Zeugen und seinen Ort verwendet Hiob jeweils zwei Bezeichnungen in umgekehrter Reihenfolge.|4:7 Himmel/Höhen;5:6 Zeuge/der mir Zeugnis gibt
+17.7|3|und wie|e|Die Wirkung des Kummers wird zuerst am Auge und dann am ganzen Körper beschrieben.|3~4 Auge/Glieder;1~5 trübe geworden/wie ein Schatten
+18.5|4|und nicht|s|Das Erlöschen des Lichts kehrt als Verneinung des Leuchtens wieder.|2~7-8 Licht/Flamme seines Feuers;4:5-6 erlöschen/nicht leuchten
+19.25|4|und als|e|Hiob verbindet die Gewissheit über den lebenden Erlöser mit der Erwartung, dass dieser schließlich auf der Erde steht.|3~5 Erlöser/Letzter;4~8 lebt/stehen
+20.5|4|und die Freude|s|Die zweite Zeile nennt für die kurze Dauer ein konkretes Zeitmaß, den Augenblick.|2:5 Jubel/Freude;3~6 Gesetzloser/Ruchloser;4:7-8 kurz/für einen Augenblick
+21.10|4|seine Kuh|e|Hiob beschreibt den Erfolg der Herde von der Befruchtung bis zur Geburt.|1~6 Stier/Kuh;2~5 belegt/kalbt;3-4~7-8 befruchtet sicher/wirft nicht fehl
+22.22|4|und nimm|p|Aus dem Empfang der Belehrung wird die Aufforderung zur inneren Aneignung. Mund und Herz bezeichnen Ausgangs- und Zielpunkt.|1~5 Empfange/nimm;3~7 Mund/Herz;4~6 Belehrung/Worte
+23.8|4|und rückwärts|s|Die Richtungen sind entgegengesetzt, doch Hiob findet Gott in keiner von beiden.|2!5 vorwärts/rückwärts;4~6-8 nicht da/bemerke ihn nicht
+23.9|4|er verhüllt|s|Links und rechts wiederholt sich die Erfahrung, Gott nicht wahrnehmen zu können.|1!6 Linke/Rechte;4:8 schaue/sehe;3=7 nicht/nicht
+24.3|3|nehmen das|e|Zwei Gruppen ohne Schutz verlieren jeweils ein wichtiges Nutztier. Der zweite Fall nennt die Pfändung ausdrücklich.|1~5 Esel/Rind;2~6 Waisen/Witwe;3~4 wegtreiben/zum Pfande nehmen
+25.5|5|und die Sterne|s|Mond und Sterne dienen Bildad als Beispiele. Der Mangel an Helligkeit wird im zweiten Glied als fehlende Reinheit beschrieben.|3~6 Mond/Sterne;4=7 nicht/nicht;5~8 hell scheinen/rein sein
+26.7|4|hängt die Erde|s|Ausspannen und Aufhängen beschreiben die Lage von Himmel und Erde über dem leeren Raum.|1~5 spannt aus/hängt auf;2~6 Norden/Erde;4:8-9 Leere/Nichts
+27.3|5|und der Hauch|s|Der eigene Atem wird als Hauch Gottes bestimmt. Die Nase konkretisiert die erste Ortsangabe.|4:6 Odem/Hauch;5~8 in mir/in meiner Nase
+27.4|4|und wenn|s|Hiobs Schwur verbindet zwei Sprechorgane mit zwei Formen unrechter Rede.|2~7 reden/aussprechen;3:5 Lippen/Zunge;4~8 Unrecht/Trug
+28.12|3|Und welches|s|Die Frage nach dem Fundort der Weisheit kehrt als Frage nach der Stätte des Verstandes wieder.|1:7 Weisheit/Verstand;2~4-6 wo/welches ist die Stätte
+28.28|7|und vom|s|Am Schluss des Kapitels entspricht der Ehrfurcht vor dem Herrn die praktische Abkehr vom Bösen.|4-5~8-9 Furcht des Herrn/vom Bösen weichen;7:10 Weisheit/Verstand
+29.15|3|und Fuß|s|Hiob beschreibt seine Unterstützung durch das Organ, dessen Funktion dem jeweiligen Menschen fehlt.|1~4 Auge/Fuß;3~5 Blinder/Lahmer
+30.31|3|und meine|s|Zwei Instrumente wechseln ihre Klangfarbe. Die Trauerklage wird als Stimme der Weinenden hörbar.|3~4 Laute/Schalmei;2~5-6 Trauerklage/Stimme der Weinenden
+31.6|3|und Gott|f|Die Waage steht für eine gerechte Prüfung. Als deren Ergebnis erwartet Hiob die Anerkennung seiner Unschuld.|1~4 wägen/erkennen;3~6 Gerechtigkeit/Unsträflichkeit
+32.8|4|und der Odem|p|Elihu führt den Geist im Menschen auf den Atem des Allmächtigen zurück.|2:5 Geist/Odem
+33.4|3|und der Odem|s|Elihu beschreibt sein Leben als Wirkung des göttlichen Atems. Die zweite Zeile verbindet die Erschaffung mit der Belebung.|1:4 Geist/Odem;2~5 Gott/Allmächtiger;3~6 gemacht/belebt
+34.3|4|wie der Gaumen|v|Elihu greift den Vergleich aus Hiob 12,11 auf. Der Geschmackssinn veranschaulicht das Urteil über eine Rede.|2~5 Ohr/Gaumen;3~7 Worte/Speise;4~6 prüft/kostet
+35.5|3|und schaue|p|Der Blick zum Himmel wird auf die Höhe der Wolken gelenkt.|1:4 Blicke/schaue;2~5 Himmel/Wolken
+36.26|5|die Zahl|p|Die Grenze der Gotteserkenntnis zeigt sich am Beispiel seiner unermesslichen Lebensdauer.|4-5~8-9 über unsere Erkenntnis/unerforschlich
+37.5|4|er tut|e|Vom konkreten Donner führt Elihu zu den großen Werken, die menschliches Verstehen übersteigen.|1~5 donnert/tut;4~6 wunderbar/große Dinge
+38.7|4|und alle Söhne|s|Die Freude bei der Grundlegung der Erde wird als gemeinsamer Jubel der Morgensterne und Gottessöhne geschildert.|1:5 jubelten/jauchzten;3-4~7-8 Morgensterne/Söhne Gottes
+38.9|3|und Wolkendunkel|s|Das Meer erscheint als Kind. Der zweite Vergleich verengt das Bild vom Gewand auf die Windel.|2:4 Gewölk/Wolkendunkel;3~5 Gewand/Windel
+38.12|3|Hast du die|s|Die beiden Fragen beschreiben den Tagesanbruch als Ausführung eines Befehls.|2~4 geboten/wissen lassen;3:5 Morgen/Morgenröte
+38.17|4|und sahest|s|Die Wiederholung der Pforten verbindet Tod und Todesschatten als Bilder derselben verborgenen Grenze.|1~7 enthüllt/sahest;3=5 Pforten/Pforten;4~6 Tod/Todesschatten
+39.1|5|Beobachtest|s|Zwei Fragen zur Geburt wild lebender Tiere erkunden die Grenzen von Hiobs Beobachtung.|1~8 Weißt/Beobachtest;2-3~6 Gebärzeit/Kreißen;4-5~7 Steinböcke/Hindinnen
+40.9|4|und kannst|e|Die Fragen nach Gottes Kraft wechseln vom Bild des Arms zum Donner seiner Stimme.|2~5 Arm/Stimme;3~6 wie Gott/wie er
+40.10|4|und kleide|s|Die Aufforderung, sich zu schmücken, wird im Bild des Ankleidens wiederholt.|1~7 schmücke/kleide;3-4~5-6 Erhabenheit und Hoheit/Pracht und Majestät
+41.1|3|und senkst|s|Die beiden Fragen variieren den Versuch, den Leviathan mit gewöhnlichem Fanggerät zu bändigen.|1~5 ziehst/senkst;3~4 Angel/Angelschnur
+42.5|3|aber nun|g|Dem früheren Hören stellt Hiob die gegenwärtige Erfahrung des Sehens gegenüber.|2~5 Ohr/Auge;3~6 gehört/gesehen
+3.20|4|und Leben|s|Licht steht hier für Leben. Die zweite Beschreibung der Leidenden hebt die innere Bitterkeit hervor.|3~6-7 Mühseliger/die bitterer Seele sind;4~5 Licht/Leben
+4.17|3|oder ein Mann|s|Die zweite Frage beschreibt Gott durch die Schöpfung des Menschen und variiert das Urteil über seine Reinheit.|1:7 Mensch/Mann;2~5 Gott/der ihn gemacht hat;3~6 gerechter/reiner
+5.18|4|er zerschlägt|s|Beide Zeilen führen von einer Verletzung zu ihrer Heilung. Das zweite Bild verschärft den Schmerz zum Zerschlagen.|3~5 bereitet Schmerz/zerschlägt;4~7 verbindet/heilen
+5.19|3|und in sieben|n|Die Steigerung von sechs auf sieben führt von der Rettung aus einer Not zum Schutz vor dem Übel.|1~4 sechs/sieben;3~5-8 erretten/kein Übel antasten
+8.11|4|Wächst|s|Zwei Sumpfpflanzen stehen für dieselbe Abhängigkeit vom Wasser.|1:5 schießt auf/wächst empor;2~6 Papierschilf/Riedgras;4~8 Sumpf/Wasser
+9.10|5|und Wundertaten|s|Hiob greift die Formulierung des Eliphas aus 5,9 auf. Erforschen und Zählen markieren zwei Grenzen des Erkennens.|2~6 Großes/Wundertaten;4=8 nicht/nicht;5~9 erforschen/zählen
+10.11|3|und mit Knochen|s|Zwei handwerkliche Bilder verbinden die äußeren und inneren Teile des Körpers.|1-2~4-5 Haut und Fleisch/Knochen und Sehnen;3~6 bekleidet/durchflochten
+11.9|3|und breiter|e|Die beiden Dimensionen Länge und Breite werden an Erde und Meer gemessen.|1~4 länger/breiter;2~6 Erde/Meer
+12.8|4|und die Fische|s|Das Lehren durch die Erde erhält mit den Fischen des Meeres ein zweites Gegenüber.|3~7-8 Erde/Fische des Meeres;4~5 lehren/erzählen
+14.10|3|und der Mensch|s|Die zweite Zeile wiederholt den Tod des Menschen und endet mit der Frage nach seinem Verbleib.|1:5 Mann/Mensch;2:4 stirbt/verscheidet
+18.6|3|und seine Lampe|s|Das Licht wird durch die Lampe konkretisiert, das Dunkelwerden durch ihr Erlöschen.|1~4 Licht/Lampe;2:6 wird finster/erlischt
+20.8|4|und er wird|s|Traum und nächtliches Gesicht veranschaulichen, wie ein Mensch spurlos verschwindet.|1:6-7 Traum/Nachtgesicht;2~5 verfliegt/hinweggescheucht
+21.28|5|und wo|s|Die zweite Frage übernimmt die erste Ortsfrage und variiert das Bild der verschwundenen Wohnstätte.|3=6 Wo/wo;4~7-8 Haus/Wohngezelt
+28.14|5|und das Meer|s|Tiefe und Meer erhalten eine Stimme. Beide verneinen, dass die Weisheit bei ihnen zu finden ist.|1~6 Tiefe/Meer;2=7 spricht/spricht;3:8 nicht/nicht
+28.15|4|und Silber|s|Dem Bezahlen mit Gold entspricht das Abwiegen von Silber. Beide Versuche, Weisheit zu kaufen, scheitern.|1=5 nicht/nicht;2~6 gegeben/dargewogen;3~7 Gold/Silber
+29.14|3|wie in Oberkleid|v|Hiob veranschaulicht seine Identifikation mit Gerechtigkeit und Recht durch das Anlegen von Kleidungsstücken.|1:6 Gerechtigkeit/Recht;2-3~4-5 kleiden/Oberkleid und Kopfbund
+30.20|4|ich stehe|e|Das Schweigen auf Hiobs Hilferuf wird durch das Bild des reglosen Blicks verstärkt.|1~5 schreie/stehe;3-4~6-7 antwortest nicht/starrst mich an
+32.7|3|und die Menge|k|Die Tage werden zu vielen Jahren, aus bloßem Reden wird die Verkündigung von Weisheit.|2~5 Tage/Jahre;3~6 reden/verkünden
+35.11|3|und uns weiser|s|Dem Lehren entspricht das Vermitteln von Weisheit. Die Tiere der Erde und die Vögel des Himmels bilden die Vergleichsgruppen.|1~6 belehrt/weiser macht;2~4 Tiere/Gevögel;3~5 Erde/Himmel
+38.19|5|und die Finsternis|e|Die gleiche Frage nach dem Wohnort gilt zwei entgegengesetzten Erscheinungen. In der zweiten Zeile steht die Finsternis vor der Frage.|1=7 welches/wo;4~9 Wohnung/Stätte;5!6 Licht/Finsternis
+39.5|4|und wer|s|Die Freilassung des Wildesels erscheint im zweiten Glied als Lösen seiner Fesseln.|1=7 Wer/wer;2,4~5,8 frei entsandt/Bande gelöst;3:6 Wildesel/Wildling
+41.24|4|und hart|p|Die doppelte Härteaussage wird durch das Bild des schweren unteren Mühlsteins zugespitzt.|2=5 hart/hart;4~6-7 Stein/unterer Mühlstein
+42.2|4|und kein|s|Hiob drückt dieselbe Überzeugung positiv und durch die Verneinung einer Grenze aus.|3-4~5-8 alles vermagst/kein Vorhaben verwehrt

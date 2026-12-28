@@ -10,7 +10,7 @@ let names,rows,view='words',chosen='H6666',limit=20,groups=[],options=[]
 const index=new Map(),forms=new Map()
 function prepare(){
  for(const r of rows){
-  const [book,c]=r.mt.split('.')
+  const book=r.mt.split('.')[0],c=r.stelle.match(/\d+/)[0]
   r.book=book;r.chap=book+'.'+c
   r.refs=r.stelle.split(',')[1].split('–')
   for(const p of r.pairs){
@@ -52,7 +52,7 @@ function suggest(all=false){
 function chapters(){
  const b=$('book').value
  $('chapter').innerHTML='<option value="">Alle Kapitel</option>'
- for(const [id,name,count] of [['Prov','Sprüche',31],['Ps','Psalm',150]]){
+ for(const [id,name,count] of [['Job','Hiob',42],['Prov','Sprüche',31],['Ps','Psalm',150]]){
   if(!b||id===b)for(let i=1;i<=count;i++)$('chapter').add(new Option(name+' '+i,id+'.'+i))
  }
 }
@@ -85,7 +85,7 @@ function pairHTML(p){
  return '<div class="pair">'+side(p[2])+'<small>'+p[0]+'<br>'+p[1]+'</small>'+side(p[3])+'</div>'
 }
 function citation(r){
- return '<div class="name">'+r.stelle.replace('9,4–16','9,4 und 9,16')+'</div><small>'+r.typ+' · '+r.sicherheit+' · '+r.methode+' · MT '+r.mt.replace('Prov.9.4–16','Prov.9.4 und 9.16')+'</small><blockquote><div>'+r.a+'</div><div>'+r.b+'</div></blockquote><p>'+r.grund+'</p>'
+ return '<div class="name">'+r.stelle.replace(/^(.*?,)(\d+)–(\d+)$/,(m,p,a,b)=>+b>+a+1?p+a+' und '+b:m)+'</div><small>'+r.typ+' · '+r.sicherheit+' · '+r.methode+' · MT '+r.mt.replace(/^(.*\.)(\d+)–(\d+)$/,(m,p,a,b)=>+b>+a+1?p+a+' und '+b:m)+'</small><blockquote><div>'+r.a+'</div><div>'+r.b+'</div></blockquote><p>'+r.grund+'</p>'
 }
 function wordView(){
  const grouped=new Map(),seen=new Set()
@@ -117,11 +117,11 @@ function wordView(){
  $('result').innerHTML=html
 }
 function verseView(){
- const s=norm($('passage').value.trim()),ref=/^(?:(psalm|ps|sprüche|spr)\.?\s*)?(\d+)(?:[,.:]\s*(\d+))?$/.exec(s)
+ const s=norm($('passage').value.trim()),ref=/^(?:(hiob|job|psalm|ps|sprüche|spr)\.?\s*)?(\d+)(?:[,.:]\s*(\d+))?$/.exec(s)
  let count=0,html=''
  for(const r of rows){
   if(!passes(r))continue
-  if(ref&&((ref[1]&&r.book!==(ref[1].startsWith('ps')?'Ps':'Prov'))||r.chap!==r.book+'.'+ref[2]||(ref[3]&&!r.refs.includes(ref[3]))))continue
+  if(ref&&((ref[1]&&r.book!==(ref[1].startsWith('ps')?'Ps':ref[1].startsWith('spr')?'Prov':'Job'))||r.chap!==r.book+'.'+ref[2]||(ref[3]&&!r.refs.includes(ref[3]))))continue
   const pairs=r.pairs.filter(p=>{
    const lv=$('level').value
    if(lv&&(lv==='lex'?!['Wort','Wortgruppe'].includes(p[1]):p[1]!==lv))return false
@@ -178,10 +178,10 @@ $('query').onkeydown=e=>{
 $('lookup').onsubmit=e=>{e.preventDefault();if(!$('options').hidden&&options.length)choose(options[0])}
 $('filters').onchange=e=>{if(e.target.id==='book')chapters();limit=20;render()}
 $('passage').oninput=()=>{limit=20;render()}
-fetch('data/suche.json?v=150').then(res=>res.json()).then(data=>{
+fetch('data/suche.json?v=hiob1').then(res=>res.json()).then(data=>{
  ;[names,rows]=data
  prepare();chapters()
- $('totals').innerHTML=[['Ps','Psalmen','150 Psalmen · 2.461 Verse'],['Prov','Sprüche','31 Kapitel · 915 Verse']].map(([k,title,amount])=>{
+ $('totals').innerHTML=[['Job','Hiob','42 Kapitel · 1.070 Verse'],['Ps','Psalmen','150 Psalmen · 2.461 Verse'],['Prov','Sprüche','31 Kapitel · 915 Verse']].map(([k,title,amount])=>{
  const rs=rows.filter(r=>r.book===k)
  return '<div><b>'+title+' · Erster Durchgang abgeschlossen</b><br>'+amount+'<br>'+rs.length+' Kandidaten · '+rs.filter(r=>r.refs.length>1).length+' versübergreifend · '+rs.filter(r=>r.methode==='Einzelanalyse').length+' Einzelanalysen<br><small>Sicherheit '+['hoch','mittel','niedrig'].map(x=>x+' '+rs.filter(r=>r.sicherheit===x).length).join(' · ')+'</small></div>'
  }).join('')

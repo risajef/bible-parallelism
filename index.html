@@ -2,28 +2,28 @@
 <html lang="de"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Wortbeziehungen · Parallelismen im Alten Testament</title>
-<link rel="stylesheet" href="stil.css?v=150">
+<link rel="stylesheet" href="stil.css?v=hiob1">
 </head><body>
 <header><div class="brand"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M3 6q7-1 13 4 6-5 13-4v19q-7-1-13 3-6-4-13-3zM16 10v18M7 12l5 1m-5 4 5 1m8-5 5-1m-5 6 5-1"/></svg>Parallelismen</div>
 <nav><button data-view="words">Wörter</button><button data-view="verses">Bibelstellen</button><button data-view="plan">Fortschritt</button></nav></header>
 <div id="loading" role="status">Wortverzeichnis wird geladen …</div>
 <main hidden>
 <section id="words">
-<div class="eyebrow">Sprüche und Psalmen</div>
+<div class="eyebrow">Hiob, Psalmen und Sprüche</div>
 <h1>Wortbeziehungen</h1>
 <form id="lookup">
 <label for="query">Wort oder Strong-Nummer wählen</label>
 <div class="search"><span aria-hidden="true">⌕</span><input id="query" type="search" placeholder="z. B. Gerechtigkeit oder H6666" autocomplete="off" aria-controls="options"><button id="browse" type="button" aria-label="Wortverzeichnis öffnen">⌄</button></div>
 <div id="options" hidden></div></form>
-<div class="examples"><button data-code="H6666">Gerechtigkeit</button><button data-code="H2617">Güte</button><button data-code="H8135">Hass</button><button data-code="H3820">Herz</button></div>
+<div class="examples"><button data-code="H6666">Gerechtigkeit</button><button data-code="H2617">Güte</button><button data-code="H8135">Hass</button><button data-code="H7706">Allmächtiger</button><button data-code="H3820">Herz</button></div>
 </section>
 <section id="verses" hidden>
 <div class="eyebrow">Elberfelder 1905</div><h1>Bibelstellen</h1>
 <label for="passage">Bibelstelle, Wort im Vers oder Strong-Nummer</label>
-<input type="search" id="passage" placeholder="Psalm 23,2 oder Sprüche 10,1">
+<input type="search" id="passage" placeholder="Hiob 8,3 oder Psalm 23,2">
 </section>
 <section id="filters">
-<label>Buch<select id="book"><option value="">Beide Bücher</option><option value="Ps">Psalmen</option><option value="Prov">Sprüche</option></select></label>
+<label>Buch<select id="book"><option value="">Alle Bücher</option><option value="Job">Hiob</option><option value="Ps">Psalmen</option><option value="Prov">Sprüche</option></select></label>
 <label>Beziehung<select id="rel"><option value="">Alle Arten</option></select></label>
 <details><summary>Filter</summary><div class="filters">
 <label>Kapitel<select id="chapter"></select></label>
@@ -40,7 +40,7 @@
 <h2>Reihenfolge der nächsten Bücher</h2>
 <p>Die Auswahl priorisiert längere poetische Abschnitte und häufige Parallelformen. Sie ist eine Arbeitsplanung. Die weiteren Bücher wurden noch nicht ausgezählt.</p>
 <ol>
-<li><b>Hiob</b> · Die Reden ab Kapitel 3 enthalten viele parallele Fragen, Bilder und Gegensätze.</li>
+
 <li><b>Jesaja</b> · Prophetische Dichtung, Trostworte und wiederholte Anreden, besonders ab Kapitel 40.</li>
 <li><b>Klagelieder</b> · Dicht gebaute Versgruppen und wiederkehrende Klageformen.</li>
 <li><b>Hohelied</b> · Paarige Bilder, Körperbeschreibungen und Wechselreden.</li>
@@ -54,7 +54,7 @@
 <h2>Daten und Methode</h2>
 <p>Die Wortansicht berücksichtigt ausdrücklich zugeordnete Wörter und Wortgruppen. Die Zuordnung gilt für die jeweilige Stelle. Gleichartige Satzteile und gleiche Wortarten allein belegen keine Bedeutungsverwandtschaft. Die deutschen Stichwörter sind kurze Orientierungshilfen. Die hebräischen Formen stammen aus den einzelnen Belegen.</p>
 <p>Die Sicherheit gilt für das ganze Paar. Automatische Vorschläge können auch einfache Satzfolgen enthalten. Alle Analysen sind fachlich ungeprüft.</p>
-<div class="examples"><a href="data/parallelismen.json">JSON</a><a href="data/parallelismen.csv">CSV</a><a href="data/psalmen-verse.csv">Psalmen · Verse</a><a href="data/verse.csv">Sprüche · Verse</a></div>
+<div class="examples"><a href="data/parallelismen.json">JSON</a><a href="data/parallelismen.csv">CSV</a><a href="data/hiob-verse.csv">Hiob · Verse</a><a href="data/psalmen-verse.csv">Psalmen · Verse</a><a href="data/verse.csv">Sprüche · Verse</a></div>
 </section></main>
 <footer>Elberfelder 1905 · OSHB, D. Owens und D. Troidl · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a><br>KI-Analyse ohne fachliche Prüfung · <a href="https://github.com/risajef/bible-parallelism">GitHub und Quellen</a></footer>
-<script src="app.js?v=150"></script></body></html>
+<script src="app.js?v=hiob1"></script></body></html>
