@@ -1,0 +1,86 @@
+1.3|6|Israel hat|g|Der Kenntnis der Tiere steht die fehlende Einsicht Israels gegenüber. Die Wiederaufnahme des Verbs verstärkt den Vorwurf.|1=9 kennt/Erkenntnis;2,4~7,10 Ochse und Esel/Israel und mein Volk
+1.18|6:11:16|Wenn eure~wenn sie rot|s|Zwei rote Farbstoffe und zwei helle Vergleichsbilder beschreiben dieselbe Verwandlung.|9~14 Scharlach/Karmesin;10~15 Schnee/Wolle
+2.3|18:21:24|Denn von Zion~und das Wort|s|Die zweite Zeile nennt für den Ort und die Weisung je einen zweiten Ausdruck. Ihre Reihenfolge kehrt sich um.|19~24 Zion/Jerusalem;21~22-23 Gesetz/Wort Jehovas
+2.4|7:9:11|Und sie werden~und ihre Speere~;|s|Zwei Waffen werden zu Werkzeugen für die Landwirtschaft. Die zweite Zeile übernimmt das Verb der ersten.|8~10 Schwerter/Speere;9~11 Pflugmesser/Winzermesser
+3.1|11:13:16|jede Stütze~und jede|e|Brot und Wasser stehen als zwei lebenswichtige Vorräte nebeneinander.|12=15 Stütze/Stütze;13~16 Brot/Wasser
+4.6|5|und zur Zuflucht|e|Die Hütte schützt vor entgegengesetzten Wetterlagen. Dem Schatten bei Hitze entspricht die Zuflucht im Unwetter.|3~6-7 Schatten/Zuflucht und Bergung;5~8-9 Hitze/Sturm und Regen
+5.7|11:14:17|und er wartete~auf Gerechtigkeit|s|Zwei hebräische Klangpaare lassen Erwartung und Ergebnis aufeinanderprallen. Recht wird mit Blutvergießen, Gerechtigkeit mit einem Hilfeschrei beantwortet.|12:15 Recht/Gerechtigkeit;13=16 siehe/siehe;14~17 Blutvergießen/Wehgeschrei
+5.20|7:9:11|welche Finsternis~und Licht~;|g|Licht und Finsternis wechseln die Plätze. Die umgekehrte Wortfolge bildet die Verkehrung der Werte ab.|8!10 Finsternis/Licht;9!11 Licht/Finsternis
+6.9|6:9:13|Hörend~und sehend|s|Hören und Sehen bleiben jeweils ohne die erwartete Einsicht.|6-7~10-11 Hörend höret/sehend sehet;9:13 verstehet/erkennet
+7.11|7:8:11|fordere es~oder oben|g|Die räumlichen Gegenpole umspannen die Möglichkeiten für das erbetene Zeichen.|7!10-11 Tiefe/Höhe
+8.12|10:13:15|und fürchtet~und erschrecket|s|Die zweite Verneinung wiederholt das Verbot, sich von der Angst des Volkes leiten zu lassen.|12=14 nicht/nicht;13:15 fürchtet/erschrecket
+9.2|6|die da wohnen|s|Beide Zeilen beschreiben die Begegnung mit Licht. Das Wandeln im Dunkel wird zum Wohnen im Land des Todesschattens.|2~7 wandelt/wohnen;3~9 Finstern/Todesschatten;5=10 Licht/Licht;4~11 gesehen/geleuchtet
+9.6|1:4:7|Denn ein Kind~ein Sohn~, und die Herrschaft|s|Geburt und Gabe beziehen sich auf dasselbe Kind. Das wiederholte „uns“ nennt die Empfänger.|2~5 Kind/Sohn;3~6 geboren/gegeben;4=7 uns/uns
+10.1|4|und den Schreibern|e|Der Weheruf verbindet das Verordnen ungerechter Gesetze mit ihrer schriftlichen Ausfertigung.|2~5 verordnen/Schreiber;4~6 Unheil/Mühsal
+11.2|5:7:10|der Geist der Weisheit~der Geist des Rates~, der Geist der Erkenntnis|e|Die Wiederholung von Geist verbindet zwei Paare von Fähigkeiten für die Herrschaft.|5=8 Geist/Geist;6-7~9-10 Weisheit und Verstand/Rat und Kraft
+11.6|1:4:8|Und der Wolf~und der Pardel~;|s|Zwei Raubtiere liegen friedlich bei ihren möglichen Beutetieren. Die Stellung des Verbs wechselt.|1:8 weilen/lagern;2~5 Wolf/Pardel;4~7 Lamm/Böcklein
+12.2|6|denn Jah|b|Die wiederholte Bezeichnung als Heil begründet die Aussage über das Vertrauen.|2~10-11 Gott/Jah, Jehova;3=14 Heil/Heil
+13.7|5|und jedes|s|Die Lähmung der Hände und das schmelzende Herz zeigen äußere und innere Folgen der Angst.|4~7 Hände/Herz;5~9 erschlaffen/zerschmelzen
+14.7|4|man bricht|f|Die Ruhe nach dem Ende der Unterdrückung ermöglicht den Jubel.|1-2~5-6 ruht und rastet/in Jubel ausbrechen
+15.1|3:8:14|Denn über Nacht~denn über Nacht|s|Fast der gesamte Satz wiederholt sich. Nur der Name der betroffenen Stadt wechselt.|4=10 Nacht/Nacht;5=11 verwüstet/verwüstet;6-7~12-13 Ar-Moab/Kir-Moab;8=14 vernichtet/vernichtet
+16.10|1:5:10|und verschwunden~und in den Weinbergen~;|p|Das Verstummen des Jubels in den Weinbergen veranschaulicht den Verlust der Freude im Fruchtland.|2-3~8,10 Freude und Frohlocken/gejubelt und gejauchzt;5~6 Fruchtgefilde/Weinberge
+17.7|6|und seine Augen|s|Die Augen vertreten den Menschen. Der Schöpfer wird als der Heilige Israels benannt.|3:11 hinschauen/blicken;4~7 Mensch/Augen;6~9-10 der ihn gemacht hat/Heiliger Israels
+18.3|6:9:12|wenn man ein Panier~und wenn man|e|Dem sichtbaren Feldzeichen entspricht der hörbare Ruf der Posaune.|7~11 Panier/Posaune;9~12 sehet/höret
+19.5|3|und der Strom|s|Das Verschwinden des Wassers wird in der zweiten Zeile durch zwei Verben des Austrocknens entfaltet.|3~4 Meer/Strom;1~5-6 verlaufen/versiegen und austrocknen
+21.12|3:4:6|Der Morgen~und auch~. Wollt|g|Der Wächter stellt die Ankunft des Morgens neben die erneute Nacht. Beide Zeitangaben teilen das Verb.|4!6 Morgen/Nacht
+22.13|4:7:11|Rinderwürgen~Fleischessen~:|e|Auf die geschlachteten Tiere folgen die Bestandteile des Festmahls.|4-5~8-9 Rinderwürgen/Fleischessen;6-7~10-11 Schafeschlachten/Weintrinken
+23.4|13:15:17|und keine Jünglinge~noch Jungfrauen|s|Das Aufziehen der nächsten Generation erscheint in zwei parallelen Gruppen.|14:16 großgezogen/auferzogen;15~17 Jünglinge/Jungfrauen
+24.4|1:3:6|Es trauert~es schmachtet~; es schmachten|s|Das Bild des Welkens und die gleich gebauten Aussagen verbinden Land und Erdkreis.|1~4 trauert/schmachtet;2=5 welkt/welkt;3:6 Land/Erdkreis
+25.4|9:10:12|eine Zuflucht~ein Schatten~;|e|Die beiden Schutzbilder beziehen sich auf die Gefahren des Sturms und der Hitze.|9~11 Zuflucht/Schatten;10~12 Regensturm/Glut
+26.9|1:3:7|Mit meiner Seele~ja, mit~;|s|Seele und Geist bezeichnen das innere Verlangen. Die Suche erstreckt sich von der Nacht bis in die Frühe.|1~5 Seele/Geist;2~7 verlangte/suchte
+27.3|5|daß nichts|p|Die Wiederholung des Behütens erklärt das ständige Wachen über den Weinberg.|3=11 behüte/behüte;4~9-10 alle Augenblicke/Nacht und Tag
+28.17|1:3:5|Und ich werde~und die Gerechtigkeit~. Und der Hagel|s|Zwei Messwerkzeuge aus dem Bauwesen veranschaulichen den Maßstab für Recht und Gerechtigkeit.|2:4 Recht/Gerechtigkeit;3~5 Richtschnur/Senkblei
+29.18|6|und aus Dunkel|e|Der Rückkehr des Hörens entspricht die Rückkehr des Sehens.|1~11 hören/sehen;4~10 Taube/Blinde
+30.15|8:10:14|Durch Umkehr~in Stillsein~. Aber|s|Rettung und Stärke werden jeweils mit einer Haltung der Ruhe verbunden.|9:11 Ruhe/Stillsein;10~14 gerettet werden/Stärke
+31.3|1:4:8|Und die Ägypter~und ihre Rosse~. Und Jehova|s|Die Verneinung einer göttlichen Qualität wird vom menschlichen Helfer auf seine Pferde übertragen.|1~5 Ägypter/Rosse;2~6 Menschen/Fleisch;3=7 nicht/nicht;4~8 Gott/Geist
+32.17|4|und der Ertrag|p|Die zweite Zeile beschreibt den Frieden als bleibende Ruhe und Sicherheit.|2~5 Werk/Ertrag;3=6 Gerechtigkeit/Gerechtigkeit;4~7-8 Friede/Ruhe und Sicherheit
+33.22|1:5:9|Denn Jehova~Jehova unser König|k|Nach Richter und Feldherr wird Jehova als König bezeichnet. Die Erwartung der Rettung schließt die Reihe ab.|2=6 Jehova/Jehova;3,5~7 Richter und Feldherr/König
+34.1|1:3:5|Tretet herzu~und ihr Völkerschaften~! Es höre|s|Die zweite Anrede wiederholt den Ruf an die Nationen mit einem weiteren Verb der Aufmerksamkeit.|2:4 Nationen/Völkerschaften;3:5 hören/aufmerken
+35.3|3|und befestiget|s|Hände und Knie stehen für nachlassende Kraft. Beide Aufforderungen zielen auf Stärkung.|1:6 Stärket/befestiget;2~4 Hände/Knie;3~5 schlaff/wankend
+35.5|4|und die Ohren|s|Die Öffnung zweier Sinnesorgane beschreibt die Wiederherstellung von Sehen und Hören.|2:7 aufgetan/geöffnet;3~5 Augen/Ohren;4~6 Blinde/Taube
+36.16|15:19:23|so sollt ihr~und ein jeder das Wasser|e|Dem Essen eigener Früchte entspricht das Trinken aus dem eigenen Brunnen.|15~20 essen/trinken;17,19~23 Weinstock und Feigenbaum/Brunnen
+37.17|1:4:8|Jehova, neige~Jehova, tue~! Ja|s|Die beiden Bitten verbinden die Bewegung des Sinnesorgans mit seiner Tätigkeit.|1~5 neige/tue auf;2=6 Jehova/Jehova;3~7 Ohr/Augen;4~8 höre/sieh
+38.18|1:4:6|Denn nicht~der Tod~;|s|Die Verneinung des Lobes gilt dem Totenreich und dem personifizierten Tod.|3~5 Scheol/Tod;4:6 preist/lobsingt
+39.6|14|es wird nichts|k|Der angekündigte Verlust des gesamten Besitzes wird durch die Verneinung jedes Restes zugespitzt.|5!15-17 alles/nichts übrigbleiben
+20.4|5:7:10|die Gefangenen~und die Weggeführten~ hinwegtreiben|s|Zwei Bezeichnungen für Verschleppte verbinden die Schicksale Ägyptens und Äthiopiens.|6:9 Gefangene/Weggeführte;7~10 Ägypten/Äthiopien
+40.3|6|ebnet in|s|Das Bahnen des Weges wird als Ebnen der Straße wiederholt. Auch Landschaft und Gottesbezeichnung wechseln.|3:8 Wüste/Steppe;4~7 bahnet/ebnet;5:9 Weg/Straße;6~10 Jehova/unser Gott
+40.8|4|aber das Wort|g|Die Vergänglichkeit von Gras und Blume steht der Dauer des göttlichen Wortes gegenüber.|1,3!7-8 verdorrt und abgefallen/besteht in Ewigkeit;2,4~5-6 Gras und Blume/Wort unseres Gottes
+40.29|3|und dem|s|Die zweite Zeile greift den Mangel an Kraft auf und unterstreicht die Fülle der Gabe.|2~4-5 Müder/Unvermögender;3:6 Kraft/Stärke;1~7 gibt/reicht in Fülle dar
+40.31|8:10:13|sie laufen~sie gehen|s|Die gleiche Zusage gilt dem schnellen Lauf und dem gewöhnlichen Gehen.|8~11 laufen/gehen;9=12 nicht/nicht;10:13 ermatten/ermüden
+41.10|1:5:10|fürchte dich~schaue nicht~; ich stärke|s|Beide Aufforderungen gegen die Angst werden mit der Zusage persönlicher Nähe begründet.|1=6 nicht/nicht;2~7 fürchte/schaue ängstlich;5=9 ich/ich
+42.3|1:4:8|Das geknickte~und den glimmenden~;|s|Das beschädigte Rohr und der schwach brennende Docht stehen beide kurz vor dem Verlust ihrer Funktion. Die Verneinungen schützen den Rest.|1~5 Rohr/Docht;2~6 geknickt/glimmend;3=7 nicht/nicht;4~8 zerbrechen/auslöschen
+43.1|5:6:8|der dich geschaffen~und der dich gebildet~: Fürchte|s|Die beiden Schöpfungsverben verbinden die Namen Jakob und Israel mit demselben angesprochenen Volk.|5:7 geschaffen/gebildet;6~8 Jakob/Israel
+43.2|8|wenn du durchs Feuer|e|Zwei Gefahren veranschaulichen die Zusage des Schutzes. Wasser kann überwältigen und Feuer verbrennen.|3~12 Wasser/Feuer;6~15 Ströme/Flamme;7-8~16-18 nicht überfluten/nicht verbrennen
+44.3|8|ich werde meinen|v|Das Gießen auf trockenes Land wird zum Bild für die Gabe des Geistes an die Nachkommen.|2=9 gießen/ausgießen;3~10 Wasser/Geist;6~13 Bäche/Segen;8~15 Trockene/Sprößlinge
+45.7|1:4:8|Der ich das Licht~den Frieden~;|e|Zwei Gegensatzpaare aus Natur und menschlichem Erleben erhalten durch das wiederholte Schöpfungsverb denselben Urheber.|1~5 bilde/mache;2~6 Licht/Frieden;3=7 schaffe/schaffe;4~8 Finsternis/Unglück
+46.4|1:4:8|Und bis~und bis~;|s|Das graue Haar macht das hohe Alter sichtbar. Die Zusicherung des Tragens konkretisiert die Beständigkeit des Sprechers.|2~6 Greisenalter/graues Haar;3=7 ich/ich
+47.2|5:8:10|schlage deinen~entblöße~, wate|e|Die Folge von Befehlen führt vom Zurückschlagen der Kleidung bis zum Entblößen der Beine.|5=9 zurückschlagen/entblößen;6~10 Schleier/Schenkel
+48.18|4:6:9|Dann würde~und deine Gerechtigkeit|s|Strom und Meereswogen beschreiben die erhoffte Fülle von Frieden und Gerechtigkeit.|5~8-9 Strom/Wogen des Meeres;6~7 Friede/Gerechtigkeit
+49.13|8:11:13|Denn Jehova~und seiner|s|Die Elenden stehen für den hilfsbedürftigen Teil des Volkes. Dem Trösten entspricht das Erbarmen.|9~13 getröstet/erbarmt;11~12 Volk/Elende
+50.6|1:3:5|Ich bot~und meine Wangen~, mein Angesicht|e|Zwei Körperteile und die jeweils gegen sie gerichtete Gewalt bilden die beiden Glieder.|1~4 Rücken/Wangen;3~5 Schlagende/Raufende
+51.3|8:10:13|und er macht~und ihre Steppe~. Wonne|s|Die unfruchtbare Landschaft verwandelt sich in einen Garten. Eden und der Garten Jehovas bezeichnen das Ziel.|9:11 Wüste/Steppe;10~12-13 Eden/Garten Jehovas
+52.1|1:5:11|Wache auf~Kleide dich~! Denn|s|Der wiederholte Ruf zum Ankleiden verbindet Zion mit Jerusalem. Die Prachtgewänder machen die Macht sichtbar.|3=6 kleide/Kleide;4~7-8 Macht/Prachtgewänder;5~9 Zion/Jerusalem
+53.4|1:4:6|Fürwahr~und unsere Schmerzen~. Und wir|s|Leiden und Schmerzen erscheinen als Lasten. Die zweite Hälfte rückt das Tragen noch näher an das Bild des Aufladens.|2:5 Leiden/Schmerzen;4:6 getragen/auf sich geladen
+53.5|1:3:5|doch um~um unserer Missetaten~. Die Strafe|s|Die beiden Zeilen verbinden jeweils die Schuld der Sprechenden mit der Verletzung eines anderen.|2~4 verwundet/zerschlagen;3:5 Übertretungen/Missetaten
+54.2|1:3:6|Mache weit~und man~;|p|Die Aufforderung zur Erweiterung des Zeltes wird durch das Ausspannen der Behänge konkretisiert.|1~6 mache weit/spanne aus;3:5 Zelt/Wohnstätte
+55.8|4|und eure Wege|s|Die Reihenfolge der Besitzangaben kehrt sich um. Aus meinen und euren Gedanken werden eure und meine Wege.|3~7 meine Gedanken/meine Wege;4~6 eure Gedanken/eure Wege;2=5 nicht/nicht
+55.9|4|so sind|v|Die Höhe des Himmels über der Erde macht den Abstand zwischen göttlichen und menschlichen Wegen anschaulich.|2=6 höher/höher;3~7,9 Himmel/meine Wege und Gedanken;4~8,10 Erde/eure Wege und Gedanken
+56.1|4:5:7|Wahret~und übet~!|s|Der erste Imperativ fordert zur Bewahrung des Rechts auf, der zweite zu praktizierter Gerechtigkeit.|4~6 wahret/übet;5:7 Recht/Gerechtigkeit
+57.19|4:6:7|Friede, Friede~und den Nahen~, und ich|e|Der doppelte Friedensruf gilt Menschen an entgegengesetzten Enden einer räumlichen Skala.|6!7 Ferne/Nahe
+58.6|5:7:10|daß man löse~daß man losmache~ und gewalttätig|s|Das Öffnen der Schlingen und das Lösen der Knoten veranschaulichen die Befreiung aus Unterdrückung.|5:8 löse/losmache;6~9 Schlingen/Knoten;7~10 Bosheit/Joch
+59.1|6|und sein Ohr|s|Hand und Ohr stehen für die Fähigkeiten zu retten und zu hören. Beide vermeintlichen Hindernisse werden verneint.|2=7 nicht/nicht;3~8 kurz/schwer;4~9 Hand/Ohr;6~10 retten/hören
+60.1|5|und die Herrlichkeit|p|Die zweite Zeile bezeichnet das ankommende Licht als Herrlichkeit Jehovas.|4~9 gekommen/aufgegangen;5~6-7 Licht/Herrlichkeit Jehovas
+60.2|7|aber über dir|g|Dem Dunkel über den Völkern tritt das Licht über der angesprochenen Stadt entgegen.|3!9 Finsternis/aufstrahlen;6!11 Dunkel/Herrlichkeit
+61.1|15:17:20|Freiheit auszurufen~und Öffnung|s|Das Öffnen des Kerkers gibt der angekündigten Freiheit ein anschauliches Bild.|16:18 Gefangene/Gebundene;17~19-20 Freiheit/Öffnung des Kerkers
+62.1|1:4:8|Um Zions~und um Jerusalems~, bis|s|Zwei Namen der Stadt und zwei verneinte Verben des Schweigens bilden gleich gebaute Zusagen.|2~6 Zion/Jerusalem;3=7 nicht/nicht;4:8 schweigen/still sein
+63.3|8:9:11|und ich zertrat~und zerstampfte~;|k|Das Bild der Kelter wird durch das zweite Verb verschärft. Beide Bezeichnungen für Zorn begleiten die Bewegung der Füße.|8~10 zertrat/zerstampfte;9:11 Zorn/Grimm
+64.8|4|wir sind der Ton|v|Die Vaterbeziehung wird durch das Verhältnis von Bildner und Ton weiter beschrieben. Das Werk der Hände verweist auf die ganze Gemeinschaft.|3~8 Vater/Bildner;4=7 du/du
+65.17|8:10:14|und der früheren~und sie werden|s|Die zweite Verneinung beschreibt das Vergessen als Ausbleiben eines Gedankens.|8=11 nicht/nicht;9~12-14 gedenken/in den Sinn kommen
+66.1|4:5:8|Der Himmel~und die Erde~. Welches|e|Die beiden kosmischen Räume werden mit Teilen eines königlichen Sitzes verbunden.|4~6 Himmel/Erde;5~7-8 Thron/Schemel meiner Füße
+66.13|4|also werde|v|Die tröstende Mutter veranschaulicht die göttliche Zuwendung. Das gleiche Verb verbindet Bild und Zusage.|3~6 Mutter/ich;4=7 tröstet/trösten
+1.10|5|horchet auf|s|Die Führer und das Volk werden nacheinander zum Hören aufgefordert. Gottes Wort steht parallel zu seinem Gesetz.|1:6 Höret/horchet auf;2~7 Wort/Gesetz;3~8 Jehova/Gott;4~9 Vorsteher/Volk;5~10 Sodom/Gomorra
+8.22|1:2:5|Und es wird~und wird zur Erde~:|e|Zwei Blickrichtungen werden nacheinander geprüft. Beide lassen die folgende Beschreibung der Not unverändert.|1:5 schauen/blicken;2~4 aufwärts/zur Erde
+37.29|7:9:11|werde ich meinen Ring~und mein Gebiß~, und werde|s|Ring und Gebiss veranschaulichen das erzwungene Umkehren durch zwei Bilder der Tierführung.|8~10 Ring/Gebiß;9~11 Nase/Lippen
+42.24|12:15:18|Und sie wollten~und hörten|s|Die Weigerung, auf Gottes Wegen zu gehen, entspricht dem Ungehorsam gegenüber seinem Gesetz.|12=16 nicht/nicht;14~18 Wege/Gesetz;15~17 wandeln/hören
+48.17|10:11:14|der dich lehrt~der dich leitet|p|Das Lehren dessen, was nützt, wird durch das Bild der Wegführung konkretisiert.|10~12 lehrt/leitet
+63.16|4:7:10|denn Abraham~und Israel~;|s|Abraham und Israel stehen für die Vorfahren. Das doppelte Verneinen der Kenntnis bereitet die erneute Anrede Gottes als Vater vor.|5~8 Abraham/Israel;6=9 nicht/nicht;7:10 weiß/kennt

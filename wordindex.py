@@ -4,7 +4,7 @@ import re,json
 
 def build(data):
     labels=defaultdict(Counter)
-    for f in ['wortfelder.txt','psalm-lexikon.txt','hiob-lexikon.txt','glossen.txt']:
+    for f in ['wortfelder.txt','psalm-lexikon.txt','hiob-lexikon.txt','jesaja-lexikon.txt','glossen.txt']:
         for k,v in re.findall(r'(\d+)=([^\s]+)',open(f).read()):
             labels['H'+k][v.replace('_',' ')]+=100 if f=='glossen.txt' else 2
     used=set()

@@ -87,3 +87,30 @@ for r in J:
             assert [w['strong'] for w in p['a']['wort']]==[w['strong'] for w in p['b']['wort']]
 used={k for r in compact for _,level,a,b in r['pairs'] if level in ['Wort','Wortgruppe'] and all(any(w[0] for w in u[1]) for u in [a,b]) for u in [a,b] for k,f in u[1] if k}
 print(len(J),collections.Counter(p['ebene'] for r in J for p in r['paare']),len(used))
+
+isa=rows('jesaja-verse')
+assert len(isa)==len({v['Elb1905'] for v in isa})==1292
+I=[r for r in data if r['mt'].startswith('Isa.')]
+assert {int(r['stelle'].split(',')[0][7:]) for r in I if r['methode']=='Einzelanalyse'}==set(range(1,67))
+lookup={v['Elb1905']:v for v in isa}
+for k,mt in [('9,1','8.23'),('9,6','9.5'),('63,19','63.19a'),('64,1','63.19b'),('64,12','64.11')]:
+    assert lookup['Jesaja '+k]['MT']=='Isa.'+mt
+for r in I:
+    c,n,*end=map(int,re.findall(r'\d+',r['stelle']))
+    v=lookup[f'Jesaja {c},{n}']
+    assert r['mt'] in v['Zuordnungen']
+    text=v['Elberfelder 1905']
+    if end:
+        v=lookup[f'Jesaja {c},{end[0]}']
+        assert r['mt'] in v['Zuordnungen']
+        text+=' '+v['Elberfelder 1905']
+    assert r['a'] in text and r['b'] in text[text.index(r['a'])+len(r['a']):],r['mt']
+    main=r['paare'][-1]
+    assert main['ebene']=='Fragment'
+    for p in r['paare'][:-1]:
+        for s in 'ab':
+            assert all(w in main[s]['wort'] for w in p[s]['wort']),r['mt']
+            if p['ebene']!='Form':assert all(w['strong'] in names for w in p[s]['wort'] if w['strong'])
+        if p['art']=='Wiederholung':
+            assert [w['strong'] for w in p['a']['wort']]==[w['strong'] for w in p['b']['wort']],r['mt']
+print(len(I),collections.Counter(p['ebene'] for r in I for p in r['paare']),collections.Counter((r['methode'],r['sicherheit']) for r in I))

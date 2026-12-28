@@ -1,0 +1,39 @@
+~ 3478=Israel 3063=Juda 3290=Jakob 669=Ephraim
+~ 6726=Zion 3389=Jerusalem
+~ 4714=Ägypten 3568=Äthiopien
+~ 804=Assyrien 894=Babel
+~ 894=Babel 3778=Chaldäer
+~ 4428=König 8269=Fürst 8199=Richter
+~ 5892=Stadt 127=Land 776=Erde
+~ 2706=Satzung 8451=Gesetz 1697=Wort
+~ 6666=Gerechtigkeit 6664=Gerechtigkeit 3444=Rettung 3468=Heil 7965=Frieden
+: 4057=Wüste 6160=Steppe 6723=trockenes_Land
+: 1870=Weg 4546=Straße 734=Pfad 5410=Steig
+: 2022=Berg 1389=Hügel
+: 652=Dunkel 2822=Finsternis 6205=Wolkendunkel 6757=Todesschatten
+: 216=Licht 5051=Glanz 5050=leuchten 2224=aufstrahlen
+: 5110=schwanken 4131=wanken
+: 784=Feuer 3852=Flamme
+: 5104=Strom 4325=Wasser 5158=Bach
+: 2719=Schwert 7198=Bogen 2671=Pfeil 2595=Speer
+: 8077=Verwüstung 2723=Trümmer 8074=verwüstet_sein
+: 1464=Truppe 2428=Heer 6635=Heerscharen
+: 8057=Freude 8342=Wonne 7440=Jubel 1524=Frohlocken
+: 7321=jauchzen 7442=jubeln 1523=frohlocken 6476=losbrechen
+: 1288=segnen 1984=loben 3034=danken
+: 2534=Grimm 639=Zorn 7110=Zorn 5678=Grimm 2740=Zornglut
+: 6213=machen 3335=bilden 1254=schaffen 6466=wirken
+: 1197=brennen 8313=verbrennen
+: 1350=erlösen 6299=loskaufen 3467=retten 5337=befreien
+: 3045=erkennen 995=verstehen 7919=Einsicht_haben
+: 559=sagen 1696=reden 5002=Ausspruch 7121=rufen
+: 3519=Herrlichkeit 8597=Pracht 1926=Hoheit 1347=Erhabenheit
+: 5971=Volk 1471=Nation 3816=Völkerschaft
+: 3027=Hand 2220=Arm 3225=Rechte 3709=Handfläche
+! 7350=fern | 7138=nah
+! 7451=böse | 2896=gut
+! 216=Licht | 2822=Finsternis 6205=Dunkel
+! 1364=hoch 7311=erhöhen | 8213=erniedrigen
+! 2319=neu | 7223=früher
+! 1129=bauen | 2040=niederreißen
+! 3372=fürchten | 982=vertrauen

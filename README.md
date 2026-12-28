@@ -13,7 +13,19 @@ Untersucht werden Parallelismen innerhalb von Versen und zwischen benachbarten V
 
 [Wörter auswählen](https://retoweber.info/bible-parallelism/#wort/H6666) · [Bibelstellen](https://retoweber.info/bible-parallelism/#verses) · [Arbeitsplan](https://retoweber.info/bible-parallelism/#plan)
 
-Die Startseite gruppiert 764 auswählbare Strong-Nummern aus drei Büchern nach ihren belegten Beziehungen. Deutsch ist voreingestellt. Hebräische Wortformen können eingeblendet werden. Die Formen stammen aus den Belegen und sind keine normalisierten Wörterbucheinträge. Die deutschen Stichwörter sind kontextabhängige Kurzglossen. Die Suche liest Zuordnungen in beiden Richtungen und zählt jede Belegstelle je Gruppe einmal. Die Kategorien unterscheiden sich nach Kontext. Eine Wortgruppe wird zusammen angezeigt und nicht in ungesicherte Einzelpaare aufgelöst. Eine reine grammatische Übereinstimmung, ein Zusatz ohne Gegenstück oder das Vorkommen im selben Fragment erzeugen keine Wortbeziehung.
+Die Startseite gruppiert 981 auswählbare Strong-Nummern aus vier Büchern nach ihren belegten Beziehungen. Deutsch ist voreingestellt. Hebräische Wortformen können eingeblendet werden. Die Formen stammen aus den Belegen und sind keine normalisierten Wörterbucheinträge. Die deutschen Stichwörter sind kontextabhängige Kurzglossen. Die Suche liest Zuordnungen in beiden Richtungen und zählt jede Belegstelle je Gruppe einmal. Die Kategorien unterscheiden sich nach Kontext. Eine Wortgruppe wird zusammen angezeigt und nicht in ungesicherte Einzelpaare aufgelöst. Eine reine grammatische Übereinstimmung, ein Zusatz ohne Gegenstück oder das Vorkommen im selben Fragment erzeugen keine Wortbeziehung.
+
+## Jesaja 1–66
+
+[Versverzeichnis](data/jesaja-verse.csv) · [Zion H6726](https://retoweber.info/bible-parallelism/#wort/H6726)
+
+Die Datei enthält alle 1.292 Verse der deutschen Ausgabe. 877 Verse gehören zu mindestens einem der 901 Kandidaten. 86 Einzelanalysen, 38 Vergleiche zwischen Versen und 777 automatisch erzeugte Vorschläge bilden den ersten Durchgang. 86 Kandidaten sind hoch, 454 mittel und 361 niedrig eingestuft. Die 835 Wortzuordnungen und 33 Wortgruppen enthalten auch Wiederholungen. Manche hebräischen Partikeln tragen keine eigene Strong-Nummer. Das Wortregister setzt auf beiden Seiten mindestens eine Nummer voraus.
+
+Bei langen Versen zeigen Einzelanalysen den jeweils untersuchten Ausschnitt. Die vollständige deutsche Fassung steht im Versverzeichnis. Der automatische Durchlauf lässt Erzählprosa in Kapitel 36–39 weitgehend aus und berücksichtigt dort gezielt Gebete, Reden und Lieder. Ein fehlender Treffer schließt weitere Parallelismen nicht aus. Die Wortfelder und Satzgrenzen sind fachlich ungeprüft.
+
+Die Suche folgt der deutschen Verszählung. Jesaja 9,1 entspricht MT 8,23. Jesaja 9,2–21 entspricht MT 9,1–20. Die deutschen Verse 63,19 und 64,1 teilen sich MT 63,19. Die Zählung verschiebt sich für den Rest von Kapitel 64 um einen Vers. Bei 8,21–22 wechselt die Versgrenze innerhalb des Satzes. Die Buchstaben a und b markieren hier die zugeordneten Teilverse. Eine abweichende Klammerangabe in 7,25 wurde entfernt.
+
+Die Datei jesaja-details.txt speichert die deutsche Referenz, die hebräischen Wortgrenzen, deutsche Textmarken, Typ, Begründung und Zuordnungen. Die verkürzte Angabe nennt die letzte Wortposition von A. Die dreiteilige Angabe enthält Anfang von A, Ende von A und Ende von B. Die Zählung beginnt bei 1. jesaja-paare.txt enthält die Vergleiche zwischen Versen. Bei nicht aufeinanderfolgenden Versen werden nur die beiden angegebenen Stellen verglichen.
 
 ## Hiob 1–42
 
@@ -35,7 +47,7 @@ Die Eingaben stehen in psalm-details.txt, psalm-paare.txt und psalm-lexikon.txt.
 
 ### Weitere Bücher
 
-Vorgesehen sind Jesaja, Klagelieder, Hohelied, Amos, Hosea, Micha, Jeremia, Habakuk und Prediger. Die Reihenfolge richtet sich nach dem erwarteten Ertrag aus dichterischen Passagen und der Vielfalt der Parallelformen. Die Liste beschreibt den Plan, es läuft kein automatischer Folgeauftrag.
+Vorgesehen sind Klagelieder, Hohelied, Amos, Hosea, Micha, Jeremia, Habakuk und Prediger. Die Reihenfolge richtet sich nach dem erwarteten Ertrag aus dichterischen Passagen und der Vielfalt der Parallelformen. Die Liste beschreibt den Plan, es läuft kein automatischer Folgeauftrag.
 
 ## Sprüche 1–31
 
