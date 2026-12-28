@@ -1,0 +1,41 @@
+1.4|1:2:4|Ein Geschlecht~und ein Geschlecht~; aber|g|Das Subjekt bleibt gleich, die Bewegung kehrt sich um. So entsteht das Bild einer Generationenfolge.|1=3 Geschlecht/Geschlecht;2!4 gehen/kommen
+1.8|8:11:15|das Auge~und das Ohr|s|Das Ohr wird ebenso wenig voll wie das Auge satt. Beide Sinne bleiben offen für weitere Eindrücke.|10~14 Auge/Ohr;11~15 sehen/hören;9:13 satt werden/voll werden
+1.9|1:4:8|Das, was~und das, was~ Und es|s|Die zweite Aussage überträgt die Wiederkehr des Gewesenen auf menschliches Tun.|2~6 gewesen/geschehen;4~8 sein/geschehen
+1.18|5|und wer|s|Wachsendes Wissen und zunehmender Schmerz werden in beiden Hälften aneinander gebunden.|3:7 Weisheit/Erkenntnis;5:9 Verdruß/Kummer
+2.13|7|gleich dem|v|Der Unterschied zwischen Licht und Dunkel veranschaulicht den Vorzug der Weisheit.|4=8 Vorzug/Vorzug;5~9 Weisheit/Licht;7~11 Torheit/Finsternis
+3.1|2|und jedes|p|Die allgemeine Zeitangabe wird auf jedes einzelne Vorhaben bezogen. Im Hebräischen stehen zwei verschiedene Zeitwörter.|2:3 bestimmte Zeit/Zeit
+3.2a|1:2:4|Geborenwerden~und Sterben~; Pflanzen|g|Geburt und Tod markieren die Grenzen des Lebens.|2!4 geboren werden/sterben
+3.2b|5:6:9|Pflanzen~und das Gepflanzte|g|Das Ausreißen macht das Pflanzen rückgängig.|6!8 pflanzen/ausreißen;6=9 pflanzen/Gepflanztes
+3.3a|1:2:4|Töten~und Heilen~; Abbrechen|g|Dem Eingriff, der Leben beendet, steht der heilende Eingriff gegenüber.|2!4 töten/heilen
+3.3b|5:6:8|Abbrechen~und Bauen|g|Abbruch und Aufbau verändern dieselbe Umgebung in entgegengesetzter Richtung.|6!8 abbrechen/bauen
+3.4a|1:2:4|Weinen~und Lachen~; Klagen|g|Zwei gegensätzliche Gefühlsäußerungen erhalten je ihre Zeit.|2!4 weinen/lachen
+3.4b|5:6:8|Klagen~und Tanzen|g|Der Trauerklage entspricht als Gegenbild der Freudentanz.|6!8 klagen/tanzen
+3.5a|1:3:6|Steinewerfen~und Steinesammeln~; Umarmen|g|Dieselben Steine werden verstreut und gesammelt.|2!5 werfen/sammeln;3=6 Steine/Steine
+3.5b|7:8:11|Umarmen~und vom Umarmen|g|Die Wiederholung des Umarmens verdeutlicht den Wechsel von Nähe und Abstand.|8!10-11 umarmen/sich vom Umarmen fernhalten
+3.6a|1:2:4|Suchen~und Verlieren~; Aufbewahren|g|Die Suche nach etwas und sein Verlust werden einander gegenübergestellt.|2!4 suchen/verlieren
+3.6b|5:6:8|Aufbewahren~und Fortwerfen|g|Die zweite Handlung gibt auf, was die erste bewahrt.|6!8 aufbewahren/fortwerfen
+3.7a|1:2:4|Zerreißen~und Nähen~; Schweigen|g|Das Nähen verbindet, was das Zerreißen trennt.|2!4 zerreißen/nähen
+3.7b|5:6:8|Schweigen~und Reden|g|Die beiden Möglichkeiten des Umgangs mit Worten haben jeweils ihren Zeitpunkt.|6!8 schweigen/reden
+3.8a|1:2:4|Lieben~und Hassen~; Krieg|g|Die Reihe stellt zwei gegensätzliche Haltungen einander gegenüber.|2!4 lieben/hassen
+3.8b|5:6:8|Krieg~und Frieden|g|Das letzte Gegensatzpaar weitet den Blick auf das Zusammenleben der Gemeinschaft.|6!8 Krieg/Frieden
+4.6|4|als beide|g|Eine Hand voll Ruhe wiegt mehr als die doppelte Menge an Mühe.|3~6 Hand/beide Fäuste;4!7 Ruhe/Mühe
+5.2|1:4:11|Sei nicht~und dein Herz~; denn|s|Der Warnung vor hastigem Reden entspricht die Warnung vor innerer Hast.|2:7 vorschnell sein/eilen;4~5 Mund/Herz
+6.12|13|Denn wer kann|e|Beide Fragen markieren Grenzen des Wissens über das gegenwärtige und das zukünftige Leben.|3~16 wissen/kundtun;6=17 Mensch/Mensch
+7.8|4|besser der|e|Die zweite Wertung verbindet das Warten auf den Ausgang einer Sache mit einer geduldigen Haltung.|1=5 besser/besser
+8.8|1:7:11|Kein Mensch~und niemand~; und keine|s|Die Machtlosigkeit gegenüber dem Wind veranschaulicht die Grenze menschlicher Macht am Todestag.|3~9 mächtig/Macht;4~11 Wind/Tod
+9.17|4|als das Geschrei|g|Die leise Rede erhält Vorrang vor lautem Auftreten. Weisheit und Torheit stehen sich gegenüber.|2!7 Weise/Toren;3!5 Ruhe/Geschrei
+10.2|3|und des Toren|g|Das Herz bleibt als Leitwort stehen. Mit dem Menschen wechselt die Richtung.|1=4 Herz/Herz;2!5 Weiser/Tor;3!6 rechts/links
+11.4|4|und wer|s|Wer nur das Wetter beobachtet, versäumt beide entscheidenden Arbeiten im Jahr.|1:5 achten/sehen;2~6 Wind/Wolken;4~8 säen/ernten
+12.7|5|und der Geist|e|Die Wiederholung der Rückkehr verbindet zwei Ursprünge des Menschen.|1=7 zurückkehren/zurückkehren;2~6 Staub/Geist;4~9 Erde/Gott
+1.2|4|Eitelkeit der Eitelkeiten! Alles|w|Die Formel kehrt nach der Sprecherangabe wieder und mündet in die Aussage über alles.|1=5 Eitelkeit/Eitelkeit;2=6 Eitelkeiten/Eitelkeiten
+4.10|7|Wehe aber|g|Beide fallen. Das Fehlen eines Helfers unterscheidet die zweite Situation von der ersten.|3=10 fallen/fallen;5=13 aufrichten/aufrichten
+4.11|6|der einzelne|g|Die Wärme zu zweit wird der offenen Frage nach der Wärme des Einzelnen gegenübergestellt.|4~7 zwei/einer;5~9 warm werden/warm werden
+4.10-11|s|Nach der Hilfe beim Fallen folgt die gegenseitige Wärme als zweites Beispiel für den Vorteil der Gemeinschaft.|9=7 Einzelner/Einzelner
+5.10|1:5:10|Wer das Geld~und wer den~ Auch das|s|Die zweite Aussage setzt das Sattwerden voraus und erweitert das Geld auf Besitz und Ertrag.|1=7 lieben/lieben;2~8 Geld/Reichtum;5~10 Geld/Ertrag
+7.4|4|und das Herz|g|Die wiederholten Wörter Herz und Haus rahmen den doppelten Gegensatz der Menschen und ihrer bevorzugten Orte.|1=5 Herz/Herz;2!6 Weise/Toren;3=7 Haus/Haus;4!8 Trauer/Freude
+9.8|5|und das Öl|e|Helle Kleidung und Salböl ergänzen sich als Zeichen festlicher Lebensfreude.|4~6 Kleider/Öl
+11.6|1:4:8|Am Morgen~und des Abends~; denn|e|Die beiden Tageszeiten schließen den ganzen Arbeitstag ein. Die zweite Aufforderung ermutigt zum Weiterarbeiten.|1!5 Morgen/Abend
+12.8|4|alles ist|w|Die eröffnende Formel wird zur Aussage über alles verdichtet und erinnert an Prediger 1,2.|1=6 Eitelkeit/Eitelkeit
+3.21|8|und von dem|g|Die Frage stellt dem Aufstieg den Abstieg gegenüber. Für Mensch und Tier steht dasselbe Wort für Odem.|3=9 Odem/Odem;5~10 Mensch/Tier;6!11 hinauffahren/hinabfahren;8!13 aufwärts/abwärts
+10.12|4|aber die|g|Mund und Lippen stehen für das Reden. Die Wirkung der Worte wechselt mit dem Sprecher.|2~5 Mund/Lippen;3!6 Weiser/Tor
+10.16-17|g|Der Weheruf kehrt sich in einen Glückwunsch um. Der entscheidende Unterschied beim Essen der Fürsten ist der Zeitpunkt.|1!1 Wehe/glücklich;4=3 König/König;6=6 Fürsten/Fürsten;7~7 Morgen/Zeit;8=8 schmausen/speisen

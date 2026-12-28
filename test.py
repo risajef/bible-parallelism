@@ -140,17 +140,20 @@ for r in L:
             assert [w['strong'] for w in p['a']['wort']]==[w['strong'] for w in p['b']['wort']],r['mt']
 print(len(L),sum('–' in r['mt'] for r in L),collections.Counter(r['sicherheit'] for r in L),collections.Counter(p['ebene'] for r in L for p in r['paare']),len(used))
 
-for code,title,count,chapters in [('Song','Hohelied',117,8),('Amos','Amos',146,9),('Hos','Hosea',197,14),('Mic','Micha',105,7)]:
+for code,title,count,chapters in [('Song','Hohelied',117,8),('Amos','Amos',146,9),('Hos','Hosea',197,14),('Mic','Micha',105,7),
+                                 ('Jer','Jeremia',1364,52),('Hab','Habakuk',56,3),('Eccl','Prediger',222,12)]:
     verses=rows(title.lower()+'-verse')
     lookup={v['Elb1905']:v for v in verses}
     assert len(lookup)==len({v['MT'] for v in verses})==count
     records=[r for r in data if r['mt'].startswith(code+'.')]
-    assert {int(r['stelle'].split(',')[0].split()[1]) for r in records}==set(range(1,chapters+1))
+    assert {int(v.split(',')[0].split()[1]) for v in lookup}==set(range(1,chapters+1))
+    if code!='Jer':
+        assert {int(r['stelle'].split(',')[0].split()[1]) for r in records}==set(range(1,chapters+1))
     for r in records:
         c,n,*tail=map(int,re.findall(r'\d+',r['stelle']))
         vs=[lookup[f'{title} {c},{v}'] for v in [n,*tail]]
         assert all(r['mt'] in v['Zuordnungen'].split(', ') for v in vs)
-        assert r['mt'].split('–')[0].rstrip('a')==vs[0]['MT']
+        assert r['mt'].split('–')[0].rstrip('ab')==vs[0]['MT']
         if tail:assert r['mt'].split('–')[1]==vs[-1]['MT'].split('.')[-1]
         text=vs[0]['Elberfelder 1905']
         assert r['a'] in text and r['b'] in (vs[-1]['Elberfelder 1905'] if tail else text[text.index(r['a'])+len(r['a']):]),r['mt']
@@ -164,3 +167,11 @@ for code,title,count,chapters in [('Song','Hohelied',117,8),('Amos','Amos',146,9
                 assert [w['strong'] for w in p['a']['wort']]==[w['strong'] for w in p['b']['wort']],r['mt']
     print(title,len(records))
 assert sum(r['typ']=='Zahlenfolge' and r['mt'].startswith('Amos.') for r in data)==8
+
+byref={r['mt']:r for r in data}
+for n in range(2,9):
+    for suffix in 'ab':
+        r=byref[f'Eccl.3.{n}{suffix}']
+        assert any(p['art']=='Gegensatz' for p in r['paare'][:-1])
+for key,stelle in [('Jer.9.22','Jeremia 9,23'),('Eccl.5.1','Prediger 5,2'),('Eccl.6.12','Prediger 6,12')]:
+    assert byref[key]['stelle']==stelle

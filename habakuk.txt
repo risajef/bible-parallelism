@@ -1,0 +1,32 @@
+1.2|6|Ich schreie|k|Der Ruf wird zum Schrei. Das ausbleibende Hören zeigt sich im Ausbleiben der Rettung.|4:7 rufen/schreien;6~11 hören/retten
+1.3|1:3:5|Warum~und schaust~ Und Verwüstung|s|Der Prophet muss das Unheil sehen, während Gott das Leid mit ansieht.|2~5 sehen lassen/anschauen;3~4 Unheil/Mühsal
+1.12|9:11:14|Jehova, zum~und, o Fels|s|Die Anrede wechselt zum Bild des Felsens. Das Gericht wird als Züchtigung gedeutet.|9~12 Jehova/Fels;10~13 Gericht/Züchtigung;11:14 setzen/bestellen
+2.1|1:3:6|Auf meine~und auf den Turm~, und will|s|Warte und Turm bezeichnen die Position des aufmerksam Wartenden.|2~6 Warte/Turm;3:4 treten/sich stellen
+2.11|4|und der Sparren|e|Das Haus wird zum Zeugen. Dem Ruf des Steins antwortet der Balken.|2~5 Stein/Sparren;3~6 Mauer/Holzwerk;4~7 schreien/antworten
+2.12|4|und Städte|s|Zwei Wörter für Stadt und zwei für Bauen verbinden Blutvergießen mit Unrecht.|2:5 bauen/gründen;3:6 Stadt/Stadt;4~7 Blut/Ungerechtigkeit
+2.14|7|gleichwie|v|Die Bedeckung des Meeresgrunds veranschaulicht die umfassende Verbreitung der Erkenntnis.|2~9 voll werden/bedecken;3~11 Erde/Meer
+3.3a|1:3:6|Gott kommt~und der Heilige~ (Sela|s|Eine zweite Gottesbezeichnung und ein zweiter Herkunftsort ergänzen das Bild des Kommens.|1~4 Gott/Heiliger;2~6 Teman/Paran
+3.3b|8:10:13|Seine Pracht~und die Erde|e|Himmel und Erde umfassen die ganze Welt. Die Pracht entspricht dem Ruhm.|9!13 Himmel/Erde;10~11 Pracht/Ruhm;8~12 bedecken/füllen
+3.6|7:9:12|und es zerbarsten~es senkten~; seine Wege|s|Berge und Hügel erscheinen uralt und geraten dennoch in Bewegung.|8:11 Berge/Hügel;9:12 Vorzeit/Ewigkeit;7~10 zerbersten/sich senken
+3.8|4:6:9|Ist etwa~dein Grimm~, daß|s|Die Frage wechselt von den Strömen zum Meer und von Zorn zu Grimm.|5~8 Ströme/Meer;6:9 Zorn/Grimm
+3.17|15:17:20|aus der Hürde~und kein Rind|s|Beide Vieharten fehlen. Die Orte ihrer Unterbringung rahmen die Aussage.|16~20 Hürde/Ställe;17~19 Kleinvieh/Rind
+3.18|3|will jubeln|s|Das zweite Freudenverb nimmt das erste auf und nennt Gott als Retter.|2~5 Jehova/Gott;3:4 frohlocken/jubeln
+3.17-18|g|Der Sprecher stellt dem Ausbleiben des Ertrags seine Freude an Gott entgegen.|
+1.4|1:4:8|Darum~und das Recht~; denn|s|Kraftloses Gesetz und ausbleibendes Recht beschreiben denselben Missstand.|4:8 Gesetz/Recht
+1.8|1:3:6|Und schneller~und rascher~; und seine|s|Die Geschwindigkeit der Pferde wird an zwei Raubtieren gemessen.|1~4 schneller/rascher;2~5 Pardel/Wölfe
+1.10|1:3:6|Und es spottet~und Fürsten~; es lacht|s|Könige und Fürsten sind gleichermaßen Gegenstand des Spotts.|2~4 Könige/Fürsten;3~5 spotten/Gelächter
+1.13|1:4:9|Du bist~und Mühsal~ Warum|s|Die zweite Aussage bekräftigt mit einem weiteren Verb des Sehens die Unvereinbarkeit von Reinheit und Unrecht.|3:5 sehen/anschauen;4~7 Böses/Mühsal
+1.14|4|wie das Gewürm|v|Zwei Tierbilder drücken die Schutzlosigkeit der Menschen aus.|3~5 Fische/Gewürm
+1.15|4:5:7|er zieht~und sammelt~; darum|s|Zwei Fanggeräte und zwei Handlungen beschreiben das Zusammentreiben der Beute.|4~6 herbeiziehen/sammeln;5:7 Netz/Garn
+2.3|1:4:8|denn das Gesicht~und es strebt~ Wenn es|p|Der festgesetzte Zeitpunkt erscheint als Ziel, dem die Vision zustrebt.|4~6 bestimmte Zeit/Ende
+2.5|17:20:24|und er rafft~und sammelt|s|Die wiederholte Gesamtheit der Völker unterstreicht den grenzenlosen Anspruch.|17:21 an sich raffen/sammeln;20:24 Nationen/Völker
+2.8|1:5:9|Denn du~und so werden~ wegen des|g|Der Räuber wird zum Beraubten. Subjekt und Objekt wechseln ihre Rollen.|3=6 berauben/berauben;4:9 Nationen/Völker
+2.8-17|w|Am Ende beider Weherufe kehrt die Anklage wegen Blutvergießens und Gewalt mit denselben Orten wieder.|10=8 Blut/Blut;12=10 Gewalttat/Gewalttat;13=11 Land/Land;14=12 Stadt/Stadt
+2.13|6:9:13|daß Völker~und Völkerschaften|s|Das Feuer verzehrt den Ertrag der Arbeit. Das zweite Glied nennt die Vergeblichkeit unmittelbar.|7:10 Völker/Völkerschaften;6:13 sich abmühen/sich plagen;9~12 Feuer/Leere
+2.19|1:4:7|Wehe dem~Zum schweigenden~ Er sollte|s|Die beiden Weckrufe an leblose Materialien machen die Erwartung einer Antwort absurd.|3~6 Holz/Stein;4:5 aufwachen/erwachen
+3.2|5:9:12|Jehova, belebe~inmitten der Jahre mache~; im Zorn|e|Die wiederholte Zeitangabe verbindet das Wirken mit dem Bekanntmachen.|7=10 inmitten/inmitten;8=11 Jahre/Jahre;9~12 beleben/kundmachen
+3.7|5|es zitterten|s|Die erschütterten Zeltbehänge greifen das Bild der bedrängten Zelte auf.|4~7 Zelte/Zeltbehänge;5~9 Kuschan/Midian
+3.11|5:7:10|beim Lichte~beim Glanze|s|Zwei Waffen erscheinen als Lichtquellen am Himmel.|5:8 Licht/Glanz;6~10 Pfeile/Speer
+3.12|3|im Zorne|k|Aus dem Schreiten über die Erde wird das Stampfen der Nationen.|1:4 Grimm/Zorn;2~5 schreiten/stampfen;3~6 Erde/Nationen
+3.13|1:3:6|Du zogest~zum Heile deines Gesalbten~: du|e|Das wiederholte Heil gilt dem Volk und dem Gesalbten.|2=4 Heil/Heil;3~6 Volk/Gesalbter
+3.16|1:3:6|Ich vernahm~bei der Stimme~; Morschheit|s|Die körperliche Reaktion auf das Gehörte wird an den Lippen sichtbar.|2:5 zittern/beben;3~6 Leib/Lippen

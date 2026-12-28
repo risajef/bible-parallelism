@@ -13,7 +13,25 @@ Untersucht werden Parallelismen innerhalb von Versen und zwischen benachbarten V
 
 [Wörter auswählen](https://retoweber.info/bible-parallelism/#wort/H6666) · [Bibelstellen](https://retoweber.info/bible-parallelism/#verses) · [Arbeitsplan](https://retoweber.info/bible-parallelism/#plan)
 
-Die Startseite gruppiert 1.265 auswählbare Strong-Nummern aus neun Büchern nach ihren belegten Beziehungen. Deutsch ist voreingestellt. Hebräische Wortformen können eingeblendet werden. Die Formen stammen aus den Belegen und sind keine normalisierten Wörterbucheinträge. Die deutschen Stichwörter sind kontextabhängige Kurzglossen. Die Suche liest Zuordnungen in beiden Richtungen und zählt jede Belegstelle je Gruppe einmal. Die Kategorien unterscheiden sich nach Kontext. Eine Wortgruppe wird zusammen angezeigt und nicht in ungesicherte Einzelpaare aufgelöst. Eine reine grammatische Übereinstimmung, ein Zusatz ohne Gegenstück oder das Vorkommen im selben Fragment erzeugen keine Wortbeziehung.
+Die Startseite gruppiert 1.357 auswählbare Strong-Nummern aus zwölf Büchern nach ihren belegten Beziehungen. Deutsch ist voreingestellt. Hebräische Wortformen können eingeblendet werden. Die Formen stammen aus den Belegen und sind keine normalisierten Wörterbucheinträge. Die deutschen Stichwörter sind kontextabhängige Kurzglossen. Die Suche liest Zuordnungen in beiden Richtungen und zählt jede Belegstelle je Gruppe einmal. Die Kategorien unterscheiden sich nach Kontext. Eine Wortgruppe wird zusammen angezeigt und nicht in ungesicherte Einzelpaare aufgelöst. Eine reine grammatische Übereinstimmung, ein Zusatz ohne Gegenstück oder das Vorkommen im selben Fragment erzeugen keine Wortbeziehung.
+
+## Jeremia, Habakuk und Prediger
+
+| Buch | Verse erfasst | Verse mit Zuordnung | Einzelanalysen | Verspaare | Regelgestützt |
+|---|---:|---:|---:|---:|---:|
+| [Jeremia](data/jeremia-verse.csv) | 1.364 | 210 | 39 | 4 | 168 |
+| [Habakuk](data/habakuk-verse.csv) | 56 | 33 | 30 | 2 | 4 |
+| [Prediger](data/prediger-verse.csv) | 222 | 85 | 39 | 2 | 53 |
+
+Die 341 Kandidaten enthalten 533 Wortpaare und zwei Zuordnungen mit Wortgruppen. Alle 1.642 Verse stehen in den Verzeichnissen. Bei Jeremia konzentriert sich die Auswahl auf poetische Reden und Klagen. Die Kapitel 26–29, 32, 34–45 und 52 bleiben in diesem Durchgang von der automatischen Suche ausgenommen. In allen drei Büchern setzt ein automatischer Vorschlag mindestens eine lexikalische Verbindung voraus. Gerade Wiederholungen können auch außerhalb von Parallelismen auftreten. Eine fachliche Überprüfung steht aus.
+
+Die Referenzen folgen der Elberfelder Datei. Jeremia 9,1 entspricht MT 8,23 und Jeremia 9,2–26 entspricht MT 9,1–25. Prediger 5,1 entspricht MT 4,17 und Prediger 5,2–20 entspricht MT 5,1–19. Die irreführende Klammerangabe H6:11 bei Prediger 6,12 wurde anhand des Textes überprüft. Die Frage nach dem Guten im Leben steht in beiden Texten in 6,12.
+
+Die Buchstaben a und b in den Kennungen unterscheiden zwei Analysen im selben Vers. Damit sind alle 14 Gegensatzpaare aus Prediger 3,2–8 einzeln auffindbar. Die Buchdateien jeremia.txt, habakuk.txt und prediger.txt verwenden das Format der vorhergehenden vier Bücher. Ein leeres Wortpaarfeld bei Habakuk 3,17–18 kennzeichnet den Kontrast zwischen ausbleibendem Ertrag und bleibender Freude auf der Ebene der ganzen Aussagen.
+
+* [Nieren H3629](https://retoweber.info/bible-parallelism/#wort/H3629) stehen in Jeremia 17,10 neben dem Herzen und in 12,2 dem Mund gegenüber.
+* [Hören H8085](https://retoweber.info/bible-parallelism/#wort/H8085) entspricht in Habakuk 1,2 dem Retten. Der zweite Ruf verdeutlicht, welche Antwort der Sprecher erwartet.
+* [Weisheit H2451](https://retoweber.info/bible-parallelism/#wort/H2451) verhält sich in Prediger 2,13 zur Torheit wie Licht zur Finsternis.
 
 ## Hohelied, Amos, Hosea und Micha
 
@@ -76,7 +94,7 @@ Die Eingaben stehen in psalm-details.txt, psalm-paare.txt und psalm-lexikon.txt.
 
 ### Weitere Bücher
 
-Vorgesehen sind Jeremia, Habakuk und Prediger. Die Reihenfolge richtet sich nach dem erwarteten Ertrag aus dichterischen Passagen und der Vielfalt der Parallelformen. Die Liste beschreibt den Plan, es läuft kein automatischer Folgeauftrag.
+Vorgesehen sind Joel, Nahum und Zephanja. Die Reihenfolge richtet sich nach dem erwarteten Ertrag aus dichterischen Passagen und der Vielfalt der Parallelformen. Die Liste beschreibt den Plan, es läuft kein automatischer Folgeauftrag.
 
 ## Sprüche 1–31
 
