@@ -1,0 +1,39 @@
+Prov.10.1|aber|Gegensatz|Die Weisheit des Sohnes entscheidet darüber, ob die Eltern Freude oder Kummer erleben.|3=7 Sohn/Sohn;4!8 weiser/törichter;5!9 erfreut/Kummer;6~10 Vater/seiner Mutter
+Prov.10.2|aber|Gegensatz|Unrecht erworbene Schätze helfen nicht, Gerechtigkeit rettet sogar vor dem Tod.|3-4!5 Schätze der Gesetzlosigkeit/Gerechtigkeit;1-2!6 nützen nichts/errettet;0+7 –/vom Tode
+Prov.10.3|aber|Gegensatz|Jehova stillt den Hunger des einen und weist die Gier der anderen ab.|3>0 Jehova/er (mitgemeint);4~6 Seele/Gier;5!7 Gerechten/Gesetzlosen;1-2!8 läßt nicht hungern/stößt hinweg
+Prov.10.4|aber|Gegensatz|Zwei Bezeichnungen für die Hand verbinden gegensätzliche Arbeitsweisen mit ihren Folgen.|3:5 Hand/Hand;4!6 lässiger/der Fleißigen;1-2!7 wird arm/macht reich
+Prov.10.5|wer zur|Gegensatz|Die gleiche Erntezeit macht den Unterschied zwischen Sammeln und Schlafen sichtbar.|1!5 einsammelt/in tiefem Schlafe liegt;2:6 im Sommer/zur Erntezeit;3=7 Sohn/Sohn;4!8 einsichtsvoller/der Schande bringt
+Prov.10.6|aber|Gegensatz|Segen und Gewalt werden an unterschiedlichen Körperteilen veranschaulicht. Die Satzrollen im zweiten Glied sind mehrdeutig.|1!7 Segnungen/Gewalttat;2~4 Haupte/Mund;3!5 Gerechten/Gesetzlosen;0+6 –/bedeckt
+Prov.10.7|aber|Gegensatz|Der Ruf des einen bleibt ein Segen, der des anderen zerfällt.|1:4 Gedächtnis/Name;2!5 Gerechten/Gesetzlosen;3!6 zum Segen/verwest
+Prov.10.8|aber|Gegensatz|Innere Weisheit öffnet für Gebote, törichtes Reden führt zum Sturz.|1!5 weisen/närrischer;2~6 Herzens/Lippen (Schwätzer);3-4!7 nimmt Gebote an/kommt zu Fall
+Prov.10.9|wer aber|Gegensatz|Sicheres Gehen steht der drohenden Entlarvung gegenüber.|1-2!5-6 in Vollkommenheit wandelt/seine Wege krümmt;3-4!7 wandelt sicher/wird bekannt werden
+Prov.10.10|und ein|Ergänzung|Beide Gesten der Kommunikation schaden. Der erste Schaden trifft andere, der zweite den Sprecher selbst.|1-2~5-6 mit den Augen zwinkt/närrischer Schwätzer;3-4~7 verursacht Kränkung/kommt zu Fall
+Prov.10.11|aber|Gegensatz|Dasselbe Organ verbindet die Bilder von Leben und Gewalt.|3=5 Mund/Mund;4!6 Gerechten/Gesetzlosen;1-2!7-8 Born des Lebens/bedeckt Gewalttat
+Prov.10.12|aber|Gegensatz|In umgekehrter Reihenfolge werden die Antriebe genannt. Hass entfacht Streit, Liebe lässt Verfehlungen ruhen.|1!8 Haß/Liebe;2!7 erregt/deckt zu;3~4-6 Zwietracht/alle Übertretungen
+Prov.10.13|aber|Gegensatz|An den Lippen zeigt sich Einsicht, am Rücken erfährt der Unverständige Züchtigung.|1~6 Lippen/Rücken;2!7-8 Verständigen/Unverständigen;3-4~5 Weisheit gefunden/Stock
+Prov.10.14|aber|Gegensatz|Bewahrtes Wissen steht der Gefahr unbedachten Redens gegenüber.|1!5 Weisen/Narren;2-3!6-7 bewahren Erkenntnis auf/drohender Unglücksfall;0+4 –/Mund
+Prov.10.15|der Unglücksfall|Gegensatz|Die Vermögenslage rahmt den Vers, Schutz und Untergang stehen innen.|1!7 Wohlstand/Armut;2!6 Reichen/Geringen;3-4!5 feste Stadt/Unglücksfall
+Prov.10.16|der Ertrag|Gegensatz|Ähnliche Erwerbsbegriffe führen je nach Person zu verschiedenen Zielen.|1:4 Erwerb/Ertrag;2!5 Gerechten/Gesetzlosen;3!6 zum Leben/zur Sünde
+Prov.10.17|wer aber|Gegensatz|Die Reaktion auf Zurechtweisung entscheidet über die Richtung des Weges.|1-2!7 Pfad zum Leben/geht irre;3!5 beachtet/unbeachtet läßt;4:6 Unterweisung/Zucht
+Prov.10.18|und wer|Ergänzung|Verbergen und Verbreiten sind gegenläufige Formen schädlicher Rede.|1!5 verbirgt/ausbringt;2~6 Haß/Verleumdung;3-4~7-8 hat Lügenlippen/ist ein Tor
+Prov.10.19|wer aber|Gegensatz|Der Gefahr vieler Worte begegnet der Einsichtige durch Zurückhaltung.|1-2!6-7 Menge der Worte/Lippen zurückhält;3-5!8 fehlt Übertretung nicht/einsichtsvoll
+Prov.10.20|der Verstand|Gegensatz|Ein Edelmetall veranschaulicht den Wert der Rede gegenüber dem geringen Wert des Denkens.|1-2!7 auserlesenes Silber/wenig wert;3~5 Zunge/Verstand;4!6 Gerechten/Gesetzlosen
+Prov.10.21|aber|Gegensatz|Der Gerechte ernährt viele, die Toren können nicht einmal sich selbst erhalten.|1~6-7 Lippen/Mangel an Verstand;2!5 Gerechten/Narren;3!8 weiden/sterben;4+0 viele/–
+Prov.10.22|und Anstrengung|Ergänzung|Die zweite Aussage grenzt in dieser Übersetzung den Beitrag eigener Mühe zum Reichtum ein.|1-2~7 Segen Jehovas/Anstrengung;3~8 er/neben ihm;4!5-6 macht reich/fügt nichts hinzu
+Prov.10.23|und Weisheit|Gegensatz|Der Vergleich mit einem Spiel gilt auch im zweiten Glied. Die Freude richtet sich auf gegensätzliche Tätigkeiten.|1>0 wie ein Spiel/mitgedacht;2!6-7 Toren/verständigen Manne;3-4!5 Schandtat zu verüben/Weisheit zu üben
+Prov.10.24|und das|Gegensatz|Befürchtung und Sehnsucht erfüllen sich für die jeweilige Gruppe.|1!5 bangt/Begehren;2!6 Gesetzlosen/Gerechten;3-4~7 wird über ihn kommen/wird gewährt
+Prov.10.25|aber|Gegensatz|Das rasche Vergehen im Sturm kontrastiert mit einem dauerhaften Fundament.|1-2!7 Sturmwind daherfährt/ewig;3!6 nicht mehr/fester Grund;4!5 Gesetzlose/Gerechte
+Prov.10.26|so ist|Vergleich|Der Faule reizt seine Auftraggeber wie Essig und Rauch die Sinnesorgane.|1,3~6 Essig und Rauch/Faule;2,4~7 Zähnen und Augen/denen, die ihn senden;0+5 –/so
+Prov.10.27|aber|Gegensatz|Tage und Jahre bezeichnen die Lebensspanne, die Verben ihre gegenläufige Veränderung.|1-2~6 Furcht Jehovas/Gesetzlosen;3!7 mehrt/verkürzt;4:5 Tage/Jahre
+Prov.10.28|aber|Gegensatz|Ähnliche Wörter für Hoffnung führen zu entgegengesetzten Ergebnissen.|1:4 Harren/Hoffnung;2!5 Gerechten/Gesetzlosen;3!6 Freude/wird zunichte
+Prov.10.29|aber|Gegensatz|Derselbe Weg bedeutet je nach Verhalten Schutz oder Verderben.|1!5 Feste/Untergang;2!6-7 Vollkommenheit/die Frevel tun;3-4>0 Weg Jehovas/mitgedacht
+Prov.10.30|aber|Gegensatz|Beide Aussagen verneinen etwas. Das ergibt für den einen Bestand, für die anderen Verlust.|1!5 Gerechte/Gesetzlosen;2+0 in Ewigkeit/–;3:6 nicht/nicht;4~7-8 wanken/das Land bewohnen
+Prov.10.31|aber|Gegensatz|Das Bild des Wachstums schlägt in das Abschneiden der verkehrten Zunge um.|1:5 Mund/Zunge;2~6 Gerechten/Verkehrtheit;3!7 sproßt/wird ausgerottet;4+0 Weisheit/–
+Prov.10.32|aber|Gegensatz|Verwandte Sprechorgane stehen für gegensätzliche Inhalte der Rede.|1:5 Lippen/Mund;2!6 Gerechten/Gesetzlosen;3+0 verstehen sich auf/–;4!7 Wohlgefälliges/Verkehrtheit
+Ps.1.3|+4|Gegensatz|Der Baum hat einen festen Platz am Wasser, die Spreu treibt der Wind fort. Das zweite Bild kontrastiert den ganzen vorausgehenden Vers.|2!6 Baum/Spreu;3-6!7-9 gepflanzt an Wasserbächen/die der Wind dahintreibt;1~1-5 Und er ist/Nicht so die Gesetzlosen, sondern;7-17+0 Frucht, Blatt und Gelingen/–
+Ps.1.5|noch|Ähnlichkeit|Das zweite Glied übernimmt die verneinte Handlung und bezeichnet die Gemeinschaft, in der die Sünder keinen Bestand haben.|1-2+0 Darum/–;3-4>0 nicht bestehen/mitgedacht;5:7 Gesetzlosen/Sünder;6~8-9 im Gericht/in der Gemeinde der Gerechten
+Ps.1.6|aber|Gegensatz|Der Weg wird wiederholt. Gottes Kenntnis des einen Weges kontrastiert mit dem Vergehen des anderen.|1+0 Denn/–;2-3!8 Jehova kennt/wird vergehen;4=6 Weg/Weg;5!7 Gerechten/Gesetzlosen
+Ps.19.2|und die|Ähnlichkeit|Die Ausdehnung bezeichnet das Himmelsgewölbe. Die zweite Zeile beschreibt Gottes Herrlichkeit anhand seines Werks.|1:8 Himmel/Ausdehnung;2:7 erzählen/verkündet;3-4~5-6 Herrlichkeit Gottes/seiner Hände Werk
+Ps.19.3|und eine|Ähnlichkeit|Tag und Nacht ergänzen sich zu einer ununterbrochenen Folge. Beide geben die Botschaft weiter.|1!5 Tag/Nacht;2!6 dem anderen (Tag)/der anderen (Nacht);3:7 berichtet/meldet;4~8 Rede (es)/Kunde
+Ps.19.8|das Zeugnis|Ähnlichkeit|Zwei Bezeichnungen für Gottes Weisung folgen demselben Muster aus Eigenschaft und Wirkung.|1:6 Gesetz/Zeugnis;2=7 Jehovas/Jehovas;3~8 vollkommen/zuverlässig;4~9 erquickend/macht weise;5~10 Seele/Einfältigen
+Ps.19.9|das Gebot|Ähnlichkeit|Das zweite Glied veranschaulicht die innere Freude durch das Bild heller Augen.|1:6 Vorschriften/Gebot;2=7 Jehovas/Jehovas;3~8 richtig/lauter;4~9 erfreuend/erleuchtend;5~10 Herz/Augen

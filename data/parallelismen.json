@@ -1,0 +1,3972 @@
+[
+  {
+    "mt": "Prov.10.1",
+    "stelle": "Sprüche 10,1",
+    "a": "Ein weiser Sohn erfreut den Vater,",
+    "b": "aber ein törichter Sohn ist seiner Mutter Kummer.",
+    "typ": "Gegensatz",
+    "grund": "Die Weisheit des Sohnes entscheidet darüber, ob die Eltern Freude oder Kummer erleben.",
+    "sicherheit": "hoch",
+    "paare": [
+      {
+        "a": {
+          "glosse": "Sohn",
+          "wort": [
+            {
+              "id": "20rez",
+              "he": "בֵּ֣ן",
+              "lemma": "1121 a",
+              "strong": "H1121"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "Sohn",
+          "wort": [
+            {
+              "id": "20wbu",
+              "he": "וּבֵ֥ן",
+              "lemma": "c/1121 a",
+              "strong": "H1121"
+            }
+          ]
+        },
+        "art": "Wiederholung"
+      },
+      {
+        "a": {
+          "glosse": "weiser",
+          "wort": [
+            {
+              "id": "20HUJ",
+              "he": "חָ֭כָם",
+              "lemma": "2450",
+              "strong": "H2450"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "törichter",
+          "wort": [
+            {
+              "id": "20Bav",
+              "he": "כְּ֝סִ֗יל",
+              "lemma": "3684",
+              "strong": "H3684"
+            }
+          ]
+        },
+        "art": "Gegensatz"
+      },
+      {
+        "a": {
+          "glosse": "erfreut",
+          "wort": [
+            {
+              "id": "20psq",
+              "he": "יְשַׂמַּח",
+              "lemma": "8055",
+              "strong": "H8055"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "Kummer",
+          "wort": [
+            {
+              "id": "20GVi",
+              "he": "תּוּגַ֥ת",
+              "lemma": "8424",
+              "strong": "H8424"
+            }
+          ]
+        },
+        "art": "Gegensatz"
+      },
+      {
+        "a": {
+          "glosse": "Vater",
+          "wort": [
+            {
+              "id": "20WRG",
+              "he": "אָ֑ב",
+              "lemma": "1",
+              "strong": "H1"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "seiner Mutter",
+          "wort": [
+            {
+              "id": "20Csn",
+              "he": "אִמּֽוֹ",
+              "lemma": "517",
+              "strong": "H517"
+            }
+          ]
+        },
+        "art": "Entsprechung"
+      }
+    ]
+  },
+  {
+    "mt": "Prov.10.2",
+    "stelle": "Sprüche 10,2",
+    "a": "Schätze der Gesetzlosigkeit nützen nichts,",
+    "b": "aber Gerechtigkeit errettet vom Tode.",
+    "typ": "Gegensatz",
+    "grund": "Unrecht erworbene Schätze helfen nicht, Gerechtigkeit rettet sogar vor dem Tod.",
+    "sicherheit": "hoch",
+    "paare": [
+      {
+        "a": {
+          "glosse": "Schätze der Gesetzlosigkeit",
+          "wort": [
+            {
+              "id": "20uiF",
+              "he": "אוֹצְר֣וֹת",
+              "lemma": "214",
+              "strong": "H214"
+            },
+            {
+              "id": "20hmQ",
+              "he": "רֶ֑שַׁע",
+              "lemma": "7562",
+              "strong": "H7562"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "Gerechtigkeit",
+          "wort": [
+            {
+              "id": "20pj9",
+              "he": "וּ֝צְדָקָ֗ה",
+              "lemma": "c/6666",
+              "strong": "H6666"
+            }
+          ]
+        },
+        "art": "Gegensatz"
+      },
+      {
+        "a": {
+          "glosse": "nützen nichts",
+          "wort": [
+            {
+              "id": "20R9z",
+              "he": "לֹא",
+              "lemma": "3808",
+              "strong": "H3808"
+            },
+            {
+              "id": "20tn3",
+              "he": "י֭וֹעִילוּ",
+              "lemma": "3276",
+              "strong": "H3276"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "errettet",
+          "wort": [
+            {
+              "id": "20gza",
+              "he": "תַּצִּ֥יל",
+              "lemma": "5337",
+              "strong": "H5337"
+            }
+          ]
+        },
+        "art": "Gegensatz"
+      },
+      {
+        "a": {
+          "glosse": "–",
+          "wort": []
+        },
+        "b": {
+          "glosse": "vom Tode",
+          "wort": [
+            {
+              "id": "20nh4",
+              "he": "מִמָּֽוֶת",
+              "lemma": "m/4194",
+              "strong": "H4194"
+            }
+          ]
+        },
+        "art": "Zusatz"
+      }
+    ]
+  },
+  {
+    "mt": "Prov.10.3",
+    "stelle": "Sprüche 10,3",
+    "a": "Jehova läßt die Seele des Gerechten nicht hungern,",
+    "b": "aber die Gier der Gesetzlosen stößt er hinweg.",
+    "typ": "Gegensatz",
+    "grund": "Jehova stillt den Hunger des einen und weist die Gier der anderen ab.",
+    "sicherheit": "hoch",
+    "paare": [
+      {
+        "a": {
+          "glosse": "Jehova",
+          "wort": [
+            {
+              "id": "20Rr8",
+              "he": "יְ֭הוָה",
+              "lemma": "3068",
+              "strong": "H3068"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "er (mitgemeint)",
+          "wort": []
+        },
+        "art": "Ellipse"
+      },
+      {
+        "a": {
+          "glosse": "Seele",
+          "wort": [
+            {
+              "id": "20q3q",
+              "he": "נֶ֣פֶשׁ",
+              "lemma": "5315",
+              "strong": "H5315"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "Gier",
+          "wort": [
+            {
+              "id": "20mM8",
+              "he": "וְהַוַּ֖ת",
+              "lemma": "c/1942",
+              "strong": "H1942"
+            }
+          ]
+        },
+        "art": "Entsprechung"
+      },
+      {
+        "a": {
+          "glosse": "Gerechten",
+          "wort": [
+            {
+              "id": "20zBj",
+              "he": "צַדִּ֑יק",
+              "lemma": "6662",
+              "strong": "H6662"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "Gesetzlosen",
+          "wort": [
+            {
+              "id": "20Boi",
+              "he": "רְשָׁעִ֣ים",
+              "lemma": "7563",
+              "strong": "H7563"
+            }
+          ]
+        },
+        "art": "Gegensatz"
+      },
+      {
+        "a": {
+          "glosse": "läßt nicht hungern",
+          "wort": [
+            {
+              "id": "20yip",
+              "he": "לֹֽא",
+              "lemma": "3808",
+              "strong": "H3808"
+            },
+            {
+              "id": "20yhX",
+              "he": "יַרְעִ֣יב",
+              "lemma": "7456",
+              "strong": "H7456"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "stößt hinweg",
+          "wort": [
+            {
+              "id": "209tu",
+              "he": "יֶהְדֹּֽף",
+              "lemma": "1920",
+              "strong": "H1920"
+            }
+          ]
+        },
+        "art": "Gegensatz"
+      }
+    ]
+  },
+  {
+    "mt": "Prov.10.4",
+    "stelle": "Sprüche 10,4",
+    "a": "Wer mit lässiger Hand schafft, wird arm;",
+    "b": "aber die Hand der Fleißigen macht reich.",
+    "typ": "Gegensatz",
+    "grund": "Zwei Bezeichnungen für die Hand verbinden gegensätzliche Arbeitsweisen mit ihren Folgen.",
+    "sicherheit": "hoch",
+    "paare": [
+      {
+        "a": {
+          "glosse": "Hand",
+          "wort": [
+            {
+              "id": "20U6p",
+              "he": "כַף",
+              "lemma": "3709",
+              "strong": "H3709"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "Hand",
+          "wort": [
+            {
+              "id": "20zuP",
+              "he": "וְיַ֖ד",
+              "lemma": "c/3027",
+              "strong": "H3027"
+            }
+          ]
+        },
+        "art": "Ähnlichkeit"
+      },
+      {
+        "a": {
+          "glosse": "lässiger",
+          "wort": [
+            {
+              "id": "20gi1",
+              "he": "רְמִיָּ֑ה",
+              "lemma": "7423 b",
+              "strong": "H7423"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "der Fleißigen",
+          "wort": [
+            {
+              "id": "20RH3",
+              "he": "חָרוּצִ֣ים",
+              "lemma": "2742 a",
+              "strong": "H2742"
+            }
+          ]
+        },
+        "art": "Gegensatz"
+      },
+      {
+        "a": {
+          "glosse": "wird arm",
+          "wort": [
+            {
+              "id": "20cJ2",
+              "he": "רָ֗אשׁ",
+              "lemma": "7326",
+              "strong": "H7326"
+            },
+            {
+              "id": "20qwa",
+              "he": "עֹשֶׂ֥ה",
+              "lemma": "6213 a",
+              "strong": "H6213"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "macht reich",
+          "wort": [
+            {
+              "id": "20tap",
+              "he": "תַּעֲשִֽׁיר",
+              "lemma": "6238",
+              "strong": "H6238"
+            }
+          ]
+        },
+        "art": "Gegensatz"
+      }
+    ]
+  },
+  {
+    "mt": "Prov.10.5",
+    "stelle": "Sprüche 10,5",
+    "a": "Wer im Sommer einsammelt, ist ein einsichtsvoller Sohn;",
+    "b": "wer zur Erntezeit in tiefem Schlafe liegt, ist ein Sohn, der Schande bringt.",
+    "typ": "Gegensatz",
+    "grund": "Die gleiche Erntezeit macht den Unterschied zwischen Sammeln und Schlafen sichtbar.",
+    "sicherheit": "hoch",
+    "paare": [
+      {
+        "a": {
+          "glosse": "einsammelt",
+          "wort": [
+            {
+              "id": "20dpu",
+              "he": "אֹגֵ֣ר",
+              "lemma": "103",
+              "strong": "H103"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "in tiefem Schlafe liegt",
+          "wort": [
+            {
+              "id": "20RYi",
+              "he": "נִרְדָּ֥ם",
+              "lemma": "7290",
+              "strong": "H7290"
+            }
+          ]
+        },
+        "art": "Gegensatz"
+      },
+      {
+        "a": {
+          "glosse": "im Sommer",
+          "wort": [
+            {
+              "id": "20bEm",
+              "he": "בַּ֭קַּיִץ",
+              "lemma": "b/7019",
+              "strong": "H7019"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "zur Erntezeit",
+          "wort": [
+            {
+              "id": "20VMS",
+              "he": "בַּ֝קָּצִ֗יר",
+              "lemma": "b/7105 a",
+              "strong": "H7105"
+            }
+          ]
+        },
+        "art": "Ähnlichkeit"
+      },
+      {
+        "a": {
+          "glosse": "Sohn",
+          "wort": [
+            {
+              "id": "20jsC",
+              "he": "בֵּ֣ן",
+              "lemma": "1121 a",
+              "strong": "H1121"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "Sohn",
+          "wort": [
+            {
+              "id": "20WwP",
+              "he": "בֵּ֣ן",
+              "lemma": "1121 a",
+              "strong": "H1121"
+            }
+          ]
+        },
+        "art": "Wiederholung"
+      },
+      {
+        "a": {
+          "glosse": "einsichtsvoller",
+          "wort": [
+            {
+              "id": "20VLV",
+              "he": "מַשְׂכִּ֑יל",
+              "lemma": "7919 a",
+              "strong": "H7919"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "der Schande bringt",
+          "wort": [
+            {
+              "id": "209hJ",
+              "he": "מֵבִֽישׁ",
+              "lemma": "954",
+              "strong": "H954"
+            }
+          ]
+        },
+        "art": "Gegensatz"
+      }
+    ]
+  },
+  {
+    "mt": "Prov.10.6",
+    "stelle": "Sprüche 10,6",
+    "a": "Dem Haupte des Gerechten werden Segnungen zuteil,",
+    "b": "aber den Mund der Gesetzlosen bedeckt Gewalttat.",
+    "typ": "Gegensatz",
+    "grund": "Segen und Gewalt werden an unterschiedlichen Körperteilen veranschaulicht. Die Satzrollen im zweiten Glied sind mehrdeutig.",
+    "sicherheit": "mittel",
+    "paare": [
+      {
+        "a": {
+          "glosse": "Segnungen",
+          "wort": [
+            {
+              "id": "20wDc",
+              "he": "בְּ֭רָכוֹת",
+              "lemma": "1293",
+              "strong": "H1293"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "Gewalttat",
+          "wort": [
+            {
+              "id": "20xVG",
+              "he": "חָמָֽס",
+              "lemma": "2555",
+              "strong": "H2555"
+            }
+          ]
+        },
+        "art": "Gegensatz"
+      },
+      {
+        "a": {
+          "glosse": "Haupte",
+          "wort": [
+            {
+              "id": "201ME",
+              "he": "לְרֹ֣אשׁ",
+              "lemma": "l/7218 a",
+              "strong": "H7218"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "Mund",
+          "wort": [
+            {
+              "id": "20Eya",
+              "he": "וּפִ֥י",
+              "lemma": "c/6310",
+              "strong": "H6310"
+            }
+          ]
+        },
+        "art": "Entsprechung"
+      },
+      {
+        "a": {
+          "glosse": "Gerechten",
+          "wort": [
+            {
+              "id": "20bxs",
+              "he": "צַדִּ֑יק",
+              "lemma": "6662",
+              "strong": "H6662"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "Gesetzlosen",
+          "wort": [
+            {
+              "id": "20bTU",
+              "he": "רְ֝שָׁעִ֗ים",
+              "lemma": "7563",
+              "strong": "H7563"
+            }
+          ]
+        },
+        "art": "Gegensatz"
+      },
+      {
+        "a": {
+          "glosse": "–",
+          "wort": []
+        },
+        "b": {
+          "glosse": "bedeckt",
+          "wort": [
+            {
+              "id": "20Wzj",
+              "he": "יְכַסֶּ֥ה",
+              "lemma": "3680",
+              "strong": "H3680"
+            }
+          ]
+        },
+        "art": "Zusatz"
+      }
+    ]
+  },
+  {
+    "mt": "Prov.10.7",
+    "stelle": "Sprüche 10,7",
+    "a": "Das Gedächtnis des Gerechten ist zum Segen,",
+    "b": "aber der Name der Gesetzlosen verwest.",
+    "typ": "Gegensatz",
+    "grund": "Der Ruf des einen bleibt ein Segen, der des anderen zerfällt.",
+    "sicherheit": "hoch",
+    "paare": [
+      {
+        "a": {
+          "glosse": "Gedächtnis",
+          "wort": [
+            {
+              "id": "20Ehm",
+              "he": "זֵ֣כֶר",
+              "lemma": "2143",
+              "strong": "H2143"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "Name",
+          "wort": [
+            {
+              "id": "20e88",
+              "he": "וְשֵׁ֖ם",
+              "lemma": "c/8034",
+              "strong": "H8034"
+            }
+          ]
+        },
+        "art": "Ähnlichkeit"
+      },
+      {
+        "a": {
+          "glosse": "Gerechten",
+          "wort": [
+            {
+              "id": "20CAK",
+              "he": "צַ֭דִּיק",
+              "lemma": "6662",
+              "strong": "H6662"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "Gesetzlosen",
+          "wort": [
+            {
+              "id": "20f25",
+              "he": "רְשָׁעִ֣ים",
+              "lemma": "7563",
+              "strong": "H7563"
+            }
+          ]
+        },
+        "art": "Gegensatz"
+      },
+      {
+        "a": {
+          "glosse": "zum Segen",
+          "wort": [
+            {
+              "id": "20o3f",
+              "he": "לִבְרָכָ֑ה",
+              "lemma": "l/1293",
+              "strong": "H1293"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "verwest",
+          "wort": [
+            {
+              "id": "20Hww",
+              "he": "יִרְקָֽב",
+              "lemma": "7537",
+              "strong": "H7537"
+            }
+          ]
+        },
+        "art": "Gegensatz"
+      }
+    ]
+  },
+  {
+    "mt": "Prov.10.8",
+    "stelle": "Sprüche 10,8",
+    "a": "Wer weisen Herzens ist, nimmt Gebote an;",
+    "b": "aber ein närrischer Schwätzer kommt zu Fall.",
+    "typ": "Gegensatz",
+    "grund": "Innere Weisheit öffnet für Gebote, törichtes Reden führt zum Sturz.",
+    "sicherheit": "hoch",
+    "paare": [
+      {
+        "a": {
+          "glosse": "weisen",
+          "wort": [
+            {
+              "id": "20TVz",
+              "he": "חֲכַם",
+              "lemma": "2450",
+              "strong": "H2450"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "närrischer",
+          "wort": [
+            {
+              "id": "20iiv",
+              "he": "וֶאֱוִ֥יל",
+              "lemma": "c/191",
+              "strong": "H191"
+            }
+          ]
+        },
+        "art": "Gegensatz"
+      },
+      {
+        "a": {
+          "glosse": "Herzens",
+          "wort": [
+            {
+              "id": "20LRb",
+              "he": "לֵ֭ב",
+              "lemma": "3820 a",
+              "strong": "H3820"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "Lippen (Schwätzer)",
+          "wort": [
+            {
+              "id": "20CVL",
+              "he": "שְׂ֝פָתַ֗יִם",
+              "lemma": "8193",
+              "strong": "H8193"
+            }
+          ]
+        },
+        "art": "Entsprechung"
+      },
+      {
+        "a": {
+          "glosse": "nimmt Gebote an",
+          "wort": [
+            {
+              "id": "20HAt",
+              "he": "יִקַּ֣ח",
+              "lemma": "3947",
+              "strong": "H3947"
+            },
+            {
+              "id": "20nGv",
+              "he": "מִצְוֺ֑ת",
+              "lemma": "4687",
+              "strong": "H4687"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "kommt zu Fall",
+          "wort": [
+            {
+              "id": "209vz",
+              "he": "יִלָּבֵֽט",
+              "lemma": "3832",
+              "strong": "H3832"
+            }
+          ]
+        },
+        "art": "Gegensatz"
+      }
+    ]
+  },
+  {
+    "mt": "Prov.10.9",
+    "stelle": "Sprüche 10,9",
+    "a": "Wer in Vollkommenheit wandelt, wandelt sicher;",
+    "b": "wer aber seine Wege krümmt, wird bekannt werden.",
+    "typ": "Gegensatz",
+    "grund": "Sicheres Gehen steht der drohenden Entlarvung gegenüber.",
+    "sicherheit": "hoch",
+    "paare": [
+      {
+        "a": {
+          "glosse": "in Vollkommenheit wandelt",
+          "wort": [
+            {
+              "id": "20NTb",
+              "he": "הוֹלֵ֣ךְ",
+              "lemma": "1980",
+              "strong": "H1980"
+            },
+            {
+              "id": "20cvb",
+              "he": "בַּ֭תֹּם",
+              "lemma": "b/8537",
+              "strong": "H8537"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "seine Wege krümmt",
+          "wort": [
+            {
+              "id": "20uMM",
+              "he": "וּמְעַקֵּ֥שׁ",
+              "lemma": "c/6140",
+              "strong": "H6140"
+            },
+            {
+              "id": "20XBy",
+              "he": "דְּ֝רָכָ֗יו",
+              "lemma": "1870",
+              "strong": "H1870"
+            }
+          ]
+        },
+        "art": "Gegensatz"
+      },
+      {
+        "a": {
+          "glosse": "wandelt sicher",
+          "wort": [
+            {
+              "id": "20B7J",
+              "he": "יֵ֣לֶךְ",
+              "lemma": "3212",
+              "strong": "H3212"
+            },
+            {
+              "id": "20XBu",
+              "he": "בֶּ֑טַח",
+              "lemma": "983",
+              "strong": "H983"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "wird bekannt werden",
+          "wort": [
+            {
+              "id": "20Gch",
+              "he": "יִוָּדֵֽעַ",
+              "lemma": "3045",
+              "strong": "H3045"
+            }
+          ]
+        },
+        "art": "Gegensatz"
+      }
+    ]
+  },
+  {
+    "mt": "Prov.10.10",
+    "stelle": "Sprüche 10,10",
+    "a": "Wer mit den Augen zwinkt, verursacht Kränkung;",
+    "b": "und ein närrischer Schwätzer kommt zu Fall.",
+    "typ": "Ergänzung",
+    "grund": "Beide Gesten der Kommunikation schaden. Der erste Schaden trifft andere, der zweite den Sprecher selbst.",
+    "sicherheit": "mittel",
+    "paare": [
+      {
+        "a": {
+          "glosse": "mit den Augen zwinkt",
+          "wort": [
+            {
+              "id": "20tZs",
+              "he": "קֹ֣רֵֽץ",
+              "lemma": "7169",
+              "strong": "H7169"
+            },
+            {
+              "id": "20Sx5",
+              "he": "עַ֭יִן",
+              "lemma": "5869 a",
+              "strong": "H5869"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "närrischer Schwätzer",
+          "wort": [
+            {
+              "id": "2063V",
+              "he": "וֶאֱוִ֥יל",
+              "lemma": "c/191",
+              "strong": "H191"
+            },
+            {
+              "id": "20xVx",
+              "he": "שְׂ֝פָתַ֗יִם",
+              "lemma": "8193",
+              "strong": "H8193"
+            }
+          ]
+        },
+        "art": "Entsprechung"
+      },
+      {
+        "a": {
+          "glosse": "verursacht Kränkung",
+          "wort": [
+            {
+              "id": "20mYa",
+              "he": "יִתֵּ֣ן",
+              "lemma": "5414",
+              "strong": "H5414"
+            },
+            {
+              "id": "20Fc9",
+              "he": "עַצָּ֑בֶת",
+              "lemma": "6094",
+              "strong": "H6094"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "kommt zu Fall",
+          "wort": [
+            {
+              "id": "20ZMa",
+              "he": "יִלָּבֵֽט",
+              "lemma": "3832",
+              "strong": "H3832"
+            }
+          ]
+        },
+        "art": "Entsprechung"
+      }
+    ]
+  },
+  {
+    "mt": "Prov.10.11",
+    "stelle": "Sprüche 10,11",
+    "a": "Ein Born des Lebens ist der Mund des Gerechten,",
+    "b": "aber den Mund der Gesetzlosen bedeckt Gewalttat.",
+    "typ": "Gegensatz",
+    "grund": "Dasselbe Organ verbindet die Bilder von Leben und Gewalt.",
+    "sicherheit": "hoch",
+    "paare": [
+      {
+        "a": {
+          "glosse": "Mund",
+          "wort": [
+            {
+              "id": "20QzN",
+              "he": "פִּ֣י",
+              "lemma": "6310",
+              "strong": "H6310"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "Mund",
+          "wort": [
+            {
+              "id": "20s54",
+              "he": "וּפִ֥י",
+              "lemma": "c/6310",
+              "strong": "H6310"
+            }
+          ]
+        },
+        "art": "Wiederholung"
+      },
+      {
+        "a": {
+          "glosse": "Gerechten",
+          "wort": [
+            {
+              "id": "20zQg",
+              "he": "צַדִּ֑יק",
+              "lemma": "6662",
+              "strong": "H6662"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "Gesetzlosen",
+          "wort": [
+            {
+              "id": "20ZxQ",
+              "he": "רְ֝שָׁעִ֗ים",
+              "lemma": "7563",
+              "strong": "H7563"
+            }
+          ]
+        },
+        "art": "Gegensatz"
+      },
+      {
+        "a": {
+          "glosse": "Born des Lebens",
+          "wort": [
+            {
+              "id": "20K9n",
+              "he": "מְק֣וֹר",
+              "lemma": "4726",
+              "strong": "H4726"
+            },
+            {
+              "id": "20rsj",
+              "he": "חַ֭יִּים",
+              "lemma": "2416 e",
+              "strong": "H2416"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "bedeckt Gewalttat",
+          "wort": [
+            {
+              "id": "20mBQ",
+              "he": "יְכַסֶּ֥ה",
+              "lemma": "3680",
+              "strong": "H3680"
+            },
+            {
+              "id": "20kmu",
+              "he": "חָמָֽס",
+              "lemma": "2555",
+              "strong": "H2555"
+            }
+          ]
+        },
+        "art": "Gegensatz"
+      }
+    ]
+  },
+  {
+    "mt": "Prov.10.12",
+    "stelle": "Sprüche 10,12",
+    "a": "Haß erregt Zwietracht,",
+    "b": "aber Liebe deckt alle Übertretungen zu.",
+    "typ": "Gegensatz",
+    "grund": "In umgekehrter Reihenfolge werden die Antriebe genannt. Hass entfacht Streit, Liebe lässt Verfehlungen ruhen.",
+    "sicherheit": "hoch",
+    "paare": [
+      {
+        "a": {
+          "glosse": "Haß",
+          "wort": [
+            {
+              "id": "20Rpd",
+              "he": "שִׂ֭נְאָה",
+              "lemma": "8135",
+              "strong": "H8135"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "Liebe",
+          "wort": [
+            {
+              "id": "20bE4",
+              "he": "אַהֲבָֽה",
+              "lemma": "160",
+              "strong": "H160"
+            }
+          ]
+        },
+        "art": "Gegensatz"
+      },
+      {
+        "a": {
+          "glosse": "erregt",
+          "wort": [
+            {
+              "id": "202xG",
+              "he": "תְּעוֹרֵ֣ר",
+              "lemma": "5782",
+              "strong": "H5782"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "deckt zu",
+          "wort": [
+            {
+              "id": "207zA",
+              "he": "תְּכַסֶּ֥ה",
+              "lemma": "3680",
+              "strong": "H3680"
+            }
+          ]
+        },
+        "art": "Gegensatz"
+      },
+      {
+        "a": {
+          "glosse": "Zwietracht",
+          "wort": [
+            {
+              "id": "20ex2",
+              "he": "מְדָנִ֑ים",
+              "lemma": "4090",
+              "strong": "H4090"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "alle Übertretungen",
+          "wort": [
+            {
+              "id": "203VA",
+              "he": "וְעַ֥ל",
+              "lemma": "c/5921 a",
+              "strong": "H5921"
+            },
+            {
+              "id": "20XVR",
+              "he": "כָּל",
+              "lemma": "3605",
+              "strong": "H3605"
+            },
+            {
+              "id": "20Lx1",
+              "he": "פְּ֝שָׁעִ֗ים",
+              "lemma": "6588",
+              "strong": "H6588"
+            }
+          ]
+        },
+        "art": "Entsprechung"
+      }
+    ]
+  },
+  {
+    "mt": "Prov.10.13",
+    "stelle": "Sprüche 10,13",
+    "a": "Auf den Lippen des Verständigen wird Weisheit gefunden;",
+    "b": "aber der Stock gebührt dem Rücken des Unverständigen.",
+    "typ": "Gegensatz",
+    "grund": "An den Lippen zeigt sich Einsicht, am Rücken erfährt der Unverständige Züchtigung.",
+    "sicherheit": "hoch",
+    "paare": [
+      {
+        "a": {
+          "glosse": "Lippen",
+          "wort": [
+            {
+              "id": "20qcU",
+              "he": "בְּשִׂפְתֵ֣י",
+              "lemma": "b/8193",
+              "strong": "H8193"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "Rücken",
+          "wort": [
+            {
+              "id": "20NLe",
+              "he": "לְגֵ֣ו",
+              "lemma": "l/1460 a",
+              "strong": "H1460"
+            }
+          ]
+        },
+        "art": "Entsprechung"
+      },
+      {
+        "a": {
+          "glosse": "Verständigen",
+          "wort": [
+            {
+              "id": "208e9",
+              "he": "נָ֭בוֹן",
+              "lemma": "995",
+              "strong": "H995"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "Unverständigen",
+          "wort": [
+            {
+              "id": "20GtD",
+              "he": "חֲסַר",
+              "lemma": "2638",
+              "strong": "H2638"
+            },
+            {
+              "id": "20mwz",
+              "he": "לֵֽב",
+              "lemma": "3820 a",
+              "strong": "H3820"
+            }
+          ]
+        },
+        "art": "Gegensatz"
+      },
+      {
+        "a": {
+          "glosse": "Weisheit gefunden",
+          "wort": [
+            {
+              "id": "20iuc",
+              "he": "תִּמָּצֵ֣א",
+              "lemma": "4672",
+              "strong": "H4672"
+            },
+            {
+              "id": "204pW",
+              "he": "חָכְמָ֑ה",
+              "lemma": "2451",
+              "strong": "H2451"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "Stock",
+          "wort": [
+            {
+              "id": "20tDy",
+              "he": "וְ֝שֵׁ֗בֶט",
+              "lemma": "c/7626",
+              "strong": "H7626"
+            }
+          ]
+        },
+        "art": "Entsprechung"
+      }
+    ]
+  },
+  {
+    "mt": "Prov.10.14",
+    "stelle": "Sprüche 10,14",
+    "a": "Die Weisen bewahren Erkenntnis auf,",
+    "b": "aber der Mund des Narren ist drohender Unglücksfall.",
+    "typ": "Gegensatz",
+    "grund": "Bewahrtes Wissen steht der Gefahr unbedachten Redens gegenüber.",
+    "sicherheit": "hoch",
+    "paare": [
+      {
+        "a": {
+          "glosse": "Weisen",
+          "wort": [
+            {
+              "id": "20v4c",
+              "he": "חֲכָמִ֥ים",
+              "lemma": "2450",
+              "strong": "H2450"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "Narren",
+          "wort": [
+            {
+              "id": "20G3b",
+              "he": "אֱ֝וִיל",
+              "lemma": "191",
+              "strong": "H191"
+            }
+          ]
+        },
+        "art": "Gegensatz"
+      },
+      {
+        "a": {
+          "glosse": "bewahren Erkenntnis auf",
+          "wort": [
+            {
+              "id": "20SkK",
+              "he": "יִצְפְּנוּ",
+              "lemma": "6845",
+              "strong": "H6845"
+            },
+            {
+              "id": "205xn",
+              "he": "דָ֑עַת",
+              "lemma": "1847",
+              "strong": "H1847"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "drohender Unglücksfall",
+          "wort": [
+            {
+              "id": "20i4K",
+              "he": "מְחִתָּ֥ה",
+              "lemma": "4288",
+              "strong": "H4288"
+            },
+            {
+              "id": "20Vhq",
+              "he": "קְרֹבָֽה",
+              "lemma": "7138",
+              "strong": "H7138"
+            }
+          ]
+        },
+        "art": "Gegensatz"
+      },
+      {
+        "a": {
+          "glosse": "–",
+          "wort": []
+        },
+        "b": {
+          "glosse": "Mund",
+          "wort": [
+            {
+              "id": "20U8y",
+              "he": "וּפִֽי",
+              "lemma": "c/6310",
+              "strong": "H6310"
+            }
+          ]
+        },
+        "art": "Zusatz"
+      }
+    ]
+  },
+  {
+    "mt": "Prov.10.15",
+    "stelle": "Sprüche 10,15",
+    "a": "Der Wohlstand des Reichen ist seine feste Stadt,",
+    "b": "der Unglücksfall der Geringen ihre Armut.",
+    "typ": "Gegensatz",
+    "grund": "Die Vermögenslage rahmt den Vers, Schutz und Untergang stehen innen.",
+    "sicherheit": "hoch",
+    "paare": [
+      {
+        "a": {
+          "glosse": "Wohlstand",
+          "wort": [
+            {
+              "id": "208w5",
+              "he": "ה֣וֹן",
+              "lemma": "1952",
+              "strong": "H1952"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "Armut",
+          "wort": [
+            {
+              "id": "20KyH",
+              "he": "רֵישָֽׁם",
+              "lemma": "7389 a",
+              "strong": "H7389"
+            }
+          ]
+        },
+        "art": "Gegensatz"
+      },
+      {
+        "a": {
+          "glosse": "Reichen",
+          "wort": [
+            {
+              "id": "20XKu",
+              "he": "עָ֭שִׁיר",
+              "lemma": "6223",
+              "strong": "H6223"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "Geringen",
+          "wort": [
+            {
+              "id": "20DBw",
+              "he": "דַּלִּ֣ים",
+              "lemma": "1800",
+              "strong": "H1800"
+            }
+          ]
+        },
+        "art": "Gegensatz"
+      },
+      {
+        "a": {
+          "glosse": "feste Stadt",
+          "wort": [
+            {
+              "id": "20N3Z",
+              "he": "קִרְיַ֣ת",
+              "lemma": "7151",
+              "strong": "H7151"
+            },
+            {
+              "id": "2072P",
+              "he": "עֻזּ֑וֹ",
+              "lemma": "5797",
+              "strong": "H5797"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "Unglücksfall",
+          "wort": [
+            {
+              "id": "20u1j",
+              "he": "מְחִתַּ֖ת",
+              "lemma": "4288",
+              "strong": "H4288"
+            }
+          ]
+        },
+        "art": "Gegensatz"
+      }
+    ]
+  },
+  {
+    "mt": "Prov.10.16",
+    "stelle": "Sprüche 10,16",
+    "a": "Der Erwerb des Gerechten gereicht zum Leben,",
+    "b": "der Ertrag des Gesetzlosen zur Sünde.",
+    "typ": "Gegensatz",
+    "grund": "Ähnliche Erwerbsbegriffe führen je nach Person zu verschiedenen Zielen.",
+    "sicherheit": "hoch",
+    "paare": [
+      {
+        "a": {
+          "glosse": "Erwerb",
+          "wort": [
+            {
+              "id": "20sK9",
+              "he": "פְּעֻלַּ֣ת",
+              "lemma": "6468",
+              "strong": "H6468"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "Ertrag",
+          "wort": [
+            {
+              "id": "20NRv",
+              "he": "תְּבוּאַ֖ת",
+              "lemma": "8393",
+              "strong": "H8393"
+            }
+          ]
+        },
+        "art": "Ähnlichkeit"
+      },
+      {
+        "a": {
+          "glosse": "Gerechten",
+          "wort": [
+            {
+              "id": "20soG",
+              "he": "צַדִּ֣יק",
+              "lemma": "6662",
+              "strong": "H6662"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "Gesetzlosen",
+          "wort": [
+            {
+              "id": "20fdT",
+              "he": "רָשָׁ֣ע",
+              "lemma": "7563",
+              "strong": "H7563"
+            }
+          ]
+        },
+        "art": "Gegensatz"
+      },
+      {
+        "a": {
+          "glosse": "zum Leben",
+          "wort": [
+            {
+              "id": "20Ggv",
+              "he": "לְחַיִּ֑ים",
+              "lemma": "l/2416 e",
+              "strong": "H2416"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "zur Sünde",
+          "wort": [
+            {
+              "id": "20qex",
+              "he": "לְחַטָּֽאת",
+              "lemma": "l/2403 b",
+              "strong": "H2403"
+            }
+          ]
+        },
+        "art": "Gegensatz"
+      }
+    ]
+  },
+  {
+    "mt": "Prov.10.17",
+    "stelle": "Sprüche 10,17",
+    "a": "Es ist der Pfad zum Leben, wenn einer Unterweisung beachtet;",
+    "b": "wer aber Zucht unbeachtet läßt, geht irre.",
+    "typ": "Gegensatz",
+    "grund": "Die Reaktion auf Zurechtweisung entscheidet über die Richtung des Weges.",
+    "sicherheit": "hoch",
+    "paare": [
+      {
+        "a": {
+          "glosse": "Pfad zum Leben",
+          "wort": [
+            {
+              "id": "20GE5",
+              "he": "אֹ֣רַח",
+              "lemma": "734",
+              "strong": "H734"
+            },
+            {
+              "id": "204oz",
+              "he": "לְ֭חַיִּים",
+              "lemma": "l/2416 e",
+              "strong": "H2416"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "geht irre",
+          "wort": [
+            {
+              "id": "20xRq",
+              "he": "מַתְעֶֽה",
+              "lemma": "8582",
+              "strong": "H8582"
+            }
+          ]
+        },
+        "art": "Gegensatz"
+      },
+      {
+        "a": {
+          "glosse": "beachtet",
+          "wort": [
+            {
+              "id": "206kG",
+              "he": "שׁוֹמֵ֣ר",
+              "lemma": "8104",
+              "strong": "H8104"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "unbeachtet läßt",
+          "wort": [
+            {
+              "id": "206jv",
+              "he": "וְעוֹזֵ֖ב",
+              "lemma": "c/5800 a",
+              "strong": "H5800"
+            }
+          ]
+        },
+        "art": "Gegensatz"
+      },
+      {
+        "a": {
+          "glosse": "Unterweisung",
+          "wort": [
+            {
+              "id": "20Wuj",
+              "he": "מוּסָ֑ר",
+              "lemma": "4148",
+              "strong": "H4148"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "Zucht",
+          "wort": [
+            {
+              "id": "20WSR",
+              "he": "תּוֹכַ֣חַת",
+              "lemma": "8433 b",
+              "strong": "H8433"
+            }
+          ]
+        },
+        "art": "Ähnlichkeit"
+      }
+    ]
+  },
+  {
+    "mt": "Prov.10.18",
+    "stelle": "Sprüche 10,18",
+    "a": "Wer Haß verbirgt, hat Lügenlippen;",
+    "b": "und wer Verleumdung ausbringt, ist ein Tor.",
+    "typ": "Ergänzung",
+    "grund": "Verbergen und Verbreiten sind gegenläufige Formen schädlicher Rede.",
+    "sicherheit": "hoch",
+    "paare": [
+      {
+        "a": {
+          "glosse": "verbirgt",
+          "wort": [
+            {
+              "id": "20xiv",
+              "he": "מְכַסֶּ֣ה",
+              "lemma": "3680",
+              "strong": "H3680"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "ausbringt",
+          "wort": [
+            {
+              "id": "20WPN",
+              "he": "וּמוֹצִ֥א",
+              "lemma": "c/3318",
+              "strong": "H3318"
+            }
+          ]
+        },
+        "art": "Gegensatz"
+      },
+      {
+        "a": {
+          "glosse": "Haß",
+          "wort": [
+            {
+              "id": "20Vhb",
+              "he": "שִׂ֭נְאָה",
+              "lemma": "8135",
+              "strong": "H8135"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "Verleumdung",
+          "wort": [
+            {
+              "id": "20zbb",
+              "he": "דִ֝בָּ֗ה",
+              "lemma": "1681",
+              "strong": "H1681"
+            }
+          ]
+        },
+        "art": "Entsprechung"
+      },
+      {
+        "a": {
+          "glosse": "hat Lügenlippen",
+          "wort": [
+            {
+              "id": "20Kra",
+              "he": "שִׂפְתֵי",
+              "lemma": "8193",
+              "strong": "H8193"
+            },
+            {
+              "id": "20FB9",
+              "he": "שָׁ֑קֶר",
+              "lemma": "8267",
+              "strong": "H8267"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "ist ein Tor",
+          "wort": [
+            {
+              "id": "20W6k",
+              "he": "ה֣וּא",
+              "lemma": "1931",
+              "strong": "H1931"
+            },
+            {
+              "id": "20dcc",
+              "he": "כְסִֽיל",
+              "lemma": "3684",
+              "strong": "H3684"
+            }
+          ]
+        },
+        "art": "Entsprechung"
+      }
+    ]
+  },
+  {
+    "mt": "Prov.10.19",
+    "stelle": "Sprüche 10,19",
+    "a": "Bei der Menge der Worte fehlt Übertretung nicht;",
+    "b": "wer aber seine Lippen zurückhält, ist einsichtsvoll.",
+    "typ": "Gegensatz",
+    "grund": "Der Gefahr vieler Worte begegnet der Einsichtige durch Zurückhaltung.",
+    "sicherheit": "hoch",
+    "paare": [
+      {
+        "a": {
+          "glosse": "Menge der Worte",
+          "wort": [
+            {
+              "id": "203fz",
+              "he": "בְּרֹ֣ב",
+              "lemma": "b/7230",
+              "strong": "H7230"
+            },
+            {
+              "id": "20pV4",
+              "he": "דְּ֭בָרִים",
+              "lemma": "1697",
+              "strong": "H1697"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "Lippen zurückhält",
+          "wort": [
+            {
+              "id": "20t9z",
+              "he": "וְחֹשֵׂ֖ךְ",
+              "lemma": "c/2820",
+              "strong": "H2820"
+            },
+            {
+              "id": "20whu",
+              "he": "שְׂפָתָ֣יו",
+              "lemma": "8193",
+              "strong": "H8193"
+            }
+          ]
+        },
+        "art": "Gegensatz"
+      },
+      {
+        "a": {
+          "glosse": "fehlt Übertretung nicht",
+          "wort": [
+            {
+              "id": "20K76",
+              "he": "לֹ֣א",
+              "lemma": "3808",
+              "strong": "H3808"
+            },
+            {
+              "id": "20Xvh",
+              "he": "יֶחְדַּל",
+              "lemma": "2308",
+              "strong": "H2308"
+            },
+            {
+              "id": "20F23",
+              "he": "פָּ֑שַׁע",
+              "lemma": "6588",
+              "strong": "H6588"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "einsichtsvoll",
+          "wort": [
+            {
+              "id": "20ose",
+              "he": "מַשְׂכִּֽיל",
+              "lemma": "7919 a",
+              "strong": "H7919"
+            }
+          ]
+        },
+        "art": "Gegensatz"
+      }
+    ]
+  },
+  {
+    "mt": "Prov.10.20",
+    "stelle": "Sprüche 10,20",
+    "a": "Die Zunge des Gerechten ist auserlesenes Silber,",
+    "b": "der Verstand der Gesetzlosen ist wenig wert.",
+    "typ": "Gegensatz",
+    "grund": "Ein Edelmetall veranschaulicht den Wert der Rede gegenüber dem geringen Wert des Denkens.",
+    "sicherheit": "hoch",
+    "paare": [
+      {
+        "a": {
+          "glosse": "auserlesenes Silber",
+          "wort": [
+            {
+              "id": "20min",
+              "he": "כֶּ֣סֶף",
+              "lemma": "3701",
+              "strong": "H3701"
+            },
+            {
+              "id": "20iic",
+              "he": "נִ֭בְחָר",
+              "lemma": "977",
+              "strong": "H977"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "wenig wert",
+          "wort": [
+            {
+              "id": "20AB9",
+              "he": "כִּמְעָֽט",
+              "lemma": "k/4592",
+              "strong": "H4592"
+            }
+          ]
+        },
+        "art": "Gegensatz"
+      },
+      {
+        "a": {
+          "glosse": "Zunge",
+          "wort": [
+            {
+              "id": "20uQX",
+              "he": "לְשׁ֣וֹן",
+              "lemma": "3956",
+              "strong": "H3956"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "Verstand",
+          "wort": [
+            {
+              "id": "20gRQ",
+              "he": "לֵ֖ב",
+              "lemma": "3820 a",
+              "strong": "H3820"
+            }
+          ]
+        },
+        "art": "Entsprechung"
+      },
+      {
+        "a": {
+          "glosse": "Gerechten",
+          "wort": [
+            {
+              "id": "20fqr",
+              "he": "צַדִּ֑יק",
+              "lemma": "6662",
+              "strong": "H6662"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "Gesetzlosen",
+          "wort": [
+            {
+              "id": "20oC6",
+              "he": "רְשָׁעִ֣ים",
+              "lemma": "7563",
+              "strong": "H7563"
+            }
+          ]
+        },
+        "art": "Gegensatz"
+      }
+    ]
+  },
+  {
+    "mt": "Prov.10.21",
+    "stelle": "Sprüche 10,21",
+    "a": "Die Lippen des Gerechten weiden viele,",
+    "b": "aber die Narren sterben durch Mangel an Verstand.",
+    "typ": "Gegensatz",
+    "grund": "Der Gerechte ernährt viele, die Toren können nicht einmal sich selbst erhalten.",
+    "sicherheit": "hoch",
+    "paare": [
+      {
+        "a": {
+          "glosse": "Lippen",
+          "wort": [
+            {
+              "id": "206Bi",
+              "he": "שִׂפְתֵ֣י",
+              "lemma": "8193",
+              "strong": "H8193"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "Mangel an Verstand",
+          "wort": [
+            {
+              "id": "20K8B",
+              "he": "בַּחֲסַר",
+              "lemma": "b/2638",
+              "strong": "H2638"
+            },
+            {
+              "id": "20qTM",
+              "he": "לֵ֥ב",
+              "lemma": "3820 a",
+              "strong": "H3820"
+            }
+          ]
+        },
+        "art": "Entsprechung"
+      },
+      {
+        "a": {
+          "glosse": "Gerechten",
+          "wort": [
+            {
+              "id": "20TKQ",
+              "he": "צַ֭דִּיק",
+              "lemma": "6662",
+              "strong": "H6662"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "Narren",
+          "wort": [
+            {
+              "id": "205Jx",
+              "he": "וֶֽ֝אֱוִילִ֗ים",
+              "lemma": "c/191",
+              "strong": "H191"
+            }
+          ]
+        },
+        "art": "Gegensatz"
+      },
+      {
+        "a": {
+          "glosse": "weiden",
+          "wort": [
+            {
+              "id": "20sX9",
+              "he": "יִרְע֣וּ",
+              "lemma": "7462 b",
+              "strong": "H7462"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "sterben",
+          "wort": [
+            {
+              "id": "20kST",
+              "he": "יָמֽוּתוּ",
+              "lemma": "4191",
+              "strong": "H4191"
+            }
+          ]
+        },
+        "art": "Gegensatz"
+      },
+      {
+        "a": {
+          "glosse": "viele",
+          "wort": [
+            {
+              "id": "20CNX",
+              "he": "רַבִּ֑ים",
+              "lemma": "7227 a",
+              "strong": "H7227"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "–",
+          "wort": []
+        },
+        "art": "Zusatz"
+      }
+    ]
+  },
+  {
+    "mt": "Prov.10.22",
+    "stelle": "Sprüche 10,22",
+    "a": "Der Segen Jehovas, er macht reich,",
+    "b": "und Anstrengung fügt neben ihm nichts hinzu.",
+    "typ": "Ergänzung",
+    "grund": "Die zweite Aussage grenzt in dieser Übersetzung den Beitrag eigener Mühe zum Reichtum ein.",
+    "sicherheit": "mittel",
+    "paare": [
+      {
+        "a": {
+          "glosse": "Segen Jehovas",
+          "wort": [
+            {
+              "id": "209ok",
+              "he": "בִּרְכַּ֣ת",
+              "lemma": "1293",
+              "strong": "H1293"
+            },
+            {
+              "id": "20G8f",
+              "he": "יְ֭הוָה",
+              "lemma": "3068",
+              "strong": "H3068"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "Anstrengung",
+          "wort": [
+            {
+              "id": "20fns",
+              "he": "עֶ֣צֶב",
+              "lemma": "6089 a",
+              "strong": "H6089"
+            }
+          ]
+        },
+        "art": "Entsprechung"
+      },
+      {
+        "a": {
+          "glosse": "er",
+          "wort": [
+            {
+              "id": "20bjL",
+              "he": "הִ֣יא",
+              "lemma": "1931",
+              "strong": "H1931"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "neben ihm",
+          "wort": [
+            {
+              "id": "20p9L",
+              "he": "עִמָּֽהּ",
+              "lemma": "5973 a",
+              "strong": "H5973"
+            }
+          ]
+        },
+        "art": "Entsprechung"
+      },
+      {
+        "a": {
+          "glosse": "macht reich",
+          "wort": [
+            {
+              "id": "20ant",
+              "he": "תַעֲשִׁ֑יר",
+              "lemma": "6238",
+              "strong": "H6238"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "fügt nichts hinzu",
+          "wort": [
+            {
+              "id": "204aq",
+              "he": "וְלֹֽא",
+              "lemma": "c/3808",
+              "strong": "H3808"
+            },
+            {
+              "id": "20xLT",
+              "he": "יוֹסִ֖ף",
+              "lemma": "3254",
+              "strong": "H3254"
+            }
+          ]
+        },
+        "art": "Gegensatz"
+      }
+    ]
+  },
+  {
+    "mt": "Prov.10.23",
+    "stelle": "Sprüche 10,23",
+    "a": "Dem Toren ist es wie ein Spiel, Schandtat zu verüben,",
+    "b": "und Weisheit zu üben dem verständigen Manne.",
+    "typ": "Gegensatz",
+    "grund": "Der Vergleich mit einem Spiel gilt auch im zweiten Glied. Die Freude richtet sich auf gegensätzliche Tätigkeiten.",
+    "sicherheit": "hoch",
+    "paare": [
+      {
+        "a": {
+          "glosse": "wie ein Spiel",
+          "wort": [
+            {
+              "id": "20ZUC",
+              "he": "כִּשְׂח֣וֹק",
+              "lemma": "k/7814",
+              "strong": "H7814"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "mitgedacht",
+          "wort": []
+        },
+        "art": "Ellipse"
+      },
+      {
+        "a": {
+          "glosse": "Toren",
+          "wort": [
+            {
+              "id": "20JCj",
+              "he": "לִ֭כְסִיל",
+              "lemma": "l/3684",
+              "strong": "H3684"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "verständigen Manne",
+          "wort": [
+            {
+              "id": "20WfP",
+              "he": "לְאִ֣ישׁ",
+              "lemma": "l/376",
+              "strong": "H376"
+            },
+            {
+              "id": "20EHX",
+              "he": "תְּבוּנָֽה",
+              "lemma": "8394",
+              "strong": "H8394"
+            }
+          ]
+        },
+        "art": "Gegensatz"
+      },
+      {
+        "a": {
+          "glosse": "Schandtat zu verüben",
+          "wort": [
+            {
+              "id": "20cTb",
+              "he": "עֲשׂ֣וֹת",
+              "lemma": "6213 a",
+              "strong": "H6213"
+            },
+            {
+              "id": "20EZX",
+              "he": "זִמָּ֑ה",
+              "lemma": "2154",
+              "strong": "H2154"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "Weisheit zu üben",
+          "wort": [
+            {
+              "id": "20Y8E",
+              "he": "וְ֝חָכְמָ֗ה",
+              "lemma": "c/2451",
+              "strong": "H2451"
+            }
+          ]
+        },
+        "art": "Gegensatz"
+      }
+    ]
+  },
+  {
+    "mt": "Prov.10.24",
+    "stelle": "Sprüche 10,24",
+    "a": "Wovor dem Gesetzlosen bangt, das wird über ihn kommen,",
+    "b": "und das Begehren der Gerechten wird gewährt.",
+    "typ": "Gegensatz",
+    "grund": "Befürchtung und Sehnsucht erfüllen sich für die jeweilige Gruppe.",
+    "sicherheit": "hoch",
+    "paare": [
+      {
+        "a": {
+          "glosse": "bangt",
+          "wort": [
+            {
+              "id": "20htV",
+              "he": "מְגוֹרַ֣ת",
+              "lemma": "4034",
+              "strong": "H4034"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "Begehren",
+          "wort": [
+            {
+              "id": "20UYs",
+              "he": "וְתַאֲוַ֖ת",
+              "lemma": "c/8378",
+              "strong": "H8378"
+            }
+          ]
+        },
+        "art": "Gegensatz"
+      },
+      {
+        "a": {
+          "glosse": "Gesetzlosen",
+          "wort": [
+            {
+              "id": "20dnq",
+              "he": "רָ֭שָׁע",
+              "lemma": "7563",
+              "strong": "H7563"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "Gerechten",
+          "wort": [
+            {
+              "id": "20T4t",
+              "he": "צַדִּיקִ֣ים",
+              "lemma": "6662",
+              "strong": "H6662"
+            }
+          ]
+        },
+        "art": "Gegensatz"
+      },
+      {
+        "a": {
+          "glosse": "wird über ihn kommen",
+          "wort": [
+            {
+              "id": "20Bfr",
+              "he": "הִ֣יא",
+              "lemma": "1931",
+              "strong": "H1931"
+            },
+            {
+              "id": "20n3U",
+              "he": "תְבוֹאֶ֑נּוּ",
+              "lemma": "935",
+              "strong": "H935"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "wird gewährt",
+          "wort": [
+            {
+              "id": "20CXn",
+              "he": "יִתֵּֽן",
+              "lemma": "5414",
+              "strong": "H5414"
+            }
+          ]
+        },
+        "art": "Entsprechung"
+      }
+    ]
+  },
+  {
+    "mt": "Prov.10.25",
+    "stelle": "Sprüche 10,25",
+    "a": "Wie ein Sturmwind daherfährt, so ist der Gesetzlose nicht mehr;",
+    "b": "aber der Gerechte ist ein ewig fester Grund.",
+    "typ": "Gegensatz",
+    "grund": "Das rasche Vergehen im Sturm kontrastiert mit einem dauerhaften Fundament.",
+    "sicherheit": "hoch",
+    "paare": [
+      {
+        "a": {
+          "glosse": "Sturmwind daherfährt",
+          "wort": [
+            {
+              "id": "20eoV",
+              "he": "כַּעֲב֣וֹר",
+              "lemma": "k/5674 a",
+              "strong": "H5674"
+            },
+            {
+              "id": "20z2s",
+              "he": "ס֭וּפָה",
+              "lemma": "5492 a",
+              "strong": "H5492"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "ewig",
+          "wort": [
+            {
+              "id": "20dXz",
+              "he": "עוֹלָֽם",
+              "lemma": "5769",
+              "strong": "H5769"
+            }
+          ]
+        },
+        "art": "Gegensatz"
+      },
+      {
+        "a": {
+          "glosse": "nicht mehr",
+          "wort": [
+            {
+              "id": "20eW4",
+              "he": "וְאֵ֣ין",
+              "lemma": "c/369",
+              "strong": "H369"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "fester Grund",
+          "wort": [
+            {
+              "id": "20Upn",
+              "he": "יְס֣וֹד",
+              "lemma": "3247",
+              "strong": "H3247"
+            }
+          ]
+        },
+        "art": "Gegensatz"
+      },
+      {
+        "a": {
+          "glosse": "Gesetzlose",
+          "wort": [
+            {
+              "id": "20Kox",
+              "he": "רָשָׁ֑ע",
+              "lemma": "7563",
+              "strong": "H7563"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "Gerechte",
+          "wort": [
+            {
+              "id": "20RGB",
+              "he": "וְ֝צַדִּ֗יק",
+              "lemma": "c/6662",
+              "strong": "H6662"
+            }
+          ]
+        },
+        "art": "Gegensatz"
+      }
+    ]
+  },
+  {
+    "mt": "Prov.10.26",
+    "stelle": "Sprüche 10,26",
+    "a": "Wie der Essig den Zähnen, und wie der Rauch den Augen,",
+    "b": "so ist der Faule denen, die ihn senden.",
+    "typ": "Vergleich",
+    "grund": "Der Faule reizt seine Auftraggeber wie Essig und Rauch die Sinnesorgane.",
+    "sicherheit": "hoch",
+    "paare": [
+      {
+        "a": {
+          "glosse": "Essig und Rauch",
+          "wort": [
+            {
+              "id": "20Bbn",
+              "he": "כַּחֹ֤מֶץ",
+              "lemma": "k/2558",
+              "strong": "H2558"
+            },
+            {
+              "id": "20TB4",
+              "he": "וְכֶעָשָׁ֥ן",
+              "lemma": "c/k/6227",
+              "strong": "H6227"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "Faule",
+          "wort": [
+            {
+              "id": "20rwi",
+              "he": "הֶ֝עָצֵ֗ל",
+              "lemma": "d/6102",
+              "strong": "H6102"
+            }
+          ]
+        },
+        "art": "Entsprechung"
+      },
+      {
+        "a": {
+          "glosse": "Zähnen und Augen",
+          "wort": [
+            {
+              "id": "201Zv",
+              "he": "לַשִּׁנַּ֗יִם",
+              "lemma": "l/8127",
+              "strong": "H8127"
+            },
+            {
+              "id": "20oG9",
+              "he": "לָעֵינָ֑יִם",
+              "lemma": "l/5869 a",
+              "strong": "H5869"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "denen, die ihn senden",
+          "wort": [
+            {
+              "id": "20EAA",
+              "he": "לְשֹׁלְחָֽיו",
+              "lemma": "l/7971",
+              "strong": "H7971"
+            }
+          ]
+        },
+        "art": "Entsprechung"
+      },
+      {
+        "a": {
+          "glosse": "–",
+          "wort": []
+        },
+        "b": {
+          "glosse": "so",
+          "wort": [
+            {
+              "id": "20prm",
+              "he": "כֵּ֥ן",
+              "lemma": "3651 c",
+              "strong": "H3651"
+            }
+          ]
+        },
+        "art": "Zusatz"
+      }
+    ]
+  },
+  {
+    "mt": "Prov.10.27",
+    "stelle": "Sprüche 10,27",
+    "a": "Die Furcht Jehovas mehrt die Tage,",
+    "b": "aber die Jahre der Gesetzlosen werden verkürzt.",
+    "typ": "Gegensatz",
+    "grund": "Tage und Jahre bezeichnen die Lebensspanne, die Verben ihre gegenläufige Veränderung.",
+    "sicherheit": "hoch",
+    "paare": [
+      {
+        "a": {
+          "glosse": "Furcht Jehovas",
+          "wort": [
+            {
+              "id": "20LxY",
+              "he": "יִרְאַ֣ת",
+              "lemma": "3374",
+              "strong": "H3374"
+            },
+            {
+              "id": "20Frb",
+              "he": "יְ֭הוָה",
+              "lemma": "3068",
+              "strong": "H3068"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "Gesetzlosen",
+          "wort": [
+            {
+              "id": "20sUy",
+              "he": "רְשָׁעִ֣ים",
+              "lemma": "7563",
+              "strong": "H7563"
+            }
+          ]
+        },
+        "art": "Entsprechung"
+      },
+      {
+        "a": {
+          "glosse": "mehrt",
+          "wort": [
+            {
+              "id": "20HJn",
+              "he": "תּוֹסִ֣יף",
+              "lemma": "3254",
+              "strong": "H3254"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "verkürzt",
+          "wort": [
+            {
+              "id": "207nT",
+              "he": "תִּקְצֹֽרְנָה",
+              "lemma": "7114 a",
+              "strong": "H7114"
+            }
+          ]
+        },
+        "art": "Gegensatz"
+      },
+      {
+        "a": {
+          "glosse": "Tage",
+          "wort": [
+            {
+              "id": "20LuD",
+              "he": "יָמִ֑ים",
+              "lemma": "3117",
+              "strong": "H3117"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "Jahre",
+          "wort": [
+            {
+              "id": "20XnL",
+              "he": "וּשְׁנ֖וֹת",
+              "lemma": "c/8141",
+              "strong": "H8141"
+            }
+          ]
+        },
+        "art": "Ähnlichkeit"
+      }
+    ]
+  },
+  {
+    "mt": "Prov.10.28",
+    "stelle": "Sprüche 10,28",
+    "a": "Das Harren der Gerechten wird Freude,",
+    "b": "aber die Hoffnung der Gesetzlosen wird zunichte.",
+    "typ": "Gegensatz",
+    "grund": "Ähnliche Wörter für Hoffnung führen zu entgegengesetzten Ergebnissen.",
+    "sicherheit": "hoch",
+    "paare": [
+      {
+        "a": {
+          "glosse": "Harren",
+          "wort": [
+            {
+              "id": "20yyf",
+              "he": "תּוֹחֶ֣לֶת",
+              "lemma": "8431",
+              "strong": "H8431"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "Hoffnung",
+          "wort": [
+            {
+              "id": "20rnt",
+              "he": "וְתִקְוַ֖ת",
+              "lemma": "c/8615 b",
+              "strong": "H8615"
+            }
+          ]
+        },
+        "art": "Ähnlichkeit"
+      },
+      {
+        "a": {
+          "glosse": "Gerechten",
+          "wort": [
+            {
+              "id": "204Zw",
+              "he": "צַדִּיקִ֣ים",
+              "lemma": "6662",
+              "strong": "H6662"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "Gesetzlosen",
+          "wort": [
+            {
+              "id": "20DiF",
+              "he": "רְשָׁעִ֣ים",
+              "lemma": "7563",
+              "strong": "H7563"
+            }
+          ]
+        },
+        "art": "Gegensatz"
+      },
+      {
+        "a": {
+          "glosse": "Freude",
+          "wort": [
+            {
+              "id": "20JqE",
+              "he": "שִׂמְחָ֑ה",
+              "lemma": "8057",
+              "strong": "H8057"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "wird zunichte",
+          "wort": [
+            {
+              "id": "20eUy",
+              "he": "תֹּאבֵֽד",
+              "lemma": "6",
+              "strong": "H6"
+            }
+          ]
+        },
+        "art": "Gegensatz"
+      }
+    ]
+  },
+  {
+    "mt": "Prov.10.29",
+    "stelle": "Sprüche 10,29",
+    "a": "Der Weg Jehovas ist eine Feste für die Vollkommenheit,",
+    "b": "aber Untergang für die, welche Frevel tun.",
+    "typ": "Gegensatz",
+    "grund": "Derselbe Weg bedeutet je nach Verhalten Schutz oder Verderben.",
+    "sicherheit": "hoch",
+    "paare": [
+      {
+        "a": {
+          "glosse": "Feste",
+          "wort": [
+            {
+              "id": "20Vak",
+              "he": "מָע֣וֹז",
+              "lemma": "4581",
+              "strong": "H4581"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "Untergang",
+          "wort": [
+            {
+              "id": "20WLF",
+              "he": "וּ֝מְחִתָּ֗ה",
+              "lemma": "c/4288",
+              "strong": "H4288"
+            }
+          ]
+        },
+        "art": "Gegensatz"
+      },
+      {
+        "a": {
+          "glosse": "Vollkommenheit",
+          "wort": [
+            {
+              "id": "20oiN",
+              "he": "לַ֭תֹּם",
+              "lemma": "l/8537",
+              "strong": "H8537"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "die Frevel tun",
+          "wort": [
+            {
+              "id": "20wGZ",
+              "he": "לְפֹ֣עֲלֵי",
+              "lemma": "l/6466",
+              "strong": "H6466"
+            },
+            {
+              "id": "20HVd",
+              "he": "אָֽוֶן",
+              "lemma": "205",
+              "strong": "H205"
+            }
+          ]
+        },
+        "art": "Gegensatz"
+      },
+      {
+        "a": {
+          "glosse": "Weg Jehovas",
+          "wort": [
+            {
+              "id": "20vnQ",
+              "he": "דֶּ֣רֶךְ",
+              "lemma": "1870",
+              "strong": "H1870"
+            },
+            {
+              "id": "20gEr",
+              "he": "יְהוָ֑ה",
+              "lemma": "3068",
+              "strong": "H3068"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "mitgedacht",
+          "wort": []
+        },
+        "art": "Ellipse"
+      }
+    ]
+  },
+  {
+    "mt": "Prov.10.30",
+    "stelle": "Sprüche 10,30",
+    "a": "Der Gerechte wird nicht wanken in Ewigkeit,",
+    "b": "aber die Gesetzlosen werden das Land nicht bewohnen.",
+    "typ": "Gegensatz",
+    "grund": "Beide Aussagen verneinen etwas. Das ergibt für den einen Bestand, für die anderen Verlust.",
+    "sicherheit": "hoch",
+    "paare": [
+      {
+        "a": {
+          "glosse": "Gerechte",
+          "wort": [
+            {
+              "id": "20Fze",
+              "he": "צַדִּ֣יק",
+              "lemma": "6662",
+              "strong": "H6662"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "Gesetzlosen",
+          "wort": [
+            {
+              "id": "20xTA",
+              "he": "וּ֝רְשָׁעִ֗ים",
+              "lemma": "c/7563",
+              "strong": "H7563"
+            }
+          ]
+        },
+        "art": "Gegensatz"
+      },
+      {
+        "a": {
+          "glosse": "in Ewigkeit",
+          "wort": [
+            {
+              "id": "20ZHY",
+              "he": "לְעוֹלָ֣ם",
+              "lemma": "l/5769",
+              "strong": "H5769"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "–",
+          "wort": []
+        },
+        "art": "Zusatz"
+      },
+      {
+        "a": {
+          "glosse": "nicht",
+          "wort": [
+            {
+              "id": "201sU",
+              "he": "בַּל",
+              "lemma": "1077",
+              "strong": "H1077"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "nicht",
+          "wort": [
+            {
+              "id": "20isH",
+              "he": "לֹ֣א",
+              "lemma": "3808",
+              "strong": "H3808"
+            }
+          ]
+        },
+        "art": "Ähnlichkeit"
+      },
+      {
+        "a": {
+          "glosse": "wanken",
+          "wort": [
+            {
+              "id": "20CGv",
+              "he": "יִמּ֑וֹט",
+              "lemma": "4131",
+              "strong": "H4131"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "das Land bewohnen",
+          "wort": [
+            {
+              "id": "20nJS",
+              "he": "יִשְׁכְּנוּ",
+              "lemma": "7931",
+              "strong": "H7931"
+            },
+            {
+              "id": "20cUx",
+              "he": "אָֽרֶץ",
+              "lemma": "776",
+              "strong": "H776"
+            }
+          ]
+        },
+        "art": "Entsprechung"
+      }
+    ]
+  },
+  {
+    "mt": "Prov.10.31",
+    "stelle": "Sprüche 10,31",
+    "a": "Der Mund des Gerechten sproßt Weisheit,",
+    "b": "aber die Zunge der Verkehrtheit wird ausgerottet werden.",
+    "typ": "Gegensatz",
+    "grund": "Das Bild des Wachstums schlägt in das Abschneiden der verkehrten Zunge um.",
+    "sicherheit": "hoch",
+    "paare": [
+      {
+        "a": {
+          "glosse": "Mund",
+          "wort": [
+            {
+              "id": "20a6i",
+              "he": "פִּֽי",
+              "lemma": "6310",
+              "strong": "H6310"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "Zunge",
+          "wort": [
+            {
+              "id": "20u83",
+              "he": "וּלְשׁ֥וֹן",
+              "lemma": "c/3956",
+              "strong": "H3956"
+            }
+          ]
+        },
+        "art": "Ähnlichkeit"
+      },
+      {
+        "a": {
+          "glosse": "Gerechten",
+          "wort": [
+            {
+              "id": "20Jfc",
+              "he": "צַ֭דִּיק",
+              "lemma": "6662",
+              "strong": "H6662"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "Verkehrtheit",
+          "wort": [
+            {
+              "id": "20NzX",
+              "he": "תַּ֝הְפֻּכ֗וֹת",
+              "lemma": "8419",
+              "strong": "H8419"
+            }
+          ]
+        },
+        "art": "Entsprechung"
+      },
+      {
+        "a": {
+          "glosse": "sproßt",
+          "wort": [
+            {
+              "id": "20hEY",
+              "he": "יָנ֣וּב",
+              "lemma": "5107",
+              "strong": "H5107"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "wird ausgerottet",
+          "wort": [
+            {
+              "id": "2017r",
+              "he": "תִּכָּרֵֽת",
+              "lemma": "3772",
+              "strong": "H3772"
+            }
+          ]
+        },
+        "art": "Gegensatz"
+      },
+      {
+        "a": {
+          "glosse": "Weisheit",
+          "wort": [
+            {
+              "id": "20ijZ",
+              "he": "חָכְמָ֑ה",
+              "lemma": "2451",
+              "strong": "H2451"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "–",
+          "wort": []
+        },
+        "art": "Zusatz"
+      }
+    ]
+  },
+  {
+    "mt": "Prov.10.32",
+    "stelle": "Sprüche 10,32",
+    "a": "Die Lippen des Gerechten verstehen sich auf Wohlgefälliges,",
+    "b": "aber der Mund der Gesetzlosen ist Verkehrtheit.",
+    "typ": "Gegensatz",
+    "grund": "Verwandte Sprechorgane stehen für gegensätzliche Inhalte der Rede.",
+    "sicherheit": "hoch",
+    "paare": [
+      {
+        "a": {
+          "glosse": "Lippen",
+          "wort": [
+            {
+              "id": "20ZU1",
+              "he": "שִׂפְתֵ֣י",
+              "lemma": "8193",
+              "strong": "H8193"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "Mund",
+          "wort": [
+            {
+              "id": "20fiM",
+              "he": "וּפִ֥י",
+              "lemma": "c/6310",
+              "strong": "H6310"
+            }
+          ]
+        },
+        "art": "Ähnlichkeit"
+      },
+      {
+        "a": {
+          "glosse": "Gerechten",
+          "wort": [
+            {
+              "id": "20otL",
+              "he": "צַ֭דִּיק",
+              "lemma": "6662",
+              "strong": "H6662"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "Gesetzlosen",
+          "wort": [
+            {
+              "id": "20dcf",
+              "he": "רְ֝שָׁעִ֗ים",
+              "lemma": "7563",
+              "strong": "H7563"
+            }
+          ]
+        },
+        "art": "Gegensatz"
+      },
+      {
+        "a": {
+          "glosse": "verstehen sich auf",
+          "wort": [
+            {
+              "id": "20um7",
+              "he": "יֵדְע֣וּן",
+              "lemma": "3045",
+              "strong": "H3045"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "–",
+          "wort": []
+        },
+        "art": "Zusatz"
+      },
+      {
+        "a": {
+          "glosse": "Wohlgefälliges",
+          "wort": [
+            {
+              "id": "20KjJ",
+              "he": "רָצ֑וֹן",
+              "lemma": "7522",
+              "strong": "H7522"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "Verkehrtheit",
+          "wort": [
+            {
+              "id": "20KEb",
+              "he": "תַּהְפֻּכֽוֹת",
+              "lemma": "8419",
+              "strong": "H8419"
+            }
+          ]
+        },
+        "art": "Gegensatz"
+      }
+    ]
+  },
+  {
+    "mt": "Ps.1.3–4",
+    "stelle": "Psalm 1,3–4",
+    "a": "Und er ist wie ein Baum, gepflanzt an Wasserbächen, der seine Frucht bringt zu seiner Zeit, und dessen Blatt nicht verwelkt; und alles, was er tut, gelingt.",
+    "b": "Nicht so die Gesetzlosen, sondern sie sind wie die Spreu, die der Wind dahintreibt.",
+    "typ": "Gegensatz",
+    "grund": "Der Baum hat einen festen Platz am Wasser, die Spreu treibt der Wind fort. Das zweite Bild kontrastiert den ganzen vorausgehenden Vers.",
+    "sicherheit": "mittel",
+    "paare": [
+      {
+        "a": {
+          "glosse": "Baum",
+          "wort": [
+            {
+              "id": "19yw4",
+              "he": "כְּעֵץ֮",
+              "lemma": "k/6086",
+              "strong": "H6086"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "Spreu",
+          "wort": [
+            {
+              "id": "19Y3z",
+              "he": "כַּ֝מֹּ֗ץ",
+              "lemma": "k/4671",
+              "strong": "H4671"
+            }
+          ]
+        },
+        "art": "Gegensatz"
+      },
+      {
+        "a": {
+          "glosse": "gepflanzt an Wasserbächen",
+          "wort": [
+            {
+              "id": "19jbg",
+              "he": "שָׁת֪וּל",
+              "lemma": "8362",
+              "strong": "H8362"
+            },
+            {
+              "id": "19USR",
+              "he": "עַֽל",
+              "lemma": "5921 a",
+              "strong": "H5921"
+            },
+            {
+              "id": "19v6U",
+              "he": "פַּלְגֵ֫י",
+              "lemma": "6388",
+              "strong": "H6388"
+            },
+            {
+              "id": "195SS",
+              "he": "מָ֥יִם",
+              "lemma": "4325",
+              "strong": "H4325"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "die der Wind dahintreibt",
+          "wort": [
+            {
+              "id": "19NQN",
+              "he": "אֲֽשֶׁר",
+              "lemma": "834 a",
+              "strong": "H834"
+            },
+            {
+              "id": "19uLf",
+              "he": "תִּדְּפֶ֥נּוּ",
+              "lemma": "5086",
+              "strong": "H5086"
+            },
+            {
+              "id": "19kA7",
+              "he": "רֽוּחַ",
+              "lemma": "7307",
+              "strong": "H7307"
+            }
+          ]
+        },
+        "art": "Gegensatz"
+      },
+      {
+        "a": {
+          "glosse": "Und er ist",
+          "wort": [
+            {
+              "id": "19W26",
+              "he": "וְֽהָיָ֗ה",
+              "lemma": "c/1961",
+              "strong": "H1961"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "Nicht so die Gesetzlosen, sondern",
+          "wort": [
+            {
+              "id": "19Wkf",
+              "he": "לֹא",
+              "lemma": "3808",
+              "strong": "H3808"
+            },
+            {
+              "id": "19wrL",
+              "he": "כֵ֥ן",
+              "lemma": "3651 c",
+              "strong": "H3651"
+            },
+            {
+              "id": "193TL",
+              "he": "הָרְשָׁעִ֑ים",
+              "lemma": "d/7563",
+              "strong": "H7563"
+            },
+            {
+              "id": "19LeN",
+              "he": "כִּ֥י",
+              "lemma": "3588 b",
+              "strong": "H3588"
+            },
+            {
+              "id": "19sMn",
+              "he": "אִם",
+              "lemma": "518 b",
+              "strong": "H518"
+            }
+          ]
+        },
+        "art": "Entsprechung"
+      },
+      {
+        "a": {
+          "glosse": "Frucht, Blatt und Gelingen",
+          "wort": [
+            {
+              "id": "19GzE",
+              "he": "אֲשֶׁ֤ר",
+              "lemma": "834 a",
+              "strong": "H834"
+            },
+            {
+              "id": "19qCU",
+              "he": "פִּרְי֨וֹ",
+              "lemma": "6529",
+              "strong": "H6529"
+            },
+            {
+              "id": "19g2y",
+              "he": "יִתֵּ֬ן",
+              "lemma": "5414",
+              "strong": "H5414"
+            },
+            {
+              "id": "19jQb",
+              "he": "בְּעִתּ֗וֹ",
+              "lemma": "b/6256",
+              "strong": "H6256"
+            },
+            {
+              "id": "19794",
+              "he": "וְעָלֵ֥הוּ",
+              "lemma": "c/5929",
+              "strong": "H5929"
+            },
+            {
+              "id": "19CsU",
+              "he": "לֹֽא",
+              "lemma": "3808",
+              "strong": "H3808"
+            },
+            {
+              "id": "19XR4",
+              "he": "יִבּ֑וֹל",
+              "lemma": "5034 b",
+              "strong": "H5034"
+            },
+            {
+              "id": "19KvS",
+              "he": "וְכֹ֖ל",
+              "lemma": "c/3605",
+              "strong": "H3605"
+            },
+            {
+              "id": "19dBc",
+              "he": "אֲשֶׁר",
+              "lemma": "834 a",
+              "strong": "H834"
+            },
+            {
+              "id": "19nAB",
+              "he": "יַעֲשֶׂ֣ה",
+              "lemma": "6213 a",
+              "strong": "H6213"
+            },
+            {
+              "id": "19kfX",
+              "he": "יַצְלִֽיחַ",
+              "lemma": "6743 b",
+              "strong": "H6743"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "–",
+          "wort": []
+        },
+        "art": "Zusatz"
+      }
+    ]
+  },
+  {
+    "mt": "Ps.1.5",
+    "stelle": "Psalm 1,5",
+    "a": "Darum werden die Gesetzlosen nicht bestehen im Gericht,",
+    "b": "noch die Sünder in der Gemeinde der Gerechten.",
+    "typ": "Ähnlichkeit",
+    "grund": "Das zweite Glied übernimmt die verneinte Handlung und bezeichnet die Gemeinschaft, in der die Sünder keinen Bestand haben.",
+    "sicherheit": "hoch",
+    "paare": [
+      {
+        "a": {
+          "glosse": "Darum",
+          "wort": [
+            {
+              "id": "193TS",
+              "he": "עַל",
+              "lemma": "5921 a",
+              "strong": "H5921"
+            },
+            {
+              "id": "19NFp",
+              "he": "כֵּ֤ן",
+              "lemma": "3651 c",
+              "strong": "H3651"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "–",
+          "wort": []
+        },
+        "art": "Zusatz"
+      },
+      {
+        "a": {
+          "glosse": "nicht bestehen",
+          "wort": [
+            {
+              "id": "197am",
+              "he": "לֹא",
+              "lemma": "3808",
+              "strong": "H3808"
+            },
+            {
+              "id": "19hh7",
+              "he": "יָקֻ֣מוּ",
+              "lemma": "6965 b",
+              "strong": "H6965"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "mitgedacht",
+          "wort": []
+        },
+        "art": "Ellipse"
+      },
+      {
+        "a": {
+          "glosse": "Gesetzlosen",
+          "wort": [
+            {
+              "id": "19BsK",
+              "he": "רְ֭שָׁעִים",
+              "lemma": "7563",
+              "strong": "H7563"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "Sünder",
+          "wort": [
+            {
+              "id": "198M6",
+              "he": "וְ֝חַטָּאִ֗ים",
+              "lemma": "c/2400",
+              "strong": "H2400"
+            }
+          ]
+        },
+        "art": "Ähnlichkeit"
+      },
+      {
+        "a": {
+          "glosse": "im Gericht",
+          "wort": [
+            {
+              "id": "19fsu",
+              "he": "בַּמִּשְׁפָּ֑ט",
+              "lemma": "b/4941",
+              "strong": "H4941"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "in der Gemeinde der Gerechten",
+          "wort": [
+            {
+              "id": "19wM5",
+              "he": "בַּעֲדַ֥ת",
+              "lemma": "b/5712",
+              "strong": "H5712"
+            },
+            {
+              "id": "19qty",
+              "he": "צַדִּיקִֽים",
+              "lemma": "6662",
+              "strong": "H6662"
+            }
+          ]
+        },
+        "art": "Entsprechung"
+      }
+    ]
+  },
+  {
+    "mt": "Ps.1.6",
+    "stelle": "Psalm 1,6",
+    "a": "Denn Jehova kennt den Weg der Gerechten;",
+    "b": "aber der Gesetzlosen Weg wird vergehen.",
+    "typ": "Gegensatz",
+    "grund": "Der Weg wird wiederholt. Gottes Kenntnis des einen Weges kontrastiert mit dem Vergehen des anderen.",
+    "sicherheit": "hoch",
+    "paare": [
+      {
+        "a": {
+          "glosse": "Denn",
+          "wort": [
+            {
+              "id": "195gQ",
+              "he": "כִּֽי",
+              "lemma": "3588 a",
+              "strong": "H3588"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "–",
+          "wort": []
+        },
+        "art": "Zusatz"
+      },
+      {
+        "a": {
+          "glosse": "Jehova kennt",
+          "wort": [
+            {
+              "id": "19Xw6",
+              "he": "יוֹדֵ֣עַ",
+              "lemma": "3045",
+              "strong": "H3045"
+            },
+            {
+              "id": "19eHJ",
+              "he": "יְ֭הוָה",
+              "lemma": "3068",
+              "strong": "H3068"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "wird vergehen",
+          "wort": [
+            {
+              "id": "19UE6",
+              "he": "תֹּאבֵֽד",
+              "lemma": "6",
+              "strong": "H6"
+            }
+          ]
+        },
+        "art": "Gegensatz"
+      },
+      {
+        "a": {
+          "glosse": "Weg",
+          "wort": [
+            {
+              "id": "19H6L",
+              "he": "דֶּ֣רֶךְ",
+              "lemma": "1870",
+              "strong": "H1870"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "Weg",
+          "wort": [
+            {
+              "id": "19FV9",
+              "he": "וְדֶ֖רֶךְ",
+              "lemma": "c/1870",
+              "strong": "H1870"
+            }
+          ]
+        },
+        "art": "Wiederholung"
+      },
+      {
+        "a": {
+          "glosse": "Gerechten",
+          "wort": [
+            {
+              "id": "19bmv",
+              "he": "צַדִּיקִ֑ים",
+              "lemma": "6662",
+              "strong": "H6662"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "Gesetzlosen",
+          "wort": [
+            {
+              "id": "19Xm1",
+              "he": "רְשָׁעִ֣ים",
+              "lemma": "7563",
+              "strong": "H7563"
+            }
+          ]
+        },
+        "art": "Gegensatz"
+      }
+    ]
+  },
+  {
+    "mt": "Ps.19.2",
+    "stelle": "Psalm 19,1",
+    "a": "Die Himmel erzählen die Herrlichkeit Gottes,",
+    "b": "und die Ausdehnung verkündet seiner Hände Werk.",
+    "typ": "Ähnlichkeit",
+    "grund": "Die Ausdehnung bezeichnet das Himmelsgewölbe. Die zweite Zeile beschreibt Gottes Herrlichkeit anhand seines Werks.",
+    "sicherheit": "hoch",
+    "paare": [
+      {
+        "a": {
+          "glosse": "Himmel",
+          "wort": [
+            {
+              "id": "19sX9",
+              "he": "הַשָּׁמַ֗יִם",
+              "lemma": "d/8064",
+              "strong": "H8064"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "Ausdehnung",
+          "wort": [
+            {
+              "id": "19G8f",
+              "he": "הָרָקִֽיעַ",
+              "lemma": "d/7549",
+              "strong": "H7549"
+            }
+          ]
+        },
+        "art": "Ähnlichkeit"
+      },
+      {
+        "a": {
+          "glosse": "erzählen",
+          "wort": [
+            {
+              "id": "19CNX",
+              "he": "מְֽסַפְּרִ֥ים",
+              "lemma": "5608 a",
+              "strong": "H5608"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "verkündet",
+          "wort": [
+            {
+              "id": "199ok",
+              "he": "מַגִּ֥יד",
+              "lemma": "5046",
+              "strong": "H5046"
+            }
+          ]
+        },
+        "art": "Ähnlichkeit"
+      },
+      {
+        "a": {
+          "glosse": "Herrlichkeit Gottes",
+          "wort": [
+            {
+              "id": "195Jx",
+              "he": "כְּבֽוֹד",
+              "lemma": "3519",
+              "strong": "H3519"
+            },
+            {
+              "id": "19K8B",
+              "he": "אֵ֑ל",
+              "lemma": "410",
+              "strong": "H410"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "seiner Hände Werk",
+          "wort": [
+            {
+              "id": "19qTM",
+              "he": "וּֽמַעֲשֵׂ֥ה",
+              "lemma": "c/4639",
+              "strong": "H4639"
+            },
+            {
+              "id": "19kST",
+              "he": "יָ֝דָ֗יו",
+              "lemma": "3027",
+              "strong": "H3027"
+            }
+          ]
+        },
+        "art": "Entsprechung"
+      }
+    ]
+  },
+  {
+    "mt": "Ps.19.3",
+    "stelle": "Psalm 19,2",
+    "a": "Ein Tag berichtet es dem anderen,",
+    "b": "und eine Nacht meldet der anderen die Kunde davon.",
+    "typ": "Ähnlichkeit",
+    "grund": "Tag und Nacht ergänzen sich zu einer ununterbrochenen Folge. Beide geben die Botschaft weiter.",
+    "sicherheit": "hoch",
+    "paare": [
+      {
+        "a": {
+          "glosse": "Tag",
+          "wort": [
+            {
+              "id": "19bjL",
+              "he": "י֣וֹם",
+              "lemma": "3117",
+              "strong": "H3117"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "Nacht",
+          "wort": [
+            {
+              "id": "19fns",
+              "he": "וְלַ֥יְלָה",
+              "lemma": "c/3915",
+              "strong": "H3915"
+            }
+          ]
+        },
+        "art": "Gegensatz"
+      },
+      {
+        "a": {
+          "glosse": "dem anderen (Tag)",
+          "wort": [
+            {
+              "id": "19ant",
+              "he": "לְ֭יוֹם",
+              "lemma": "l/3117",
+              "strong": "H3117"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "der anderen (Nacht)",
+          "wort": [
+            {
+              "id": "19p9L",
+              "he": "לְּ֝לַ֗יְלָה",
+              "lemma": "l/3915",
+              "strong": "H3915"
+            }
+          ]
+        },
+        "art": "Gegensatz"
+      },
+      {
+        "a": {
+          "glosse": "berichtet",
+          "wort": [
+            {
+              "id": "194aq",
+              "he": "יַבִּ֣יעַֽ",
+              "lemma": "5042",
+              "strong": "H5042"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "meldet",
+          "wort": [
+            {
+              "id": "19ZUC",
+              "he": "יְחַוֶּה",
+              "lemma": "2331",
+              "strong": "H2331"
+            }
+          ]
+        },
+        "art": "Ähnlichkeit"
+      },
+      {
+        "a": {
+          "glosse": "Rede (es)",
+          "wort": [
+            {
+              "id": "19xLT",
+              "he": "אֹ֑מֶר",
+              "lemma": "562",
+              "strong": "H562"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "Kunde",
+          "wort": [
+            {
+              "id": "19JCj",
+              "he": "דָּֽעַת",
+              "lemma": "1847",
+              "strong": "H1847"
+            }
+          ]
+        },
+        "art": "Entsprechung"
+      }
+    ]
+  },
+  {
+    "mt": "Ps.19.8",
+    "stelle": "Psalm 19,7",
+    "a": "Das Gesetz Jehovas ist vollkommen, erquickend die Seele;",
+    "b": "das Zeugnis Jehovas ist zuverlässig, macht weise den Einfältigen.",
+    "typ": "Ähnlichkeit",
+    "grund": "Zwei Bezeichnungen für Gottes Weisung folgen demselben Muster aus Eigenschaft und Wirkung.",
+    "sicherheit": "hoch",
+    "paare": [
+      {
+        "a": {
+          "glosse": "Gesetz",
+          "wort": [
+            {
+              "id": "19JqE",
+              "he": "תּ֘וֹרַ֤ת",
+              "lemma": "8451",
+              "strong": "H8451"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "Zeugnis",
+          "wort": [
+            {
+              "id": "19oiN",
+              "he": "עֵד֥וּת",
+              "lemma": "5715",
+              "strong": "H5715"
+            }
+          ]
+        },
+        "art": "Ähnlichkeit"
+      },
+      {
+        "a": {
+          "glosse": "Jehovas",
+          "wort": [
+            {
+              "id": "19rnt",
+              "he": "יְהוָ֣ה",
+              "lemma": "3068",
+              "strong": "H3068"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "Jehovas",
+          "wort": [
+            {
+              "id": "19vnQ",
+              "he": "יְהוָ֥ה",
+              "lemma": "3068",
+              "strong": "H3068"
+            }
+          ]
+        },
+        "art": "Wiederholung"
+      },
+      {
+        "a": {
+          "glosse": "vollkommen",
+          "wort": [
+            {
+              "id": "19DiF",
+              "he": "תְּ֭מִימָה",
+              "lemma": "8549",
+              "strong": "H8549"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "zuverlässig",
+          "wort": [
+            {
+              "id": "19gEr",
+              "he": "נֶ֝אֱמָנָ֗ה",
+              "lemma": "539",
+              "strong": "H539"
+            }
+          ]
+        },
+        "art": "Entsprechung"
+      },
+      {
+        "a": {
+          "glosse": "erquickend",
+          "wort": [
+            {
+              "id": "19eUy",
+              "he": "מְשִׁ֣יבַת",
+              "lemma": "7725",
+              "strong": "H7725"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "macht weise",
+          "wort": [
+            {
+              "id": "19WLF",
+              "he": "מַחְכִּ֥ימַת",
+              "lemma": "2449",
+              "strong": "H2449"
+            }
+          ]
+        },
+        "art": "Entsprechung"
+      },
+      {
+        "a": {
+          "glosse": "Seele",
+          "wort": [
+            {
+              "id": "19Vak",
+              "he": "נָ֑פֶשׁ",
+              "lemma": "5315",
+              "strong": "H5315"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "Einfältigen",
+          "wort": [
+            {
+              "id": "19wGZ",
+              "he": "פֶּֽתִי",
+              "lemma": "6612 a",
+              "strong": "H6612"
+            }
+          ]
+        },
+        "art": "Entsprechung"
+      }
+    ]
+  },
+  {
+    "mt": "Ps.19.9",
+    "stelle": "Psalm 19,8",
+    "a": "Die Vorschriften Jehovas sind richtig, erfreuend das Herz;",
+    "b": "das Gebot Jehovas ist lauter, erleuchtend die Augen.",
+    "typ": "Ähnlichkeit",
+    "grund": "Das zweite Glied veranschaulicht die innere Freude durch das Bild heller Augen.",
+    "sicherheit": "hoch",
+    "paare": [
+      {
+        "a": {
+          "glosse": "Vorschriften",
+          "wort": [
+            {
+              "id": "19HVd",
+              "he": "פִּקּ֘וּדֵ֤י",
+              "lemma": "6490",
+              "strong": "H6490"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "Gebot",
+          "wort": [
+            {
+              "id": "19xTA",
+              "he": "מִצְוַ֥ת",
+              "lemma": "4687",
+              "strong": "H4687"
+            }
+          ]
+        },
+        "art": "Ähnlichkeit"
+      },
+      {
+        "a": {
+          "glosse": "Jehovas",
+          "wort": [
+            {
+              "id": "19Fze",
+              "he": "יְהוָ֣ה",
+              "lemma": "3068",
+              "strong": "H3068"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "Jehovas",
+          "wort": [
+            {
+              "id": "19isH",
+              "he": "יְהוָ֥ה",
+              "lemma": "3068",
+              "strong": "H3068"
+            }
+          ]
+        },
+        "art": "Wiederholung"
+      },
+      {
+        "a": {
+          "glosse": "richtig",
+          "wort": [
+            {
+              "id": "19ZHY",
+              "he": "יְ֭שָׁרִים",
+              "lemma": "3477",
+              "strong": "H3477"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "lauter",
+          "wort": [
+            {
+              "id": "19nJS",
+              "he": "בָּ֝רָ֗ה",
+              "lemma": "1249",
+              "strong": "H1249"
+            }
+          ]
+        },
+        "art": "Entsprechung"
+      },
+      {
+        "a": {
+          "glosse": "erfreuend",
+          "wort": [
+            {
+              "id": "191sU",
+              "he": "מְשַׂמְּחֵי",
+              "lemma": "8055",
+              "strong": "H8055"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "erleuchtend",
+          "wort": [
+            {
+              "id": "19cUx",
+              "he": "מְאִירַ֥ת",
+              "lemma": "215",
+              "strong": "H215"
+            }
+          ]
+        },
+        "art": "Entsprechung"
+      },
+      {
+        "a": {
+          "glosse": "Herz",
+          "wort": [
+            {
+              "id": "19CGv",
+              "he": "לֵ֑ב",
+              "lemma": "3820 a",
+              "strong": "H3820"
+            }
+          ]
+        },
+        "b": {
+          "glosse": "Augen",
+          "wort": [
+            {
+              "id": "19a6i",
+              "he": "עֵינָֽיִם",
+              "lemma": "5869 a",
+              "strong": "H5869"
+            }
+          ]
+        },
+        "art": "Entsprechung"
+      }
+    ]
+  }
+]

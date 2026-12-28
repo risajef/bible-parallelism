@@ -1,0 +1,44 @@
+<!doctype html><html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Parallelismen · Altes Testament</title>
+<style>
+body{background:#f7f5ef;color:#173c38;font:16px/1.5 system-ui;margin:0 auto;padding:4vw;max-width:960px}
+h1,h2,blockquote{font-family:Georgia,serif;font-weight:400;margin:10px 0}
+h1{font-size:clamp(36px,6vw,64px)}small,a{color:#526761}header{border-top:4px solid;padding-top:18px}
+nav{float:right}a{margin-left:10px}article{background:white;border:1px solid #dedfd7;border-radius:12px;padding:4%;margin:16px 0}
+input,select,button{font:inherit;border:1px solid #bfcfc7;background:white;color:inherit;border-radius:6px;padding:10px;max-width:100%;box-sizing:border-box}
+input{flex:1;min-width:180px}form{display:flex;gap:8px;flex-wrap:wrap;margin:24px 0 12px}
+button{padding:3px 6px;font-size:13px;background:#edf4ee;cursor:pointer}button:hover,.hit{background:#ffdfa6}
+.row{display:grid;grid-template-columns:1fr 26% 1fr;align-items:center;gap:4px;border-top:1px solid #eee;padding:12px 0;overflow-wrap:anywhere}
+.row div:last-child{text-align:right}.row small{text-align:center;color:#96511e}blockquote{font-size:21px;border-left:3px solid #cb945c;padding-left:14px}
+bdi{font-size:20px}p{margin:10px 0}footer{padding:20px 0}
+</style>
+<header><nav><a href="data/parallelismen.json">JSON</a><a href="data/parallelismen.csv">CSV</a></nav><small>ALTES TESTAMENT · PILOT</small>
+<h1>Parallelismen</h1><div id="status">Lade Daten …</div>
+<small>Sprüche 10 vollständig erfasst · Psalmen 1 und 19 in Auswahl · KI-Analyse ohne fachliche Prüfung</small></header>
+<form onsubmit="return false"><input type="search" id="q" placeholder="Strong-Nummer, Wort oder Stelle" aria-label="Suche"><select id="rel" aria-label="Beziehung"><option value="">Alle Wortbeziehungen</option></select><button type="reset">Zurücksetzen</button></form>
+Beispiele <button onclick="findCode('H6662')">H6662 · Gerechter</button> <button onclick="findCode('H8135')">H8135 · Hass</button>
+<p id="count" aria-live="polite"></p><main></main>
+<footer><small>Elberfelder 1905 · MT bezeichnet die hebräische Verszählung. Beziehungen gelten im Kontext des jeweiligen Fragments. Die Sicherheit bezieht sich auf den Parallelismus insgesamt.</small><br>
+<a href="https://github.com/risajef/bible-parallelism">GitHub und Quellen</a> · OSHB, D. Owens & D. Troidl · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></footer>
+<script>
+const q=document.querySelector('#q'),rel=document.querySelector('#rel')
+let data=[]
+function findCode(s){q.value=s;rel.value='';render();q.scrollIntoView({block:'center'})}
+function render(){
+let s=q.value.trim().toLowerCase(),code=/^h?0*(\d+)$/.exec(s),n=0
+function part(u){return '<div>'+u.glosse+'<br>'+u.wort.map(w=>'<bdi lang="he">'+w.he+'</bdi> <button class="'+(code&&w.strong==='H'+code[1]?'hit':'')+'" onclick="findCode(this.textContent)">'+w.strong+'</button>').join(' ')+'</div>'}
+document.querySelector('main').innerHTML=data.map(r=>{
+let pairs=r.paare.filter(p=>(!rel.value||rel.value===p.art)&&(code?[...p.a.wort,...p.b.wort].some(w=>w.strong==='H'+code[1]):[r.stelle,r.mt,p.a.glosse,p.b.glosse,...(!rel.value?[r.a,r.b]:[])].join(' ').toLowerCase().includes(s)))
+if(!pairs.length)return ''
+n++
+return '<article><small>'+r.typ+' · Sicherheit '+r.sicherheit+' · MT '+r.mt+'</small><h2>'+r.stelle+'</h2><blockquote>'+r.a+'<br>'+r.b+'</blockquote><p>'+r.grund+'</p>'+pairs.map(p=>'<div class="row">'+part(p.a)+'<small>'+p.art+'</small>'+part(p.b)+'</div>').join('')+'</article>'
+}).join('')
+document.querySelector('#count').textContent=n+' von '+data.length+' Parallelismen'
+}
+fetch('data/parallelismen.json').then(r=>r.json()).then(d=>{
+data=d;let pairs=d.flatMap(r=>r.paare)
+document.querySelector('#status').textContent=d.length+' Parallelismen · '+pairs.length+' Wort- und Fragmentzuordnungen · '+new Set(pairs.flatMap(p=>[...p.a.wort,...p.b.wort].map(w=>w.strong))).size+' Strong-Nummern'
+for(let x of new Set(pairs.map(p=>p.art)))rel.add(new Option(x,x))
+q.oninput=rel.onchange=render;document.forms[0].onreset=()=>setTimeout(render);render()
+})
+</script></html>
