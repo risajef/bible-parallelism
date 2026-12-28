@@ -36,20 +36,20 @@ def sources(book,root):
     assert len(rows)==2461
     return rows
 
-def manual_links(spec,A,B,words):
+def manual_links(spec,A,B,words,right_words=None):
     links=[]
     for item in spec.split(';'):
         indices,labels=item.split(' ',1)
         i,t,j=re.split('([!~=:])',indices)
-        def pick(s,side,label):
+        def pick(s,side,label,source):
             out=[]
             for piece in s.split(','):
                 a,*b=map(int,piece.split('-'))
-                out.extend(words[a-1:b[0] if b else a])
+                out.extend(source[a-1:b[0] if b else a])
             assert out and all(x in side for x in out),(item,side)
             return part(label,out)
         a,b=labels.split('/')
-        links.append(pair(pick(i,A,a),pick(j,B,b),relations[t]))
+        links.append(pair(pick(i,A,a,words),pick(j,B,b,right_words or words),relations[t]))
     return links
 
 def split(text,words):

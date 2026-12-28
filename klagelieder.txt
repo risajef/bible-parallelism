@@ -1,0 +1,115 @@
+1.1|6|ist einer Witwe|g|Die einsame Stadt wird als Witwe beschrieben. Die Erinnerung an ihre frühere Größe lässt den Verlust hervortreten.|3~8 einsam/Witwe;5-6~9-10 volkreiche/Große unter den Nationen
+1.2|1:3:6|Bitterlich~und ihre Tränen~;|p|Die Tränen auf den Wangen machen das nächtliche Weinen sichtbar.|1-2~4 bitterlich weint/Tränen
+1.3|1:5:11|Juda~es wohnt~; seine Verfolger|f|Der Auszug aus der Bedrängnis führt zu einem Leben unter anderen Völkern, das keine Ruhe bringt.|1~7-8 ausgewandert/wohnt unter den Nationen;3~9-11 Elend/keine Ruhe gefunden
+1.4|10:11:13|ihre Priester~ihre Jungfrauen~, und ihr selbst|e|Die Trauer erfasst zwei Gruppen der Stadt. Was bei den Priestern hörbar wird, zeigt sich bei den jungen Frauen als Betrübnis.|10~12 Priester/Jungfrauen;11~13 seufzen/sind betrübt
+1.5|1:3:5|Ihre Bedränger~ihre Feinde~;|e|Der Machtgewinn der Gegner steht neben ihrem Wohlergehen.|2:4 Bedränger/Feinde;1,3~5 zum Haupte geworden/wohlgemut
+1.6|7:12:17|ihre Fürsten~und kraftlos|f|Das Bild der Hirsche ohne Weide erklärt die fehlende Kraft der fliehenden Fürsten.|10-12~14-15 keine Weide finden/kraftlos
+1.7|11|da nun|g|Die Erinnerung an früheren Reichtum trifft auf die gegenwärtige Hilflosigkeit vor den Feinden.|6-7~12-18 Kostbarkeiten/Volk ohne Helfer
+1.8|8:9:10|alle, die sie~verachten sie~, weil|g|Die gleichen Menschen wechseln von Anerkennung zu Verachtung.|9!10 ehrten/verachten
+1.9|11:14:17|Sieh, Jehova~denn der Feind|b|Die Stimme der Stadt begründet ihren Hilferuf mit der Überheblichkeit des Feindes.|14~16-17 mein Elend/Feind hat großgetan
+1.10|9:11:17|Nationen in~von welchen|g|Der tatsächliche Eintritt der Völker steht dem Verbot gegenüber. Dasselbe hebräische Verb bezeichnet beides.|10=15 gekommen/kommen;11~16 Heiligtum/Versammlung
+1.11|1:5:10|All ihr Volk~sie geben~. Sieh|p|Der Tausch der Kostbarkeiten zeigt, wie weit die Suche nach Nahrung geht.|5:8 Brot/Speise;4~6-7 sucht/geben ihre Kostbarkeiten
+1.12|14|die Jehova|p|Die Stadt nennt im zweiten Glied den Urheber des zuvor im Passiv beschriebenen Leids.|13~16 angetan/betrübt
+1.13|1:5:10|Aus der Höhe~ein Netz~; er hat mich|e|Zwei Bilder beschreiben den Angriff auf den Körper. Das Feuer trifft die Gebeine, das Netz fängt die Füße.|3~7 Feuer/Netz;4~8 Gebeine/Füße;2~6 gesandt/ausgebreitet
+1.14|9:10:16|er hat meine Kraft~Der Herr|f|Die gebrochene Kraft zeigt sich in der Unfähigkeit, sich wieder aufzurichten.|9-10~14-16 Kraft gebrochen/nicht aufrichten
+1.15|1:5:10|Der Herr~er hat ein Fest~; der Herr|s|Die Vernichtung der Starken kehrt in der Schilderung des Geschicks der jungen Männer wieder.|1~9 weggerafft/zerschmettern;3~10 Starke/Jünglinge
+1.16|1:4:8|Darüber~rinnt mein Auge~;|p|Die klagende Stadt beschreibt ihr Weinen als fließendes Wasser. Die Wiederholung von Auge verstärkt das Bild.|4~5-8 weine/mein Auge rinnt von Wasser
+1.17|7:11:15|Jehova hat~wie eine Unreine|f|Der Kreis der Bedränger um Jakob wird aus der Sicht der darin eingeschlossenen Stadt beschrieben.|9~13 Jakob/Jerusalem;10~15 ringsum/unter ihnen
+1.18|7:10:12|Höret doch~und sehet~!|e|Die Völker sollen das Leid hören und selbst in Augenschein nehmen.|7~11 Höret/sehet
+1.19|1:2:4|Ich rief~sie aber~;|g|Die Bitte an vertraute Menschen begegnet dem Verrat gerade dieser Menschen.|1~4 rief/betrogen;2~3 Liebhaber/sie
+1.20|14:16:18|Draußen~drinnen|e|Die Gegenüberstellung von draußen und drinnen lässt keinen sicheren Ort übrig.|14!17 draußen/drinnen;16~18 Schwert/Tod
+1.21|1:7:15|Sie haben gehört~Alle meine Feinde~. Führst|g|Dasselbe Hören führt bei den Feinden zur Freude, während die klagende Stadt vergeblich auf Trost wartet.|1=10 gehört/gehört;3~11 seufzte/Unglück;5-7!12 niemand tröstet/gefreut
+1.22|5:6:12|und tue ihnen~wie du mir~;|v|Die Stadt erbittet für die Gegner eine Behandlung nach dem Maß ihrer eigenen Erfahrung.|5=8 tue/getan;6~9 ihnen/mir
+2.1|1:7:12|Wie umwölkt~Er hat die Herrlichkeit~, und hat|e|Die Wolke des Zorns und der Sturz vom Himmel zur Erde beschreiben die Erniedrigung Zions.|6-7~11-12 Tochter Zion/Herrlichkeit Israels;2~8 umwölkt/geworfen
+2.2|1:8:13|Der Herr~er hat in seinem~; zu Boden|s|Die Zerstörung umfasst die Wohnorte ebenso wie die befestigten Orte.|1:9 vernichtet/niedergerissen;7~11 Wohnstätten/Festen;8~12-13 Jakob/Tochter Juda
+2.3|1:6:13|In Zornesglut~er hat seine Rechte~wie ein flammendes|e|Der Verlust eigener Stärke und der Entzug des Schutzes werden durch Horn und rechte Hand veranschaulicht.|5~9 Horn/Rechte;6~13 Israel/Jakob
+2.4|1:3:6|Seinen Bogen~hat mit seiner Rechten~ und alle Lust|s|Das Bild des Bogenschützen erscheint zweimal aus der Perspektive der Angegriffenen.|3:6 Feind/Gegner;2~5 Bogen/Rechte
+2.5|6:8:10|vernichtet alle~seine Festen~;|s|Die Wortfolge kehrt sich um. Auf Verb und Paläste folgen Festen und Verb.|6:9 vernichtet/zerstört;8~10 Paläste/Festen
+2.6|1:3:5|Und er hat sein Gehege~hat den Ort~;|p|Der zweite Ausdruck verdeutlicht die Bedeutung des zerstörten Ortes für die feiernde Gemeinschaft.|1~4 zerwühlt/zerstört;3~5 Gehege/Ort der Festversammlung
+2.7|1:3:5|Der Herr~sein Heiligtum~;|s|Zwei Verben der Zurückweisung verbinden Altar und Heiligtum.|1:4 verworfen/verschmäht;3~5 Altar/Heiligtum
+2.8|12|und Wall|f|Der Vorsatz zur Zerstörung mündet im Bild der trauernden Befestigungen.|4=15 Mauer/Mauer;3~17 zerstören/kläglich daliegen
+2.9|1:3:6|In die Erde~zerstört und~;|e|Der Untergang der Tore wird durch die Zerstörung ihrer Verriegelung ergänzt.|3~6 Tore/Riegel;1~4-5 gesunken/zerstört und zerschlagen
+2.10|12|die Jungfrauen|e|Die Ältesten und jungen Frauen zeigen ihre Trauer in unterschiedlichen Gesten. Erde und Haupt kehren wieder.|4~16 Älteste/Jungfrauen;2=14 Erde/Erde;10=15 Haupt/Haupt;6~17 Zion/Jerusalem
+2.11|1:3:5|Durch Tränen~meine Eingeweide~, meine Leber|e|Der Sprecher beschreibt denselben Schmerz an den Augen und im Innern des Körpers.|3~5 Augen/Eingeweide;1~4 vergehen/wallen
+2.12|6:9:14|indem sie wie~indem ihre Seele|k|Das Hinschmachten auf der Straße wird im Bild des entweichenden Lebens im Arm der Mütter zugespitzt.|6~10-11 hinschmachten/Seele ergießt sich;8-9~12-14 Straßen der Stadt/Busen ihrer Mütter
+2.13|1:7:14|Was soll ich~Was soll ich dir gleichstellen~? Denn|s|Die wiederholte Frage nach dem passenden Vergleich nennt im zweiten Anlauf seinen Zweck, die Stadt zu trösten.|4:9 vergleichen/gleichstellen;7~14 Jerusalem/Zion;6=13 Tochter/Tochter
+2.14|11|sondern sie schauten|e|Die Wiederaufnahme von Schauen und Nichtigkeit rahmt das Versäumnis der Propheten, Schuld aufzudecken.|2=12 geschaut/schauten;4=15 Nichtiges/Nichtigkeit
+2.15|1:6:12|Alle, die~sie zischen~:|e|Zum Zusammenschlagen der Hände kommt das Schütteln des Kopfes. Beide Gesten verspotten die Stadt.|3~9 Hände/Kopf;2~11-12 dich/Tochter Jerusalem
+2.16|1:5:8|Alle deine Feinde~sie zischen~;|p|Der aufgesperrte Mund wird durch die Geräusche der Gegner näher beschrieben.|3~8 Mund/Zähne;1~6-7 aufsperren/zischen und knirschen
+2.17|1:4:10|Jehova hat getan~hat sein Wort~. Er hat|s|Die Ausführung des Beschlusses entspricht der Erfüllung des früher gesprochenen Wortes.|1:5 getan/erfüllt;4~6 beschlossen/Wort
+2.18|13:16:20|gönne dir~deinem Augapfel|p|Die Aufforderung zu unablässiger Klage wird auf das weinende Auge zugespitzt.|16~19-20 dir/Augapfel;15~18 Rast/Ruhe
+2.19|6:11:17|schütte dein Herz~hebe deine Hände~, die vor Hunger|e|Der inneren Bewegung des Herzens entspricht die sichtbare Haltung erhobener Hände im Gebet.|6~12 schütte aus/hebe empor;8~14 Herz/Hände;10-11~13 Angesicht des Herrn/ihm
+2.20|7:12:18|Sollen Weiber~Sollen im Heiligtum|e|Die Stadt stellt zwei Fragen nach dem Unerträglichen. Die erste betrifft die Familie, die zweite das Heiligtum.|7=13 Sollen/Sollen;9~17-18 Weiber/Priester und Prophet
+2.21|10:12:15|hingemordet~geschlachtet|s|Das zweite Verb nimmt das Töten wieder auf. Der fehlenden Schonung entspricht der Zorn.|10:13 hingemordet/geschlachtet;12~14-15 Zorn/ohne Schonung
+2.22|1:5:12|Meine Schrecknisse~und nicht einer~;|g|Die erwartete Versammlung am Festtag wird zum Tag des Zorns, dem niemand entkommt.|2=8 Tag/Tag;3!9 Fest/Zorn
+3.4|3|meine Gebeine|k|Die Beschreibung dringt von Fleisch und Haut bis zu den Knochen vor. Aus Verfall wird Zerschlagen.|2-3~5 Fleisch und Haut/Gebeine;1~4 verfallen lassen/zerschlagen
+3.7|4|er hat schwer|e|Mauer und Fesseln sind zwei Bilder für die Unmöglichkeit zu entkommen.|1~6 umzäunt/Fesseln;3-4~5 nicht herauskommen/schwer gemacht
+3.8|4|so hemmt|g|Die Lautstärke des Hilferufs steht der Erfahrung gegenüber, mit dem Gebet nicht durchzudringen.|3-4~6 schreie und rufe/Gebet
+3.9|3|meine Pfade|s|Zwei Bezeichnungen für den Lebensweg stehen zwischen den Verben, die das Fortkommen verhindern.|2:4 Wege/Pfade;1~5 vermauert/umgekehrt
+3.10|4|ein Löwe|s|Bär und Löwe stehen für dieselbe verborgene Bedrohung. Die zweite Hälfte übernimmt die Aussage über das Gegenüber.|1~5 Bär/Löwe;2~6 lauernd/im Versteck
+3.11|3|mich verwüstet|k|Das Bild des zerfleischten Menschen wird durch die abschließende Beschreibung seiner Verwüstung verstärkt.|3~4-5 zerfleischt/verwüstet
+3.12|2|und mich|e|Die zweite Handlung erklärt, auf wen die gespannte Waffe zielt.|2~5 Bogen/Pfeil
+3.14|4|bin ihr|p|Das Spottlied macht hörbar, wie das Volk den Sprecher zum Gegenstand des Gelächters macht. Der Umfang wechselt von Personen zu Zeit.|2~5 Gelächter/Saitenspiel;3=6 ganz/ganz
+3.15|2|mit Wermut|s|Essen und Trinken stehen für ein umfassendes Erleben von Bitterkeit. Wermut gibt dem Geschmack einen Namen.|1~3 gesättigt/getränkt;2~4 Bitterkeiten/Wermut
+3.16|3|hat mich|e|Zwei Bilder der Erniedrigung verbinden den Körper mit Kies und Asche.|1~4 zermalmt/niedergedrückt;2~5 Kies/Asche
+3.17|3|ich habe|s|Der erfahrene Verlust des Friedens erscheint in der zweiten Zeile als Verlust der Erinnerung an das Gute.|2~5 Frieden/Gutes;1~4 verstießest/vergessen
+3.19|3|des Wermuts|v|Zwei Geschmacksbilder fassen das zuvor benannte Leid des Umherirrens zusammen.|2-3~4-5 Elend und Umherirren/Wermut und Bitterkeit
+3.22|5|denn seine|b|Dass die Gemeinschaft noch besteht, wird mit dem Fortbestehen des Erbarmens begründet. Die beiden verneinten Verben verbinden die Aussagen.|1:9 Gütigkeiten/Erbarmungen;4=7 nicht/nicht;5~8 aufgerieben/zu Ende
+3.23|2|deine Treue|e|Die tägliche Erneuerung des zuvor genannten Erbarmens wird als Ausdruck großer Treue verstanden.|1~3 neu/groß
+3.25|3|gegen die Seele|s|Der zweite Ausdruck führt die Wartenden als suchende Seele vor Augen. Warten hat hier eine aktive Seite.|3~5 harren/trachtet
+3.30|3|werde mit|k|Das Hinhalten der Wange konkretisiert die Schmach, deren Fülle das zweite Glied beschreibt.|2-3~5 dem Schlagenden den Backen/Schmach
+3.32|3|erbarmt er|g|Der Erfahrung der Betrübnis steht die erneute Zuwendung gegenüber.|3!4 betrübt/erbarmt
+3.39|4|Über seine|p|Auf die Frage folgt eine Antwort, die den Gegenstand der Klage nennt. Das Verb wird im Deutschen wiederholt und im Hebräischen vorausgesetzt.|3:5 Mensch/Mann
+3.40|3|und laßt|f|Auf die gemeinsame Prüfung des bisherigen Weges folgt der Aufruf zur Umkehr.|1,3~4 prüfen und erforschen/umkehren
+3.42|3|du hast|g|Die Gemeinschaft wechselt vom betonten Wir zum Du. Dem Schuldbekenntnis steht die Erfahrung ausbleibender Vergebung gegenüber.|1~4 wir/du;2-3~5-6 abgefallen und widerspenstig/nicht vergeben
+3.43|3|du hast hingemordet|k|Die Klage steigert die Verfolgung zum schonungslosen Töten.|3~4 verfolgt/hingemordet
+3.47|4|Verwüstung|k|Zwei hebräische Klangpaare führen vom Schrecken und der Falle zur eingetretenen Zerstörung.|1-2~5-6 Grauen und Grube/Verwüstung und Zertrümmerung
+3.49|4|und ohne|s|Die verneinte Unterbrechung wird mit der Wendung „ohne Rast“ wiederholt.|3-4:5-6 ruhelos/ohne Rast
+3.53|3|und Steine|e|Das Grubenbild wird durch das Werfen der Steine ergänzt.|2~5 Grube/Steine
+3.56|2|verbirg dein|e|Die Erinnerung an das frühere Hören wird zur Bitte, auch jetzt das Ohr nicht zu verschließen.|1~6-7 Stimme/Seufzen und Schreien;2~3-5 gehört/verbirg dein Ohr nicht
+3.58|4|hast mein|f|Der Beistand im Rechtsstreit mündet in die Rettung des Lebens.|4:6 Seele/Leben;1,3~5 Rechtssachen geführt/erlöst
+3.59|3|verhilf mir|f|Aus dem gesehenen Unrecht folgt die Bitte um eine gerichtliche Entscheidung.|3!5 Bedrückung/Recht;1~4 gesehen/verhilf zum Recht
+3.60|3|alle ihre|e|Das einleitende Sehen gilt der Rache ebenso wie den Plänen der Gegner.|2=4 alle/alle;3~5 Rache/Anschläge
+3.62|2|und ihr Sinnen|e|Der Sprecher stellt die äußere Rede der Feinde neben ihre andauernden Überlegungen.|1~3 Gerede/Sinnen
+3.66|2|und tilge|k|Der letzte Ruf steigert die Verfolgung zur vollständigen Beseitigung der Gegner.|1~3 verfolge/tilge
+4.1|1:3:6|Wie ward~verändert~!|s|Die Klage über den verlorenen Glanz kehrt mit einem zweiten Ausdruck für das Edelmetall wieder.|2~4 verdunkelt/verändert;3:5 Gold/feines Gold
+4.2|5|wie sind|g|Der frühere Wert der Kinder Zions wird am Gold, ihre jetzige Geringschätzung an gewöhnlichen Tongefäßen gemessen.|5!8-9 Gold/irdene Krüge;4~7 aufgewogen/gleichgeachtet
+4.3|6|die Tochter|g|Die Fürsorge der Schakale bildet die Folie für das Bild der grausam gewordenen Gemeinschaft.|2~11 Schakale/Strauße;3-5!9 Brust reichen und säugen/grausam
+4.4|6|die Kinder|e|Der Durst des Säuglings und die Bitte der Kinder um Brot beschreiben zwei unerfüllte Grundbedürfnisse.|3~7 Säugling/Kinder;6~8-9 Durst/fordern Brot
+4.5|4|die auf|s|Beide Zeilen stellen früheren Luxus gegen heutige Not. Nahrung und Kleidung veranschaulichen den verlorenen Wohlstand.|2~7 Leckerbissen/Karmesin;4~9 Straßen/Misthaufen
+4.6|1:4:6|Und die Schuld~als die Sünde~, welches|v|Sodom dient als Vergleichsmaß für die Schuld der eigenen Gemeinschaft.|2:5 Schuld/Sünde;3-4~6 Tochter meines Volkes/Sodom
+4.7|1:3:5|Ihre Fürsten~weißer~;|s|Schnee und Milch liefern zwei helle Vergleichsbilder für das frühere Aussehen der Fürsten.|1~4 reiner/weißer;3~5 Schnee/Milch
+4.8|6|ihre Haut|p|Die kaum wiederzuerkennende Erscheinung wird durch die ausgetrocknete Haut erklärt.|3~8 Aussehen/Haut
+4.9|1:4:6|Die vom Schwert~als die vom Hunger~, welche|v|Das gleiche hebräische Wort für Erschlagene verbindet zwei Todesarten. Die Übersetzung variiert den Ausdruck.|3=5 Erschlagene/Getötete;4~6 Schwert/Hunger
+4.11|1:4:7|Jehova hat~seine Zornglut~;|s|Die zweite Zeile beschreibt den vollendeten Zorn als ausgegossene Glut.|4:6-7 Grimm/Zornglut;1~5 vollendet/ausgegossen
+4.12|1:4:7|Die Könige~noch alle~, daß|k|Die Aussage weitet sich von den Königen auf sämtliche Bewohner der Erde aus.|3~5-6 Könige/alle Bewohner;4:7 Erde/Erdkreis
+4.13|1:2:4|Es ist wegen~der Missetaten~, welche|s|Zwei Gruppen religiöser Amtsträger werden in derselben Satzform für das Geschehen verantwortlich gemacht.|1:3 Sünden/Missetaten;2~4 Propheten/Priester
+4.15|1:4:8|"Weichet~"Weichet,~ Wenn|k|Der wiederholte Zuruf steigert die Aufforderung zum Abstand bis zum Verbot der Berührung.|1=5 Weichet/Weichet;2~7-8 Unrein/rühret nicht an
+4.16|7:10:13|Auf die Priester~an Greisen|s|Die zweite Klage benennt neben den Priestern eine weitere Gruppe, der bisherige Achtung versagt wird.|8~11 Priester/Greise;9=12 keine/nicht;7,10~13 Rücksicht genommen/Gnade geübt
+4.17|6|in unserem|p|Die erwartete Hilfe wird konkret als Rettung durch ein anderes Volk beschrieben. Beide Zeilen betonen die Vergeblichkeit.|5~12 Hilfe/retten;6~11 nichtig/nicht
+4.18|5:8:11|Unser Ende~ja, unser Ende|k|Die Aussage wechselt von der Nähe des Endes zu seinem tatsächlichen Eintreffen.|5~10 nahe/gekommen;6=11 Ende/Ende
+4.19|6:8:11|sie jagten~in der Wüste|e|Der offenen Jagd in den Bergen entspricht das verborgene Lauern in der Wüste.|7~9 Berge/Wüste;8~10 jagten/lauerten
+4.20|6|von welchem|g|Die Gefangennahme des Königs widerspricht der Hoffnung, in seinem Schutz zu leben.|1-2~10 Lebensodem/leben;6~9 Gruben/Schatten
+4.21|7|Auch an dich|g|Der ironischen Einladung zur Freude folgt die Ankündigung des Bechers, der Edom beschämen wird.|1-2~12-13 fröhlich sein und freuen/trunken werden und sich entblößen
+4.22|7|er wird deine|g|Zwei Anreden stehen einander gegenüber. Für Zion endet die Strafe, für Edom beginnt die Ahndung.|2=9 Schuld/Missetat;3=10 Tochter/Tochter;4~11 Zion/Edom;1!8 zu Ende/heimsuchen
+5.1|5|Schaue her|p|Die betende Gemeinschaft bittet zuerst um Erinnerung und nennt dann die Schmach, die Gott ansehen soll.|1~6-7 Gedenke/Schaue her und sieh;3-5~9 was uns geschehen/Schmach
+5.2|3|unsere Häuser|s|Das Erbteil wird durch die Häuser konkretisiert. Das zweite Glied übernimmt das Verb des Verlustes.|1~4 Erbteil/Häuser;3:5 Fremde/Ausländer
+5.3|4|unsere Mütter|e|Der Verlust der Väter wird aus Sicht der Kinder und der Mütter beschrieben.|1~6 Waisen/Witwen;4~5 Vater/Mütter
+5.4|3|unser Holz|s|Wasser und Holz müssen beide bezahlt werden. Die Possessivformen betonen, dass es die eigenen Güter sind.|1~4 Wasser/Holz;2:5 Geld/Zahlung;3~6 trinken/bekommen
+5.5|3|wir ermatten|f|Der unablässigen Verfolgung entsprechen Erschöpfung und fehlende Ruhe.|3~5-7 Verfolger/man läßt uns keine Ruhe
+5.6|3|und Assyrien|e|Die zweite Großmacht wird ohne Wiederholung der ausgestreckten Hand angefügt. Beide werden um Nahrung angegangen.|1~4 Ägypten/Assyrien
+5.7|3|wir, wir|g|Die Väter sind verschwunden, die Folgen ihrer Taten bleiben für die gegenwärtige Generation.|1~4 Väter/wir;2~5 gesündigt/Missetaten
+5.8|3|da ist|e|Die Herrschaft der Knechte wird durch das Ausbleiben eines Befreiers verstärkt.|2!4 herrschen/herausreißen
+5.9|3|wegen des|b|Das Schwert in der Wüste erklärt die Lebensgefahr beim Beschaffen des Brotes.|1~5 Gefahr unseres Lebens/Schwert
+5.11|3|Jungfrauen|s|Das zweite Glied übernimmt das Verb des ersten und weitet den Blick von Zion auf die Städte Judas.|1~4 Weiber/Jungfrauen;2~5-6 Zion/Städte Judas
+5.12|3|das Angesicht|e|Der Verlust des Schutzes von Rang und Alter wird an Fürsten und Ältesten gezeigt.|1~5 Fürsten/Alte;3~6-7 aufgehängt/nicht geehrt
+5.13|3|und Knaben|s|Zwei Altersgruppen leiden unter schweren Lasten. Das Straucheln zeigt die Grenze der Kraft.|1~4 Jünglinge/Knaben;2~5 Handmühle/Holz;3~6 tragen/straucheln
+5.14|3|die Jünglinge|e|Mit dem Fernbleiben der Alten und Jungen verstummen Rechtsprechung am Tor und Musik. Beide Glieder teilen sich das Verb.|1!4 Alte/Jünglinge;2~5 Tor/Saitenspiel
+5.15|3|in Trauer|p|Das Ende der inneren Freude wird durch den Wechsel vom Tanz zur Trauer sichtbar.|2!5 Freude/Trauer;1~4 aufgehört/verwandelt
+5.16|3|Wehe uns|b|Die Gemeinschaft deutet den Sturz der Krone als Folge der eigenen Schuld.|1~8 gefallen/gesündigt
+5.17|5|um dieser|s|Die wiederholte Begründung verbindet das kranke Herz mit den verdunkelten Augen.|5~9 Herz/Augen;4~8 siech/verdunkelt
+5.18|4|Füchse|p|Die umherstreifenden Füchse machen die Verödung des Berges sichtbar.|4~5-6 verwüstet/Füchse streifen
+5.19|4|dein Thron|s|Das Verb des Thronens wird als Thron wieder aufgenommen. Ewigkeit erscheint als ununterbrochene Folge von Generationen.|4~5 thronst/Thron;3~6-7 Ewigkeit/von Geschlecht zu Geschlecht
+5.20|3|uns verlassen|s|Die zweite Frage greift die erste ohne Wiederholung des Frageworts auf. Die Zeitangabe wechselt an das Ende.|3:4 vergessen/verlassen;2:5-6 für immer/auf immerdar
+5.21|4|erneuere|p|Die Bitte um Rückkehr zielt auf die Wiederherstellung der früheren Lebensverhältnisse.|1~5 bringe zurück/erneuere
+5.22|4|gar zu sehr|s|Die Schlussfrage verbindet Verwerfung und Zorn. Die Verstärkung steht zuerst beim doppelten Verb, dann am Ende.|3-4~5 verworfen/zürnen

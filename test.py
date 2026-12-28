@@ -114,3 +114,28 @@ for r in I:
         if p['art']=='Wiederholung':
             assert [w['strong'] for w in p['a']['wort']]==[w['strong'] for w in p['b']['wort']],r['mt']
 print(len(I),collections.Counter(p['ebene'] for r in I for p in r['paare']),collections.Counter((r['methode'],r['sicherheit']) for r in I))
+
+lam=rows('klagelieder-verse')
+lookup={v['Elb1905']:v for v in lam}
+assert len(lam)==len(lookup)==154
+L=[r for r in data if r['mt'].startswith('Lam.')]
+assert {int(r['mt'].split('.')[1]) for r in L}==set(range(1,6))
+for r in L:
+    c,n,*end=map(int,re.findall(r'\d+',r['stelle']))
+    v=lookup[f'Klagelieder {c},{n}']
+    assert r['mt'] in v['Zuordnungen']
+    text=v['Elberfelder 1905']
+    if end:
+        v=lookup[f'Klagelieder {c},{end[0]}']
+        assert r['mt'] in v['Zuordnungen']
+        text+=' '+v['Elberfelder 1905']
+    assert r['a'] in text and r['b'] in text[text.index(r['a'])+len(r['a']):],r['mt']
+    main=r['paare'][-1]
+    assert main['ebene']=='Fragment'
+    for p in r['paare'][:-1]:
+        for s in 'ab':
+            assert all(w in main[s]['wort'] for w in p[s]['wort']),r['mt']
+            if p['ebene']!='Form':assert all(w['strong'] in names for w in p[s]['wort'] if w['strong'])
+        if p['art']=='Wiederholung':
+            assert [w['strong'] for w in p['a']['wort']]==[w['strong'] for w in p['b']['wort']],r['mt']
+print(len(L),sum('–' in r['mt'] for r in L),collections.Counter(r['sicherheit'] for r in L),collections.Counter(p['ebene'] for r in L for p in r['paare']),len(used))

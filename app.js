@@ -52,7 +52,7 @@ function suggest(all=false){
 function chapters(){
  const b=$('book').value
  $('chapter').innerHTML='<option value="">Alle Kapitel</option>'
- for(const [id,name,count] of [['Isa','Jesaja',66],['Job','Hiob',42],['Prov','Sprüche',31],['Ps','Psalm',150]]){
+ for(const [id,name,count] of [['Lam','Klagelieder',5],['Isa','Jesaja',66],['Job','Hiob',42],['Prov','Sprüche',31],['Ps','Psalm',150]]){
   if(!b||id===b)for(let i=1;i<=count;i++)$('chapter').add(new Option(name+' '+i,id+'.'+i))
  }
 }
@@ -117,11 +117,11 @@ function wordView(){
  $('result').innerHTML=html
 }
 function verseView(){
- const s=norm($('passage').value.trim()),ref=/^(?:(jesaja|jes|isa|hiob|job|psalm|ps|sprüche|spr)\.?\s*)?(\d+)(?:[,.:]\s*(\d+))?$/.exec(s)
+ const s=norm($('passage').value.trim()),ref=/^(?:(klagelieder|klagl|klag|klgl|lam|jesaja|jes|isa|hiob|job|psalm|ps|sprüche|spr)\.?\s*)?(\d+)(?:[,.:]\s*(\d+))?$/.exec(s)
  let count=0,html=''
  for(const r of rows){
   if(!passes(r))continue
-  if(ref&&((ref[1]&&r.book!==(ref[1].startsWith('ps')?'Ps':ref[1].startsWith('spr')?'Prov':/^(jes|isa)/.test(ref[1])?'Isa':'Job'))||r.chap!==r.book+'.'+ref[2]||(ref[3]&&!r.refs.includes(ref[3]))))continue
+  if(ref&&((ref[1]&&r.book!==(ref[1].startsWith('ps')?'Ps':ref[1].startsWith('spr')?'Prov':/^(klag|klgl|lam)/.test(ref[1])?'Lam':/^(jes|isa)/.test(ref[1])?'Isa':'Job'))||r.chap!==r.book+'.'+ref[2]||(ref[3]&&!r.refs.includes(ref[3]))))continue
   const pairs=r.pairs.filter(p=>{
    const lv=$('level').value
    if(lv&&(lv==='lex'?!['Wort','Wortgruppe'].includes(p[1]):p[1]!==lv))return false
@@ -178,10 +178,10 @@ $('query').onkeydown=e=>{
 $('lookup').onsubmit=e=>{e.preventDefault();if(!$('options').hidden&&options.length)choose(options[0])}
 $('filters').onchange=e=>{if(e.target.id==='book')chapters();limit=20;render()}
 $('passage').oninput=()=>{limit=20;render()}
-fetch('data/suche.json?v=jesaja1').then(res=>res.json()).then(data=>{
+fetch('data/suche.json?v=klage1').then(res=>res.json()).then(data=>{
  ;[names,rows]=data
  prepare();chapters()
- $('totals').innerHTML=[['Isa','Jesaja','66 Kapitel · 1.292 Verse'],['Job','Hiob','42 Kapitel · 1.070 Verse'],['Ps','Psalmen','150 Psalmen · 2.461 Verse'],['Prov','Sprüche','31 Kapitel · 915 Verse']].map(([k,title,amount])=>{
+ $('totals').innerHTML=[['Lam','Klagelieder','5 Kapitel · 154 Verse'],['Isa','Jesaja','66 Kapitel · 1.292 Verse'],['Job','Hiob','42 Kapitel · 1.070 Verse'],['Ps','Psalmen','150 Psalmen · 2.461 Verse'],['Prov','Sprüche','31 Kapitel · 915 Verse']].map(([k,title,amount])=>{
  const rs=rows.filter(r=>r.book===k)
  return '<div><b>'+title+' · Erster Durchgang abgeschlossen</b><br>'+amount+'<br>'+rs.length+' Kandidaten · '+rs.filter(r=>r.refs.length>1).length+' versübergreifend · '+rs.filter(r=>r.methode==='Einzelanalyse').length+' Einzelanalysen<br><small>Sicherheit '+['hoch','mittel','niedrig'].map(x=>x+' '+rs.filter(r=>r.sicherheit===x).length).join(' · ')+'</small></div>'
  }).join('')

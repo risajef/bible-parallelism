@@ -2,7 +2,7 @@
 
 [Zur Wortsuche und zum Bearbeitungsstand](https://retoweber.info/bible-parallelism/)
 
-Untersucht werden Parallelismen innerhalb von Versen und zwischen benachbarten Versen. Eine Zuordnung gilt für die konkrete Stelle. Auch in antithetischen Versen können zwei Wörter dieselbe Rolle spielen, ohne Gegensätze zu sein.
+Untersucht werden Parallelismen innerhalb von Versen und zwischen benachbarten Versen sowie bei wiederkehrenden Formulierungen über größere Abstände. Eine Zuordnung gilt für die konkrete Stelle. Auch in antithetischen Versen können zwei Wörter dieselbe Rolle spielen, ohne Gegensätze zu sein.
 
 ## Quellen
 
@@ -13,7 +13,17 @@ Untersucht werden Parallelismen innerhalb von Versen und zwischen benachbarten V
 
 [Wörter auswählen](https://retoweber.info/bible-parallelism/#wort/H6666) · [Bibelstellen](https://retoweber.info/bible-parallelism/#verses) · [Arbeitsplan](https://retoweber.info/bible-parallelism/#plan)
 
-Die Startseite gruppiert 981 auswählbare Strong-Nummern aus vier Büchern nach ihren belegten Beziehungen. Deutsch ist voreingestellt. Hebräische Wortformen können eingeblendet werden. Die Formen stammen aus den Belegen und sind keine normalisierten Wörterbucheinträge. Die deutschen Stichwörter sind kontextabhängige Kurzglossen. Die Suche liest Zuordnungen in beiden Richtungen und zählt jede Belegstelle je Gruppe einmal. Die Kategorien unterscheiden sich nach Kontext. Eine Wortgruppe wird zusammen angezeigt und nicht in ungesicherte Einzelpaare aufgelöst. Eine reine grammatische Übereinstimmung, ein Zusatz ohne Gegenstück oder das Vorkommen im selben Fragment erzeugen keine Wortbeziehung.
+Die Startseite gruppiert 1.130 auswählbare Strong-Nummern aus fünf Büchern nach ihren belegten Beziehungen. Deutsch ist voreingestellt. Hebräische Wortformen können eingeblendet werden. Die Formen stammen aus den Belegen und sind keine normalisierten Wörterbucheinträge. Die deutschen Stichwörter sind kontextabhängige Kurzglossen. Die Suche liest Zuordnungen in beiden Richtungen und zählt jede Belegstelle je Gruppe einmal. Die Kategorien unterscheiden sich nach Kontext. Eine Wortgruppe wird zusammen angezeigt und nicht in ungesicherte Einzelpaare aufgelöst. Eine reine grammatische Übereinstimmung, ein Zusatz ohne Gegenstück oder das Vorkommen im selben Fragment erzeugen keine Wortbeziehung.
+
+## Klagelieder 1–5
+
+[Versverzeichnis](data/klagelieder-verse.csv) · [Auge H5869](https://retoweber.info/bible-parallelism/#wort/H5869)
+
+Von 154 Versen sind 149 mindestens einer Analyse zugeordnet. Für 3,3, 3,6, 3,45, 3,46 und 4,10 bleibt die Zuordnung offen. Die 168 Kandidaten umfassen 115 Vergleiche innerhalb eines Verses und 53 zwischen Versen. Hinzu kommen 230 Wortpaare und 67 Beziehungen mit Wortgruppen. Die Auswahl und die Einstufung der Sicherheit sind vorläufig und fachlich ungeprüft.
+
+In 3,48–49 wiederholt sich „Auge“. Die Verben „rinnt“ und „ergießt sich“ führen das Bild fort. In 4,9 gibt die Elberfelder dasselbe hebräische Lemma mit „Erschlagenen“ und „Getöteten“ wieder. Die Wiederholung bezieht sich auf das hebräische Wort.
+
+`klagelieder.txt` folgt dem Format von `jesaja-details.txt`. In `klagelieder-paare.txt` beginnen die Wortpositionen für jeden der beiden Verse bei 1. Bei nicht benachbarten Versen bezeichnet der Strich nur die beiden genannten Verse.
 
 ## Jesaja 1–66
 
@@ -47,7 +57,7 @@ Die Eingaben stehen in psalm-details.txt, psalm-paare.txt und psalm-lexikon.txt.
 
 ### Weitere Bücher
 
-Vorgesehen sind Klagelieder, Hohelied, Amos, Hosea, Micha, Jeremia, Habakuk und Prediger. Die Reihenfolge richtet sich nach dem erwarteten Ertrag aus dichterischen Passagen und der Vielfalt der Parallelformen. Die Liste beschreibt den Plan, es läuft kein automatischer Folgeauftrag.
+Vorgesehen sind Hohelied, Amos, Hosea, Micha, Jeremia, Habakuk und Prediger. Die Reihenfolge richtet sich nach dem erwarteten Ertrag aus dichterischen Passagen und der Vielfalt der Parallelformen. Die Liste beschreibt den Plan, es läuft kein automatischer Folgeauftrag.
 
 ## Sprüche 1–31
 
