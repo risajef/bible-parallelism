@@ -1,0 +1,86 @@
+! 6662=Gerechter 3477=Aufrichtiger 8549=Untadeliger | 7563=Gesetzloser 898=Treuloser
+! 6666=Gerechtigkeit 6664=Recht 4941=Gericht | 7562=Gottlosigkeit 205=Unrecht 2555=Gewalt
+! 2450=Weiser 995=verständig 6175=klug 7919=einsichtig | 3684=Tor 191=Narr 6612=einfältig 3887=Spötter 5036=Tor
+! 2451=Weisheit 1847=Erkenntnis 8394=Verständnis 998=Einsicht | 200=Torheit 3687=Narrheit
+! 2896=gut | 7451=böse
+! 2416=Leben | 4194=Tod 7585=Totenreich 4191=sterben
+! 157=lieben 160=Liebe | 8130=hassen 8135=Hass
+! 571=Wahrheit 530=Treue | 8267=Lüge 4820=Trug 3577=Lüge
+! 6223=reich 6238=bereichern 6239=Reichtum | 7326=arm 1800=gering 6041=elend 34=bedürftig 7389=Armut
+! 6102=faul | 2742=fleißig
+! 8441=Greuel | 7522=Wohlgefallen
+! 3519=Ehre | 7036=Schande
+! 1288=segnen | 7043=fluchen
+! 1347=Hochmut 1343=hochmütig | 6035=demütig 8217=niedrig
+! 216=Licht | 653=Dunkel 2822=Finsternis
+! 7227=viel | 4592=wenig
+! 7311=erhöhen | 8213=erniedrigen
+! 8064=Himmel | 776=Erde
+! 8057=Freude 8055=sich_freuen | 8424=Kummer 6089=Schmerz
+! 7725=abwenden | 5927=aufsteigen_lassen
+! 7390=sanft | 6089=kränkend
+! 7931=wohnen 3498=übrig_bleiben | 3772=ausrotten 5255=wegreißen
+: 2451=Weisheit 998=Einsicht 8394=Verständnis 1847=Erkenntnis 4209=Besonnenheit 6195=Klugheit 7922=Einsicht
+: 2450=weise 995=verstehen 7919=einsichtig 6175=klug
+: 3684=Tor 191=Narr 6612=Einfältiger 3887=Spötter
+: 4148=Unterweisung 8451=Belehrung 4687=Gebot 8433=Zurechtweisung 6098=Rat
+: 1870=Weg 734=Pfad 4570=Bahn 5410=Steig 4546=Bahn
+: 1697=Wort 561=Rede 565=Ausspruch 6310=Mund 8193=Lippen 3956=Zunge 4617=Antwort 2441=Gaumen
+: 8104=bewahren 5341=behüten 6845=aufbewahren
+: 6662=Gerechter 3477=Aufrichtiger 8549=Untadeliger 2623=Frommer
+: 6664=Recht 4941=Rechtsspruch 6666=Gerechtigkeit 4339=Geradheit
+: 7563=Gesetzloser 898=Treuloser 2400=Sünder
+: 2534=Grimm 639=Zorn 7107=zürnen
+: 3709=Handfläche 3027=Hand
+: 5869=Auge 6079=Augenlid
+: 3820=Herz 3824=Herz 5315=Seele 7307=Geist
+: 4194=Tod 7585=Scheol 7496=Schatten
+: 1121=Sohn 5288=Jüngling
+: 3117=Tag 8141=Jahr
+: 6041=elend 34=bedürftig 1800=gering 7326=arm
+: 1004=Haus 168=Zelt 4583=Wohnung
+: 1952=Vermögen 6239=Reichtum 2428=Besitz
+: 8055=sich_freuen 1523=frohlocken 5937=jubeln
+: 7379=Streit 4066=Zank 4090=Zwietracht
+: 8267=Lüge 3577=Lüge 4820=Trug 8419=Verkehrtheit
+: 7667=Sturz 3783=Fall 4288=Verderben
+: 1347=Hoffart 1363=Höhe
+: 376=Mann 120=Mensch 1397=Mann 582=Menschen
+: 3068=Jehova 430=Gott
+: 6566=ausbreiten 7971=ausstrecken
+: 4428=König 8269=Fürst 4910=herrschen
+: 8085=hören 7181=aufmerken
+: 1980=gehen 3212=gehen 7323=laufen
+: 7121=rufen 6963=Stimme 559=sagen
+: 3045=erkennen 995=verstehen
+: 2114=fremd 5237=fremd
+: 7200=sehen 5027=blicken
+: 1984=loben 833=glücklich_preisen
+: 5175=Schlange 6848=Giftschlange
+: 5391=beißen 6567=stechen
+: 6965=aufstehen 5782=erwachen
+: 8313=brennen 3554=versengen
+: 784=Feuer 1513=Kohlen
+~ 1=Vater 517=Mutter
+~ 3701=Silber 2091=Gold 6443=Korallen 6337=Feingold
+~ 3899=Brot 3196=Wein 4325=Wasser
+~ 3196=Wein 7941=starkes_Getränk
+~ 241=Ohr 5869=Auge 3820=Herz
+~ 8085=hören 7200=sehen
+~ 3027=Hand 7272=Fuß
+~ 398=essen 8354=trinken
+~ 3117=Tag 3915=Nacht
+~ 376=Mann 802=Frau
+~ 3225=rechts 8040=links
+~ 879=Brunnen 953=Grube
+~ 3976=Waagschalen 68=Gewichtstein
+~ 7969=drei 702=vier
+~ 8337=sechs 7651=sieben
+~ 5244=Ameisen 8227=Klippendächse
+~ 4026=Turm 7151=Stadt
+~ 5509=Schlacke 7563=Gesetzloser
+~ 5317=Honigseim 3939=Wermut
+~ 7225=Erstlinge 8393=Ertrag
+~ 8393=Ertrag 6529=Frucht
+~ 1121=Sohn 1323=Tochter
+~ 5650=Knecht 113=Herr
