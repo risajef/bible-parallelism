@@ -1,0 +1,70 @@
+1.3|7:11:16|Kehret~und ich werde|w|Die Umkehr der Angeredeten und Gottes Zuwendung werden durch dasselbe Verb verbunden. Die Richtung wechselt.|7=12 umkehren/umkehren
+1.16|8:13:17|mein Haus~und die Meßschnur|e|Der Wiederaufbau des Hauses weitet sich auf die Vermessung der Stadt aus.|8~17 Haus/Jerusalem;9~15 bauen/ziehen
+1.17|12:16:19|und Jehova wird Zion~und Jerusalem|s|Zion und Jerusalem bezeichnen denselben Ort. Die beiden Zusagen verbinden Trost mit Erwählung.|16~19 Zion/Jerusalem;12~17 trösten/erwählen;14=18 noch/noch
+2.5|8|und werde zur|e|Die Mauer um die Stadt und die Herrlichkeit in ihrer Mitte beschreiben Schutz und Gegenwart.|8~11 ringsum/in der Mitte;6-7~9 feurige Mauer/Herrlichkeit
+3.4|7:10:16|Ziehet~und zu ihm sprach~ und ich kleide|p|Das Ausziehen der beschmutzten Kleidung wird ausdrücklich als Wegnahme der Schuld erklärt.|7~14 ausziehen/wegnehmen;8-9~16 schmutzige Kleider/Ungerechtigkeit
+3.7a|5:7:11|Wenn du~und wenn du~, so sollst|s|Das Wandeln auf Gottes Wegen wird durch die Wahrnehmung des anvertrauten Dienstes konkretisiert.|6~10 Wege/Hut;7~11 wandeln/warten
+3.7b|12:16:20|so sollst du~als auch~; und du|e|Die Verantwortung für das Haus schließt das Hüten der Vorhöfe ein.|16~20 Haus/Vorhöfe;14~18 richten/behüten
+4.6a|11:12:14|Nicht durch Macht~und nicht durch Kraft~, sondern|s|Die doppelte Verneinung verbindet zwei Formen menschlicher Stärke.|12:14 Macht/Kraft
+4.6b|11:14:17|Nicht durch Macht~sondern durch~, spricht|g|Der Geist Gottes steht der zuvor verneinten menschlichen Stärke gegenüber.|12,14~17 Macht und Kraft/Geist
+4.9|1:5:7|Die Hände~und seine Hände~; und du|e|Das wiederholte Bild der Hände verbindet Anfang und Vollendung des Baus.|1=6 Hände/Hände;3~7 gründen/vollenden
+5.3|10:15:20|denn ein jeder~und ein jeder|s|Die beiden Seiten der Rolle nennen verschiedene Vergehen mit derselben Folge.|12~17 stehlen/schwören;15=20 weggefegt werden/weggefegt werden
+6.12|9:12:14|Siehe, ein Mann~und er wird von~ und den Tempel|p|Der Name Sproß wird durch das zugehörige Verb als Handlung entfaltet.|11~14 Sproß/aufsprossen
+6.12-13|w|Die letzte Aufgabe des Sprosses wird am Anfang der nächsten Zeile nachdrücklich wiederholt.|15=2 bauen/bauen;17=4 Tempel/Tempel
+6.13|9:12:16|und er wird auf~und er wird Priester~; und der Rat|e|Der Thron verbindet Herrschaft und Priesterdienst.|10~14 herrschen/Priester;12=16 Thron/Thron
+7.9|6:8:14|Übet~und erweiset|e|Wahrhaftiges Richten steht neben Güte und Erbarmen im Umgang miteinander.|6~9-10 Gericht/Güte und Barmherzigkeit;8~11 richten/erweisen
+7.10|6|und sinnet|e|Dem Verbot der Unterdrückung entspricht das Verbot, im Herzen Schaden zu planen.|6~11 bedrücken/sinnen
+7.13|5|also riefen|g|Rufen und verweigertes Hören kehren mit vertauschten Rollen wieder.|3=7 rufen/rufen;5=9 hören/hören
+8.3a|4:6:9|Ich kehre~und will~; und Jerusalem|e|Die Rückkehr nach Zion mündet in bleibendes Wohnen in Jerusalem.|6~9 Zion/Jerusalem;4~7 zurückkehren/wohnen
+8.3b|10:13:18|und Jerusalem~und der Berg|e|Die beiden neuen Bezeichnungen stellen Wahrheit und Heiligkeit nebeneinander.|12~17 Stadt/Berg;13~18 Wahrheit/Heiligkeit
+8.4-5|e|Die Straßen verbinden die Generationen. Die Älteren sitzen dort, die Kinder spielen.|7~4 Greise/Knaben;8~5 Greisinnen/Mädchen;9=1 Straßen/Straßen;6~6 sitzen/spielen
+8.7|9:10:13|aus dem Lande des Aufgangs~und aus dem Lande|g|Aufgang und Untergang der Sonne bezeichnen die entgegengesetzten Richtungen der Heimkehr.|9=11 Land/Land;10!12 Aufgang/Untergang
+8.8|6:8:14|und sie werden mein Volk~und ich werde ihr|e|Die beiden Sätze drücken gegenseitige Zugehörigkeit aus.|8~12 Volk/Gott;6=10 sein/sein
+8.12a|4:6:10|der Weinstock~und die Erde~, und der Himmel|s|Der Ertrag der Erde nimmt die Frucht des Weinstocks auf.|4~7 Weinstock/Erde;5=8 geben/geben;6:10 Frucht/Ertrag
+8.12b|7:10:13|und die Erde~und der Himmel~; und dem|e|Erde und Himmel geben jeweils das Ihre zur Ernte.|7~11 Erde/Himmel;8=12 geben/geben;10~13 Ertrag/Tau
+8.13|1:9:14|Und es wird~also werde~ Fürchtet|g|Die Rettung verkehrt den Fluch in einen Segen.|4!14 Fluch/Segen
+8.16|5:9:14|Redet~richtet der|e|Die Wahrheit im persönlichen Gespräch gilt auch für das Gericht am Stadttor.|6=10 Wahrheit/Wahrheit;5~13 reden/richten
+9.9a|1:4:7|Frohlocke~jauchze~ Siehe|s|Die wiederholte Anrede Tochter verbindet die beiden Stadtnamen und die beiden Freudenrufe.|1:5 frohlocken/jauchzen;3=6 Tochter/Tochter;4~7 Zion/Jerusalem
+9.9b|16:18:22|und auf einem Esel~und zwar|p|Das zweite Glied bezeichnet das Reittier genauer als junges Tier.|18~20 Esel/Füllen
+9.10|1:3:5|Und ich werde die Wagen~und die Rosse~, und der Kriegsbogen|s|Zwei Teile der Kriegsausrüstung werden mit zwei Orten verbunden. Das Verb gilt für beide.|2~4 Wagen/Rosse;3~5 Ephraim/Jerusalem
+9.17a|1:3:5|Denn wie~und wie~ Das Korn|s|Die beiden Ausrufe variieren das Lob.|3:5 Anmut/Schönheit
+9.17b|6:7:10|Das Korn~und der Most|e|Korn und Most entsprechen den beiden Gruppen junger Menschen.|6~8 Korn/Most;7~10 Jünglinge/Jungfrauen
+10.2|1:4:7|Denn die Teraphim~und die Wahrsager~; und sie|s|Die Unzuverlässigkeit der Auskunft zeigt sich im Reden und im Schauen.|2~5 Teraphim/Wahrsager;3~6 reden/schauen;4~7 Nichtiges/Lüge
+10.6|1:4:8|Und ich werde das Haus~und das Haus Joseph~, und werde|s|Die Stärkung Judas und die Rettung Josephs bilden eine doppelte Zusage.|1~8 stärken/retten;3=6 Haus/Haus;4~7 Juda/Joseph
+10.11|11:13:16|und die Hoffart~und weichen|s|Dem Hochmut Assyriens entspricht das Zepter als Zeichen ägyptischer Herrschaft.|12~14 Hoffart/Zepter;13~15 Assyrien/Ägypten;11~16 niedergeworfen werden/weichen
+11.2|8|Heulet, Eichen|s|Auf beide Klagerufe folgt die Begründung durch den Fall von Bäumen.|1=9 heulen/heulen;2~10 Zypresse/Eichen;4~13 fallen/niedergestreckt werden;5~14 Zeder/Wald
+11.3|6|lautes Gebrüll|s|Dem Klagen der Hirten entspricht das Brüllen der Löwen. Beide haben ihren Lebensraum verloren.|2~8 Heulen/Gebrüll;3~9 Hirten/junge Löwen;5=11 verwüstet sein/verwüstet sein;6:12 Herrlichkeit/Pracht
+11.17|12:14:18|Sein Arm~und sein rechtes|s|Auf den Verlust der Kraft folgt der Verlust des Sehens.|12~15 Arm/Auge;14~18 verdorren/erlöschen
+12.1|8:9:11|der den Himmel~und die Erde~, und des|e|Himmel und Erde umspannen die Schöpfung. Die Verben unterscheiden das Ausspannen vom Gründen.|8~10 ausspannen/gründen;9~11 Himmel/Erde
+12.6|7:9:12|gleich einem Feuerbecken~und gleich~; und sie|v|Beide Vergleiche stellen eine Feuerquelle mitten in brennbares Material.|7~10 Becken/Fackel;8=11 Feuer/Feuer;9~12 Holzstücke/Garben
+12.10|16:20:25|und werden über ihn~und bitterlich|s|Das Leid um einen einzigen Sohn und das Leid um den Erstgeborenen veranschaulichen die Tiefe der Trauer.|16~21 wehklagen/bitterlich leidtragen;20~25 Eingeborener/Erstgeborener
+13.1|10:10:11|für Sünde~und für Unreinigkeit|e|Die geöffnete Quelle gilt sowohl für Schuld als auch für Unreinheit.|10~11 Sünde/Unreinigkeit
+13.7|1:4:7|Schwert~und wider den Mann~ spricht Jehova|p|Der zweite Ausdruck bezeichnet den Hirten als einen Gott nahestehenden Mann.|4~7 Hirte/Genosse
+13.9a|5:8:12|und ich werde sie läutern~und sie prüfen~ Es wird|s|Die Prüfung des Goldes erläutert das Läutern des Silbers. Beide Bilder gelten den Überlebenden.|5~9 läutern/prüfen;8~12 Silber/Gold
+13.9b|19:21:25|ich werde sagen~und es wird sagen|e|Die Antwort des Volkes spiegelt Gottes Zusage. Das Sprechen wechselt die Richtung.|19=23 sagen/sagen;20~25 Volk/Gott
+14.6-7|g|Der anfänglichen Verneinung des Lichtes steht das überraschende Licht am Abend gegenüber.|6=15 Licht/Licht
+14.8a|8:11:15|zur Hälfte~und zur Hälfte~; im Sommer|g|Der Strom teilt sich in zwei gleiche Teile, die entgegengesetzte Richtungen nehmen.|8=12 Hälfte/Hälfte;10=14 Meer/Meer;11!15 östlich/hinteres
+14.8b|16:16:17|im Sommer~und im Winter~ wird es|g|Die entgegengesetzten Jahreszeiten bezeichnen die ganzjährige Dauer.|16!17 Sommer/Winter
+14.9|7:11:13|an jenem Tage~und sein Name|w|Die Aussage über die Einheit Jehovas gilt in der zweiten Hälfte auch seinem Namen.|11=13 einer/einer;10~12 Jehova/Name
+14.11|6|und Jerusalem|p|Die zweite Nennung des Wohnens benennt die Stadt und fügt Sicherheit hinzu.|1=7 wohnen/wohnen
+14.20|9:12:15|Und die Kochtöpfe~wie die Opferschalen|v|Die gewöhnlichen Kochgefäße erhalten im Vergleich den Rang der Schalen am Altar.|10~13 Kochtöpfe/Opferschalen;11~15 Haus/Altar
+1.14-15|g|Dem großen Eifer für Jerusalem steht großer Zorn über die selbstsicheren Völker gegenüber.|15~1 Eifer/Zorn;16=2 groß/groß
+1.19-21|w|Die zweite Antwort greift das Bild der Hörner und die Zerstreuung Judas auf, bevor sie deren Entmachtung ankündigt.|11=9 Hörner/Hörner;13=11 zerstreuen/zerstreuen;15=13 Juda/Juda
+2.2|11:12:14|wie groß seine Breite~und wie groß|e|Die wiederholte Größenfrage bezeichnet beide Ausmaße der Stadt.|12~14 Breite/Länge
+2.6-7|p|Der wiederholte Weckruf benennt im zweiten Vers die Angeredete und den Ort der Flucht genauer.|3:3 fliehen/entrinnen;5~6 Norden/Babel
+2.10-11|w|Die Zusage des Wohnens in der Mitte Zions kehrt nach der Ankündigung des Hinzukommens vieler Völker wieder.|8=11 wohnen/wohnen;9=12 Mitte/Mitte
+2.12|8|und wird Jerusalem|e|Das Verhältnis zu Juda wird als Erbbesitz beschrieben, das zu Jerusalem als Erwählung.|1~9 als Erbe besitzen/erwählen;4~11 Juda/Jerusalem
+4.3|4:6:9|einer zur Rechten~und einer|g|Die beiden Bäume flankieren den Ölbehälter auf entgegengesetzten Seiten.|5!9 rechts/links
+4.3-11|w|Die Frage nimmt die beiden Bäume und ihre Anordnung aus der Vision wieder auf.|2=6 Olivenbäume/Olivenbäume;5=9 rechts/rechts;9=12 links/links
+5.4|5:8:13|und er wird kommen~und in das Haus~; und er|s|Die beiden Seiten der Rolle aus Vers 3 werden nun auf die Häuser der Betroffenen bezogen.|7=10 Haus/Haus;8~11 Dieb/schwören
+5.3-4|p|Die beiden Vergehen der ersten Aussage werden in derselben Reihenfolge bei ihren Folgen genannt.|12~8 stehlen/Dieb;17=11 schwören/schwören
+6.6|1:8:12|An welchem~und die weißen~; und die scheckigen|e|Das wiederholte Ausziehen verbindet die erste Gruppe der Pferde mit der nachfolgenden.|4!9 schwarz/weiß;5=10 ausziehen/ausziehen
+7.5-6|g|Die Fragen nach Fasten und Essen zielen auf denselben Beweggrund. Wem gilt das Handeln?|10!2 fasten/essen
+7.6|4|seid nicht ihr|w|Die Frage greift beide Tätigkeiten in derselben Reihenfolge auf und betont die Handelnden.|2=7 essen/Essende;4=9 trinken/Trinkende
+8.21-22|w|Die Einladung wird von den Völkern aufgenommen. Suchen und Anflehen erscheinen in umgekehrter Reihenfolge.|9=11 anflehen/anflehen;13=6 suchen/suchen
+8.22|6:10:14|um Jehova~und Jehova|s|Die zweite Wendung beschreibt das Suchen als eine Bitte um Zuwendung.|6~11 suchen/anflehen;8=14 Jehova/Jehova
+9.5|1:3:6|Askalon~auch Gasa~, und Ekron|k|Die Furcht Askalons wird im Erzittern Gasas körperlich sichtbar.|2~4 Askalon/Gasa;3~5 sich fürchten/erzittern
+9.13|1:4:7|Denn ich~den Bogen~; und ich|e|Juda und Ephraim ergänzen einander im Bild des gespannten Bogens.|4~7 Juda/Ephraim;2~6 spannen/füllen
+10.10|1:3:5|Und ich werde~und sie sammeln~, und sie|s|Die Sammlung aus Assyrien entspricht der Rückführung aus Ägypten.|1~5 zurückführen/sammeln;3~4 Ägypten/Assyrien
+11.7|12:14:17|den einen nannte~und den anderen~, und ich|e|Die parallelen Namensgebungen unterscheiden die beiden Stäbe.|13=16 nennen/nennen;14~17 Huld/Bande
+11.14|6|um die Brüderschaft|p|Das Zerbrechen des Stabes veranschaulicht das Ende der Verbundenheit der beiden Reiche.|1~7 zerbrechen/brechen;6~9 Bande/Brüderschaft

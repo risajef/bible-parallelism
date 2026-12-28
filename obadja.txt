@@ -1,0 +1,15 @@
+1.2|4|du bist sehr|p|Die geringe Stellung unter den Völkern zeigt sich in der Verachtung durch andere.|2~5 klein/verachtet
+1.3-4|g|Auf die Frage, wer Edom hinabstürzen könnte, antwortet Gott mit demselben Verb.|12=10 hinabstürzen/hinabstürzen;7~2 Höhe/hoch bauen
+1.4|1:3:8|Wenn du~und wenn~: ich werde|k|Die Höhe des Adlernestes wird durch die unerreichbare Lage zwischen den Sternen überboten.|3~6 Adler/Sterne
+1.5|12|Wenn Winzer|v|Diebe nehmen nur bis zur Sättigung, Winzer lassen eine Nachlese. Beide Bilder bereiten den Gegensatz zur völligen Plünderung vor.|2~14 Diebe/Winzer;3=15 kommen/kommen;11~18 stehlen/übriglassen
+1.6|3|ausgeforscht|p|Die zweite Zeile nennt das Verborgene als Ziel der Durchsuchung.|2:4 durchsuchen/ausforschen
+1.7|1:6:11|Alle deine~betrogen~, die dein Brot|k|Die Wendungen Männer des Bundes und Männer des Friedens verschärfen den Vorwurf des Verrats.|5-6~10-11 Bundesgenossen/Freunde;6~11 Bund/Frieden
+1.8|8|und den Verstand|s|Die Weisen stehen für den Verstand des Landes. Die zweite Ortsangabe greift den Namen des Stammvaters auf.|7~9 Weise/Verstand;8~11 Edom/Esau
+1.8-9|e|Dem Verlust der Weisen folgt die Verzagtheit der Krieger. Beide Aussagen nennen das Gebirge Esaus.|7~2 Weise/Helden;10=7 Gebirge/Gebirge;11=8 Esau/Esau
+1.12|1:6:12|Und du~und dich nicht~, noch dein|k|Aus Zuschauen wird Schadenfreude. Der Bruder wird als Gemeinschaft der Kinder Judas benannt.|2~8 sehen/sich freuen;4~9-10 Bruder/Kinder Juda;6~12 Mißgeschick/Untergang
+1.13|7:13:18|und du, auch du~noch deine Hand|k|Auf den Blick auf das Unglück folgt der Griff nach dem Besitz. Die Zeitangabe bleibt gleich.|12=17 Tag/Tag;13=18 Not/Not;8~15 sehen/ausstrecken
+1.14|7|und solltest|s|Den Flüchtlingen entspricht die Gruppe der Entronnenen. Beide Warnungen schützen die Überlebenden.|7:10 Flüchtlinge/Entronnene;5~9 vertilgen/ausliefern
+1.15a|8:9:11|wie du getan~wird dir~; dein Tun|w|Das gleiche Verb wechselt vom Aktiv ins Passiv. Der Täter wird zum Betroffenen.|9=10 tun/getan werden
+1.15b|8:11:14|wie du getan~dein Tun|p|Das Bild der Rückkehr auf den eigenen Kopf verdeutlicht die Vergeltung.|9~12 tun/Tun;10~13 getan werden/zurückkehren
+1.16|1:6:10|Denn gleichwie~so werden~; ja|v|Das Trinken weitet sich von den Angeredeten auf alle Völker aus.|3=7 trinken/trinken
+1.18|1:4:7|Und das Haus~und das Haus Joseph~, und das Haus Esau|s|Zwei Häuser erscheinen als Feuer und Flamme. Erst das folgende Bild der Stoppeln führt den Gegner ein.|2=5 Haus/Haus;3~6 Jakob/Joseph;4:7 Feuer/Flamme

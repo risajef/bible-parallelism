@@ -50,6 +50,9 @@ function suggest(all=false){
  $('options').hidden=false
 }
 const books=[
+ ['Obad','Obadja',1,'21','obadja|obad|ob'],
+ ['Jonah','Jona',4,'48','jona|jonah|jon'],
+ ['Zech','Sacharja',14,'211','sacharja|sach|zech'],
  ['Joel','Joel',3,'73','joel|joe|jl'],
  ['Nah','Nahum',3,'47','nahum|nah'],
  ['Zeph','Zephanja',3,'53','zephanja|zefanja|zeph|zef'],
@@ -137,6 +140,10 @@ function wordView(){
 function verseView(){
  const s=norm($('passage').value.trim()),match=/^(?:([a-zäöü]+)\.?\s*)?(\d+)(?:[,.:]\s*(\d+))?$/.exec(s)
  const ref=match&&(!match[1]||aliases.has(match[1]))?match:null
+ if(ref&&aliases.get(ref[1])==='Obad'&&!ref[3]){
+  ref[3]=ref[2]
+  ref[2]='1'
+ }
  let count=0,html=''
  for(const r of rows){
   if(!passes(r))continue
@@ -197,7 +204,7 @@ $('query').onkeydown=e=>{
 $('lookup').onsubmit=e=>{e.preventDefault();if(!$('options').hidden&&options.length)choose(options[0])}
 $('filters').onchange=e=>{if(e.target.id==='book')chapters();limit=20;render()}
 $('passage').oninput=()=>{limit=20;render()}
-fetch('data/suche.json?v=propheten3').then(res=>res.json()).then(data=>{
+fetch('data/suche.json?v=propheten4').then(res=>res.json()).then(data=>{
  ;[names,rows]=data
  prepare();chapters()
  $('totals').innerHTML=books.map(([k,title,ch,v])=>{

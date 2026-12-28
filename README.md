@@ -13,7 +13,23 @@ Untersucht werden Parallelismen innerhalb von Versen und zwischen benachbarten V
 
 [Wörter auswählen](https://retoweber.info/bible-parallelism/#wort/H6666) · [Bibelstellen](https://retoweber.info/bible-parallelism/#verses) · [Arbeitsplan](https://retoweber.info/bible-parallelism/#plan)
 
-Die Startseite gruppiert 1.441 auswählbare Strong-Nummern aus fünfzehn Büchern nach ihren belegten Beziehungen. Deutsch ist voreingestellt. Hebräische Wortformen können eingeblendet werden. Die Formen stammen aus den Belegen und sind keine normalisierten Wörterbucheinträge. Die deutschen Stichwörter sind kontextabhängige Kurzglossen. Die Suche liest Zuordnungen in beiden Richtungen und zählt jede Belegstelle je Gruppe einmal. Die Kategorien unterscheiden sich nach Kontext. Eine Wortgruppe wird zusammen angezeigt und nicht in ungesicherte Einzelpaare aufgelöst. Eine reine grammatische Übereinstimmung, ein Zusatz ohne Gegenstück oder das Vorkommen im selben Fragment erzeugen keine Wortbeziehung.
+Die Startseite gruppiert 1.502 auswählbare Strong-Nummern aus achtzehn Büchern nach ihren belegten Beziehungen. Deutsch ist voreingestellt. Hebräische Wortformen können eingeblendet werden. Die Formen stammen aus den Belegen und sind keine normalisierten Wörterbucheinträge. Die deutschen Stichwörter sind kontextabhängige Kurzglossen. Die Suche liest Zuordnungen in beiden Richtungen und zählt jede Belegstelle je Gruppe einmal. Die Kategorien unterscheiden sich nach Kontext. Eine Wortgruppe wird zusammen angezeigt und nicht in ungesicherte Einzelpaare aufgelöst. Eine reine grammatische Übereinstimmung, ein Zusatz ohne Gegenstück oder das Vorkommen im selben Fragment erzeugen keine Wortbeziehung.
+
+## Obadja, Jona und Sacharja
+
+| Buch | Verse erfasst | Verse mit Zuordnung | Einzelanalysen | Verspaare |
+|---|---:|---:|---:|---:|
+| [Obadja](data/obadja-verse.csv) | 21 | 14 | 13 | 2 |
+| [Jona](data/jona-verse.csv) | 48 | 27 | 16 | 12 |
+| [Sacharja](data/sacharja-verse.csv) | 211 | 66 | 59 | 11 |
+
+Die 113 Vorschläge enthalten 219 Wortpaare und neun Beziehungen mit Wortgruppen. Für diese Bücher stammen alle Einträge aus den Einzelbeschreibungen in obadja.txt, jona.txt und sacharja.txt. Auch Wiederholungen in der Erzählung sind als Verspaare erfasst. Die Auswahl ist vorläufig und fachlich ungeprüft.
+
+Die Suche akzeptiert „Obadja 15“ und „Obadja 1,15“. In der hebräischen Zählung entspricht Jona 1,17 dem Vers 2,1 und Jona 2,1–10 den Versen 2,2–11. Sacharja 1,18–21 entspricht MT 2,1–4 und Sacharja 2,1–13 entspricht MT 2,5–17.
+
+* In Obadja 1,7 entsprechen den Männern des Bundes die Männer des Friedens. Die Elberfelder übersetzt die Gruppen mit „Bundesgenossen“ und „Freunde“.
+* [Hören H8085](https://retoweber.info/bible-parallelism/#wort/H8085) entspricht in Jona 2,2 dem Antworten. In Sacharja 7,13 kehren Rufen und verweigertes Hören mit vertauschten Rollen wieder.
+* Sacharja 8,21–22 nennt erst das Anflehen, dann das Suchen. Im nächsten Vers kehrt sich die Reihenfolge um.
 
 ## Joel, Nahum und Zephanja
 
@@ -110,7 +126,7 @@ Die Eingaben stehen in psalm-details.txt, psalm-paare.txt und psalm-lexikon.txt.
 
 ### Weitere Bücher
 
-Vorgesehen sind Obadja, Jona und Sacharja. Die Reihenfolge richtet sich nach dem erwarteten Ertrag aus dichterischen Passagen und der Vielfalt der Parallelformen. Die Liste beschreibt den Plan, es läuft kein automatischer Folgeauftrag.
+Vorgesehen sind Haggai, Maleachi und Hesekiel. Die Reihenfolge richtet sich nach dem erwarteten Ertrag aus dichterischen Passagen und der Vielfalt der Parallelformen. Die Liste beschreibt den Plan, es läuft kein automatischer Folgeauftrag.
 
 ## Sprüche 1–31
 

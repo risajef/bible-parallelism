@@ -9,3 +9,6 @@
 868=Hurenlohn 3284=Strauß 5197=reden 5781=bedrücken 4758=Aussehen 3069=Jehova 4305=regnen_lassen 259=eins 3823=das_Herz_rauben 349=wie 7604=übrig_lassen 3967=hundert 1008=Bethel 1537=Gilgal 7701=Verwüstung 4205=Wunde 6923=entgegentreten 7759=Sulamith 3954=Spätwuchs 594=Senklot 269=Schwester 5128=wanken 1390=Gibea 8328=Wurzel
 5437=sich_wenden 2146=Andenken 4171=vertauschen 3336=Bildner 403=fürwahr 3985=sich_weigern 5087=geloben 4542=arm 5530=Tor 3240=lassen 8065=Himmel 2513=Ackerstück 1516=Tal 1945=Wehe 4853=Last 1731=Korb 5352=ungestraft_bleiben 724=Verband 8245=wachen 6430=Philister 2809=Hesbon 5867=Elam
 8334=dienen 8492=Most 3323=Öl
+4867=Woge
+6674=schmutzig
+3972=etwas 2938=kosten

@@ -1,0 +1,28 @@
+1.4|1:6:10|Da warf~und es entstand~, so daß|f|Wind und Sturm tragen im Hebräischen dasselbe Adjektiv. Der zweite Satz beschreibt die Wirkung des ersten.|3~8 Wind/Sturm;4=9 heftig/groß;6=10 Meer/Meer
+1.4-5|w|Gott wirft den Wind aufs Meer, die Seeleute werfen ihre Ladung hinein. Dasselbe Verb verbindet Gefahr und Gegenmaßnahme.|2=7 werfen/werfen;6=13 Meer/Meer;3~9 Wind/Geräte
+1.11-12|w|Jona übernimmt aus der Frage der Seeleute die Formulierung vom ruhigen Meer und wechselt die Anrede.|6=7 sich beruhigen/sich beruhigen;7=8 Meer/Meer
+1.12-15|f|Die Handlung der Seeleute folgt Jonas Aufforderung. Die angekündigte Beruhigung wird als Ende des Wütens beschrieben.|3=1 nehmen/nehmen;4=4 werfen/werfen;6=6 Meer/Meer;7~7 sich beruhigen/ablassen
+1.16|7:9:11|und sie schlachteten~und taten|e|Zwei Handlungen der Seeleute verbinden jeweils ein Verb mit einem verwandten Substantiv.|7~10 schlachten/geloben;8~11 Schlachtopfer/Gelübde
+2.2|2:7:12|Ich rief~ich schrie|k|Der zweite Ruf beschreibt die Bedrängnis als Todesnähe. Gottes Antwort entspricht dem Hören der Stimme.|2:10 rufen/schreien;3~8-9 Bedrängnis/Schoß des Scheols;7~11 antworten/hören
+2.3|5:6:11|und der Strom~alle deine|e|Der umschließende Strom wird durch die über Jona hinweggehenden Wellen ergänzt.|5~8-9 Strom/Wogen und Wellen;6~11 umschließen/hinfahren
+2.4|5|dennoch|g|Der Verbannung aus Gottes Blickfeld setzt Jona seinen erneuten Blick auf den Tempel entgegen.|5~8 Augen/hinschauen
+2.5|1:4:6|Die Wasser~die Tiefe~, das Meergras|s|Die Tiefe nimmt das Bild des Wassers auf. Zwei verschiedene Verben beschreiben das Eingeschlossensein.|1:6 umfangen/umschließen;2~5 Wasser/Tiefe
+2.3-5|w|Das Umschließen kehrt mit verändertem Subjekt wieder. Die Tiefe ersetzt den Strom.|6=6 umschließen/umschließen;5~5 Strom/Tiefe
+2.6|7|Da führtest|g|Jona steigt hinab, Gott führt ihn herauf. Die Richtung und der Handelnde wechseln.|3!8 hinabfahren/heraufführen
+2.4-7|w|Die Hoffnung, wieder zum heiligen Tempel zu schauen, erhält eine Antwort im Gebet, das dort ankommt.|10=11 Tempel/Tempel;11=12 heilig/heilig
+2.9|1:5:8|Ich aber~was ich gelobt~ Bei Jehova|e|Das Dankopfer wird durch die Erfüllung des Gelübdes ergänzt.|4~8 opfern/bezahlen
+3.8|9:12:16|und sie sollen umkehren~und von dem Unrecht|p|Der böse Weg wird an dem Unrecht der Hände konkret. Das Umkehren gilt für beide Glieder.|12~14 böse/Unrecht;11~16 Weg/Hände
+3.8-9|w|Die Menschen sollen von ihrem Weg umkehren. Sie hoffen, dass Gott seinerseits vom Zorn umkehrt.|9=6 umkehren/umkehren;11~8 Weg/Zorn
+3.9|1:5:8|Wer weiß~und umkehren~, daß wir|p|Die wiederholte Wendung wird durch die Abkehr vom Zorn näher bestimmt.|3=6 sich wenden/umkehren
+3.10|8|und Gott ließ|f|Dasselbe hebräische Wort bezeichnet zuerst den bösen Weg der Menschen und dann das angedrohte Unheil. Die Bedeutungen unterscheiden sich im Kontext.|8=12 böse/Übel;6~9 umkehren/sich gereuen lassen
+4.3-8|w|Der Todeswunsch kehrt nach dem Verlust des Schattens mit fast identischem Wortlaut wieder.|6=17 Seele/Seele;9=20 besser/besser;10:21 sterben/sterben;11=22 leben/leben
+4.4-9|w|Die wiederholte Frage nach der Berechtigung des Zorns nennt beim zweiten Mal ausdrücklich den Wunderbaum.|3=5 recht sein/recht sein;4=6 zürnen/zürnen
+4.10|13:15:18|der als Sohn~und als Sohn|g|Entstehen und Vergehen liegen jeweils innerhalb einer Nacht. Die wiederholte Zeitangabe betont die Kürze.|14=17 Nacht/Nacht;15!18 entstehen/zugrunde gehen
+4.10-11|k|Gottes Frage greift Jonas Mitgefühl für die Pflanze auf und weitet den Blick auf eine Stadt mit Menschen und Tieren.|4=3 sich erbarmen/sich erbarmen;6~5 Wunderbaum/Ninive
+1.5-6|g|Während die Seeleute ihre Götter anrufen, schläft Jona. Der Kapitän fordert ihn zu derselben Handlung auf.|3~11 schreien/anrufen;6=13 Gott/Gott;22=9 schlafen/Schläfer
+1.8|15:16:20|Welches ist dein Land~und von welchem|e|Die beiden Fragen nach der Herkunft unterscheiden Gebiet und Volkszugehörigkeit.|16~19 Land/Volk
+1.14|7:12:17|Laß uns~und lege~; denn du|e|Die Bitte um Bewahrung des Lebens verbindet sich mit der Bitte um Schutz vor Blutschuld.|10~16 Seele/Blut
+3.5-7|e|Das ausgerufene Fasten wird im königlichen Erlass auf Menschen und Tiere ausgedehnt.|3=3 Ninive/Ninive;6~12-14 Fasten/gar nichts kosten
+3.7|15:16:19|sie sollen nicht weiden~und kein Wasser|e|Die beiden Verbote schließen Nahrung und Wasser ein.|16~19 weiden/trinken
+3.9-10|f|Die als Frage formulierte Hoffnung wird in der Erzählung wieder aufgenommen. Auf die Umkehr der Menschen reagiert Gott.|4=9 sich gereuen lassen/sich gereuen lassen;6=6 umkehren/umkehren
+4.9|9|Und er sprach|w|Jona nimmt die beiden Schlüsselwörter der Frage auf und steigert seine Antwort bis zum Tod.|5=11 recht sein/recht sein;6=12 zürnen/zürnen
