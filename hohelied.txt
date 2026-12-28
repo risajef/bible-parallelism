@@ -1,0 +1,39 @@
+1.5|6:7:9|wie die Zelte~wie die Zeltbehänge|v|Die beiden Vergleiche stellen Zelte und ihre Behänge nebeneinander. Jedem Bild ist ein Eigenname zugeordnet.|6~8 Zelte/Zeltbehänge;7~9 Kedar/Salomo
+1.10|3|dein Hals|s|Der Schmuck der Wangen und der des Halses teilen sich das einleitende Lob.|2~4 Wangen/Hals;3~5 Kettchen/Schnüre
+1.15|3|siehe, du|w|Die wiederholte Anrede leitet vom allgemeinen Lob zum Bild der Augen über.|2=5 schön/schön
+1.15-16|w|Die Antwort greift das Lob wörtlich auf und wechselt die Anrede von der Freundin zum Geliebten.|2=2 schön/schön;3~3 Freundin/Geliebter
+2.1|3|eine Lilie|s|Zwei Blumen mit je einer Landschaft dienen als Selbstbeschreibung.|2~4 Narzisse/Lilie;3~5 Saron/Täler
+2.2|3|so ist|v|Wie die Lilie unter Dornen hebt sich die Freundin aus ihrer Umgebung ab.|1~5 Lilie/Freundin;3~7 Dornen/Töchter
+2.3|1:3:7|Wie ein~so ist~; ich habe|v|Der besondere Baum unter Waldbäumen veranschaulicht die Stellung des Geliebten unter den jungen Männern.|1~5 Apfelbaum/Geliebter;2~7 Bäume/Söhne
+2.2-3|v|Die Antwort übernimmt die Bauform des Vergleichs. Auf das Lob der Freundin folgt das Lob des Geliebten.|1~1 Lilie/Apfelbaum;5~5 Freundin/Geliebter;7~7 Töchter/Söhne
+2.8|6:8:11|springend~hüpfend|s|Zwei Bewegungsverben und zwei Geländeformen zeichnen das Herannahen des Geliebten nach.|6:9 springen/hüpfen;8:11 Berge/Hügel
+2.11|4|der Regen|s|Der abziehende Regen konkretisiert das Ende des Winters.|3~5 Winter/Regen;4:6 vorbeigehen/vorübergehen
+3.1|7|ich suchte ihn|w|Das zweite Suchen fügt den Misserfolg hinzu.|4=8 suchen/suchen
+3.1-2|w|Die Suche verlagert sich vom Lager in die Stadt. Ihr Ausgang bleibt wörtlich derselbe.|2~4 Lager/Stadt;6=9 lieben/lieben;7=10 Seele/Seele;8=11 suchen/suchen;10=13 finden/finden
+3.2-3|w|Die Suchende findet den Geliebten nicht, wird aber selbst von den Wächtern gefunden. Die Rollen wechseln.|13=1 finden/finden;4=4 Stadt/Stadt;9=6 lieben/lieben
+4.7|3|und kein|s|Die Verneinung jedes Makels bekräftigt die uneingeschränkte Schönheit.|2!4 schön/Makel
+4.12|5:6:8|ein verschlossener Born~eine versiegelte|s|Der verschlossene Born kehrt als versiegelte Quelle wieder.|5:7 Born/Quelle;6:8 verschlossen/versiegelt
+4.16|1:2:4|Wache~und komm~: durchwehe|e|Die Anrede umfasst die beiden entgegengesetzten Windrichtungen.|1~3 aufwachen/kommen;2!4 Nordwind/Südwind
+5.2|1:2:4|Ich schlief~aber mein~ Horch|g|Schlaf und Wachsein fallen zusammen. Der zweite Satz nennt das Herz als wachen Teil der Sprecherin.|2!4 schlafen/wachen
+5.16|5:6:8|Das ist~und das~, ihr Töchter|s|Die zweite Benennung fügt der Liebe die Freundschaft hinzu.|6~8 Geliebter/Freund
+6.3|1:2:4|Ich bin~und mein~, der unter|w|Das Wort für den Geliebten wechselt in der Umkehrung vom Ende an den Anfang des Gliedes.|2=3 Geliebter/Geliebter
+6.4|1:4:6|Du bist~lieblich~, furchtbar|s|Zwei Städte bilden den Maßstab für die Schönheit der Freundin.|1:5 schön/lieblich;4~6 Tirza/Jerusalem
+6.10|6:7:9|schön wie~rein wie~, furchtbar|s|Mond und Sonne illustrieren zwei Aspekte des Glanzes.|6~8 schön/rein;7~9 Mond/Sonne
+7.6|2|und wie|s|Der zweite Ausruf wiederholt die Frageform und variiert das Lob.|2:4 schön sein/lieblich sein
+7.11|3:4:6|laß uns~in den Dörfern|e|Die Einladung verbindet den Aufbruch aufs Feld mit dem Übernachten in den Dörfern.|3~5 hinausgehen/übernachten;4~6 Feld/Dörfer
+8.6|8:11:14|Denn die Liebe~hart wie~; ihre Gluten|s|Liebe und Eifer stehen jeweils neben einer unerbittlichen Macht. Die Wortfolge rückt die Stärke in den Vordergrund.|9~12 gewaltsam/hart;10~13 Tod/Scheol;11~14 Liebe/Eifer
+8.7|1:7:10|Große Wasser~und Ströme~ Wenn ein|s|Die Ströme steigern das Wasserbild. Beide Verneinungen betonen die Beständigkeit der Liebe.|1~8 Wasser/Ströme;3=9 nicht/nicht;5~10 auslöschen/überfluten
+2.14|6:8:11|laß mich deine Gestalt~laß mich deine Stimme~; denn|s|Die beiden Bitten verbinden das Sehen mit der Gestalt und das Hören mit der Stimme.|6~9 sehen/hören;8~11 Gestalt/Stimme
+4.10|6:9:13|wieviel besser~und der Duft~ Honigseim|s|Wein und Gewürze dienen als Maßstab für den Wert der Liebe und den Duft der Salben.|8~10 Liebe/Duft;9~13 Wein/Gewürze
+4.11|5:8:12|Honig~und der Duft|e|Der Beschreibung des Geschmacks folgt die des Duftes. Beide sprechen die Sinne an.|5~9 Honig/Duft;8~10 Zunge/Gewänder
+4.13|1:6:9|Was dir~Zyperblumen~ Narde und|e|Die Aufzählung ordnet erst Früchte, dann Duftpflanzen paarweise an.|3~7 Granaten/Zyperblumen;5~9 Früchte/Narden
+4.14|3:8:14|Würzrohr~Myrrhe|e|Zwei Paare von Duftstoffen werden jeweils durch eine umfassendere Gruppe ergänzt.|3~9 Würzrohr/Myrrhe;4~10 Zimt/Aloe
+5.3|5|Ich habe meine|s|Zwei Fragen stellen eine bereits vollzogene Handlung der Zumutung gegenüber, sie rückgängig zu machen.|1~6 ausziehen/waschen;5~10 anziehen/beschmutzen
+6.1|1:5:8|Wohin~wohin~ Und wir|s|Die zweite Frage wiederholt das Zielwort und variiert das Verb der Bewegung.|1=6 wohin/wohin;2~7 gehen/sich wenden;3=8 Geliebter/Geliebter
+6.13|1:3:7|Kehre~kehre um, kehre um, daß~ Was möget|w|Auf den doppelten Ruf und die Anrede folgt derselbe doppelte Ruf mit seiner Begründung.|1=4 umkehren/umkehren;2=5 umkehren/umkehren
+7.2|6|dein Leib|e|Die zweite Körperbeschreibung wechselt vom Wein zum Weizen und von einer Schale zu einem Haufen.|1~7 Nabel/Leib;6~9 Mischwein/Weizen
+8.9|7|und wenn|e|Die beiden Bedingungen führen zu verschiedenen Schutzmaßnahmen für die Schwester.|2~9 Mauer/Tür;4~11 bauen/verschließen;7~14 Silber/Zedernholz
+1.3|1:3:6|Lieblich~ein ausgegossenes~; darum|v|Vom Duft der Salben geht die Rede zum Namen über. Die hebräischen Wörter für Öl und Name klingen ähnlich.|2=4 Salben/Salböl;2~6 Salben/Name
+2.10-13|w|Der doppelte Ruf zum Aufbruch rahmt die Beschreibung des Frühlings.|5=8 sich aufmachen/sich aufmachen;7=10 Freundin/Freundin;8=11 Schöne/Schöne;9=12 kommen/kommen
+2.13|1:3:7|Der Feigenbaum~und die Weinstöcke~ Mache dich|e|Die Früchte am Feigenbaum und der Duft der Reben zeigen gemeinsam den Wechsel der Jahreszeit.|1~4 Feigenbaum/Weinstöcke;3~5 Feigen/Blüte
+5.14|5|sein Leib|s|Zwei Körperteile erscheinen als Kunstwerke aus kostbaren Materialien und Edelsteinen.|1~6 Hände/Leib;3~8 Gold/Elfenbein;5~10 Topase/Saphire

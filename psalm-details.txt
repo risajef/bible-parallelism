@@ -71,3 +71,4 @@
 30.12|5|Jehova, mein Gott|e|Das Lied über die Rettung wird zum Versprechen, Gott dauerhaft zu danken.|2:9 besinge/preisen
 24.8|7|Jehova, mächtig|p|Die wiederholte Nennung der Macht wird auf den Kampf bezogen.|5=8 Jehova/Jehova;7=9 mächtig/mächtig
 135.13|3|Jehova, dein Gedächtnis|s|Die Dauer des Namens entspricht der Erinnerung über alle Generationen hinweg.|1=4 Jehova/Jehova;2~5 Name/Gedächtnis;3~6-7 ewiglich/von Geschlecht zu Geschlecht
+97.11|3|und Freude|s|Der zweite Halbvers deutet das Bild der Lichtaussaat als Freude. Das Verb „gesät“ gilt auch für sie. Die Empfänger werden als gerecht und von Herzen aufrichtig beschrieben.|1~6 Licht/Freude;3:4 Gerechter/Aufrichtiger

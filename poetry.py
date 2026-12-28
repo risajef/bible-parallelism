@@ -1,0 +1,92 @@
+"""Hohelied und kleinere Propheten. Die Elberfelder Referenz führt die Suche."""
+import csv,re
+from collections import defaultdict
+from expand import types,part,pair,align,structural
+from jesaja import excerpt
+from psalms import manual_links,split,rule,describe
+
+def add_book(data,code,title,count,book,root):
+    heb={}
+    for v in root.iterfind('.//{*}verse'):
+        key=v.get('osisID')
+        heb[key]=[]
+        for w in v.findall('{*}w'):
+            m=re.search(r'\d+',w.get('lemma'))
+            heb[key].append(dict(id=w.get('id'),lemma=w.get('lemma'),morph=w.get('morph',''),
+                                 he=w.text.replace('/',''),strong='H'+m.group() if m else ''))
+    de={(c['chapter'],v['verse']):v['text'].strip() for c in book['chapters'] for v in c['verses']}
+    assert len(de)==len(heb)==count
+    refs=dict(zip(de,heb))
+    for k,text in de.items():
+        marker=re.match(r'^\(H(\d+):(\d+)\)\s*',text)
+        if marker:
+            assert refs[k]==f'{code}.{marker[1]}.{marker[2]}',(k,refs[k],text)
+            de[k]=text[marker.end():]
+    index=defaultdict(list)
+    def add(k,a,b,A,B,t,note,links,method,conf,end=None):
+        key=refs[k]
+        if code=='Amos' and k==(2,6) and t=='n':key+='a'
+        if end:
+            assert refs[k].rsplit('.',1)[0]==refs[end].rsplit('.',1)[0]
+            key+='–'+refs[end].split('.')[-1]
+            index[end].append(key)
+        index[k].append(key)
+        for p in links:
+            p.setdefault('ebene','Wortgruppe' if max(len(p[s]['wort']) for s in 'ab')>1 else 'Wort')
+        fragment=pair(part('Teil A',A),part('Teil B',B),types[t])
+        fragment['ebene']='Fragment'
+        data.append(dict(mt=key,stelle=f'{title} {k[0]},{k[1]}'+('–'+str(end[1]) if end else ''),a=a,b=b,
+                         typ=types[t],grund=note,sicherheit=conf,methode=method,paare=links+[fragment]))
+    for line in open(title.lower()+'.txt'):
+        name,*items=line.strip().split('|')
+        c,n,*tail=map(int,re.split('[.-]',name))
+        k=c,n
+        A=heb[refs[k]]
+        if tail:
+            end=c,tail[0]
+            B=heb[refs[end]]
+            t,note,spec=items
+            add(k,de[k],de[end],A,B,t,note,manual_links(spec,A,B,A,B),'Verspaar','mittel',end)
+        else:
+            try:add(k,*excerpt(de[k],A,items),'Einzelanalyse','hoch')
+            except Exception:
+                print(title,k,de[k])
+                raise
+    # Nach Sichtung verworfene Treffer, u.a. Redeeinleitungen, reine
+    # Erzählfolgen und Formeln ohne korrespondierende Glieder (MT).
+    skip={
+        'Song':'2.10 3.3 4.4 6.6 7.14',
+        'Amos':'1.4 1.7 1.10 1.12 2.2 2.5 3.1 3.7 3.9 4.5 4.8 4.11 5.27 6.10 7.1 7.3 7.6 7.8 8.2 8.7 9.12',
+        'Hos':'2.22 4.1 8.2 12.6 14.2',
+        'Mic':'6.1'
+    }
+    for k,text in de.items():
+        if refs[k].split('.',1)[1] in skip[code].split():continue
+        words=heb[refs[k]]
+        if code=='Amos' and 'Wegen drei Freveltaten' in text:
+            j=8 if k==(1,13) else 7
+            items=[f'4:{j}:{j+2}','Wegen drei~und wegen vier~ werde','n',
+                   'Die Zahlenfolge steigert den Vorwurf. Das zweite Glied setzt „Freveltaten“ voraus.',
+                   f'5~{j+2} drei/vier']
+            add(k,*excerpt(text,words,items),'Einzelanalyse','hoch')
+        if refs[k] in index[k] or k==(1,1):continue
+        if code=='Amos' and k[0]==7 and 10<=k[1]<=17:continue
+        if code=='Hos' and k[0] in (1,3):continue
+        result=split(text,words)
+        if not result:continue
+        i,a,b=result
+        A,B=words[:i],words[i:]
+        links=align(A,B,'')
+        t=rule(a,b,links)
+        note=describe(t,links)
+        conf='mittel' if links else 'niedrig'
+        structural(A,B,links)
+        if conf=='niedrig' and (len(words)>16 or not links):continue
+        add(k,a,b,A,B,t,note,links,'Regelgestützt',conf)
+    with open('data/'+title.lower()+'-verse.csv','w',encoding='utf-8-sig',newline='') as f:
+        out=csv.writer(f,delimiter=';')
+        out.writerow(['Elb1905','MT','Elberfelder 1905','Zuordnungen'])
+        for (c,n),text in de.items():
+            k=c,n
+            out.writerow([f'{title} {c},{n}',refs[k],text,', '.join(index[k]) or 'Kein Paar ausgewiesen'])
+    print(title,'mit Paar',sum(map(bool,index.values())))

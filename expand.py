@@ -95,7 +95,7 @@ def structural(A,B,links):
         item['ebene']='Form'
         links.append(item)
 
-def expand(D,book,root,psbook,psroot,jobbook,jobroot,isabook,isaroot,lambook,lamroot):
+def expand(D,book,root,psbook,psroot,jobbook,jobroot,isabook,isaroot,lambook,lamroot,books):
     german={f"{c['chapter']}.{v['verse']}":v['text'].strip() for c in book['chapters'] for v in c['verses']}
     heb={}
     for v in root.iterfind('.//{*}verse'):
@@ -162,6 +162,8 @@ def expand(D,book,root,psbook,psroot,jobbook,jobroot,isabook,isaroot,lambook,lam
     add_isaiah(D,isabook,isaroot)
     from klagelieder import add_lam
     add_lam(D,lambook,lamroot)
+    from poetry import add_book
+    for args in books:add_book(D,*args)
     assert len(D)==len(set(r['mt'] for r in D))
     D.sort(key=lambda r:(r['mt'].startswith('Ps'),*map(int,re.findall(r'\d+',r['mt']))))
     with open('data/verse.csv','w',encoding='utf-8-sig',newline='') as f:

@@ -13,7 +13,26 @@ Untersucht werden Parallelismen innerhalb von Versen und zwischen benachbarten V
 
 [Wörter auswählen](https://retoweber.info/bible-parallelism/#wort/H6666) · [Bibelstellen](https://retoweber.info/bible-parallelism/#verses) · [Arbeitsplan](https://retoweber.info/bible-parallelism/#plan)
 
-Die Startseite gruppiert 1.130 auswählbare Strong-Nummern aus fünf Büchern nach ihren belegten Beziehungen. Deutsch ist voreingestellt. Hebräische Wortformen können eingeblendet werden. Die Formen stammen aus den Belegen und sind keine normalisierten Wörterbucheinträge. Die deutschen Stichwörter sind kontextabhängige Kurzglossen. Die Suche liest Zuordnungen in beiden Richtungen und zählt jede Belegstelle je Gruppe einmal. Die Kategorien unterscheiden sich nach Kontext. Eine Wortgruppe wird zusammen angezeigt und nicht in ungesicherte Einzelpaare aufgelöst. Eine reine grammatische Übereinstimmung, ein Zusatz ohne Gegenstück oder das Vorkommen im selben Fragment erzeugen keine Wortbeziehung.
+Die Startseite gruppiert 1.265 auswählbare Strong-Nummern aus neun Büchern nach ihren belegten Beziehungen. Deutsch ist voreingestellt. Hebräische Wortformen können eingeblendet werden. Die Formen stammen aus den Belegen und sind keine normalisierten Wörterbucheinträge. Die deutschen Stichwörter sind kontextabhängige Kurzglossen. Die Suche liest Zuordnungen in beiden Richtungen und zählt jede Belegstelle je Gruppe einmal. Die Kategorien unterscheiden sich nach Kontext. Eine Wortgruppe wird zusammen angezeigt und nicht in ungesicherte Einzelpaare aufgelöst. Eine reine grammatische Übereinstimmung, ein Zusatz ohne Gegenstück oder das Vorkommen im selben Fragment erzeugen keine Wortbeziehung.
+
+## Hohelied, Amos, Hosea und Micha
+
+| Buch | Verse erfasst | Verse mit Zuordnung | Einzelanalysen | Verspaare | Regelgestützt |
+|---|---:|---:|---:|---:|---:|
+| [Hohelied](data/hohelied-verse.csv) | 117 | 53 | 34 | 5 | 16 |
+| [Amos](data/amos-verse.csv) | 146 | 88 | 29 | 14 | 39 |
+| [Hosea](data/hosea-verse.csv) | 197 | 85 | 28 | 5 | 54 |
+| [Micha](data/micha-verse.csv) | 105 | 55 | 27 | 1 | 28 |
+
+Der erste Durchgang ergibt 280 Kandidaten mit 441 Wortpaaren und sechs Wortgruppenpaaren. Die Verzeichnisse führen auch die Verse ohne Treffer auf. Die Einzelanalysen und Verspaare stehen in den vier nach den Büchern benannten Textdateien. Die wiederkehrende Zahlenfolge in Amos 1–2 wird mit einer gemeinsamen Vorlage erfasst. Amos 2,6a bezeichnet die Zahlenfolge, Amos 2,6 den anschließenden Vergleich der Kaufpreise. Die automatische Suche nutzt hebräische Akzente, deutsche Satzgrenzen, Wiederholungen und die vorhandenen Wortlisten. Sie ist unvollständig und kann auch einfache Satzfolgen als Parallelismus werten.
+
+Die Stellenangaben folgen der Elberfelder Datei. Die Zuordnung zur OSHB erfolgt nach Versfolge, kontrolliert anhand der vorhandenen hebräischen Zählhinweise. Hohelied 6,13 entspricht MT 7,1. In Hohelied 4,10 und 4,13 stehen am Ende bereits Wörter des nächsten hebräischen Verses. Die Einzelanalysen der vier betroffenen Verse verwenden nur die übereinstimmenden Ausschnitte. Weitere Verschiebungen beginnen in Hosea 1,10, 11,12 und 13,16 sowie in Micha 5,1.
+
+### Beispiele für unerwartete Beziehungen
+
+* [Geist und Odem](https://retoweber.info/bible-parallelism/#wort/H7307) stehen in Hiob 32,8 und 33,4 parallel. Im einen Vers geht es um Verstehen, im anderen um Leben.
+* [Erkenntnis](https://retoweber.info/bible-parallelism/#wort/H1847) entspricht in Sprüche 9,10 der Gottesfurcht und in Hosea 6,6 der mit „Frömmigkeit“ übersetzten Güte. Die beiden Stellen beleuchten unterschiedliche Aspekte des Erkennens.
+* [Licht und Freude](https://retoweber.info/bible-parallelism/#wort/H216) teilen sich in Psalm 97,11 das Verb „gesät“. Die Suche führt diese bildliche Verbindung unter Entsprechung.
 
 ## Klagelieder 1–5
 
@@ -49,7 +68,7 @@ Die Dateien hiob-details.txt und hiob-paare.txt enthalten die Einzelanalysen und
 
 ## Psalmen 1–150
 
-Im [Versverzeichnis](data/psalmen-verse.csv) sind alle 2.461 Verse der deutschen Ausgabe enthalten. 1.843 Verse sind mindestens einem der 1.864 Kandidaten zugeordnet. 31 Paare verbinden verschiedene Verse, darunter Kehrverse. Bei getrennten Stellen werden nur die Endpunkte verglichen. 80 Einträge wurden einzeln analysiert, 30 weitere als Verspaare beschrieben und 1.754 regelgestützt erzeugt. 79 Kandidaten sind hoch, 615 mittel und 1.170 niedrig eingestuft. Die übrigen Verse können unerkannte Parallelismen enthalten.
+Im [Versverzeichnis](data/psalmen-verse.csv) sind alle 2.461 Verse der deutschen Ausgabe enthalten. 1.843 Verse sind mindestens einem der 1.864 Kandidaten zugeordnet. 31 Paare verbinden verschiedene Verse, darunter Kehrverse. Bei getrennten Stellen werden nur die Endpunkte verglichen. 81 Einträge wurden einzeln analysiert, 30 weitere als Verspaare beschrieben und 1.753 regelgestützt erzeugt. 80 Kandidaten sind hoch, 614 mittel und 1.170 niedrig eingestuft. Die übrigen Verse können unerkannte Parallelismen enthalten.
 
 Die Zuordnung berücksichtigt die Überschriften in der hebräischen Zählung und die Teilung von MT Psalm 13,6 in zwei deutsche Verse. In der Suche gilt die Nummerierung der deutschen GetBible-Datei. Die OSHB-Stelle steht jeweils beim Beleg. Die maschinelle Gliederung orientiert sich an hebräischen Akzenten und sucht in der deutschen Ausgabe eine nahe gelegene Satzgrenze. Die Zuordnung ist bei freier Wortfolge, mehrgliedrigen Versen, Anreden und Auslassungen besonders unsicher. Das Wortregister beruht auf Lemmata, Vergleichslisten und Einzelanalysen. Die maschinellen Hinweise sind keine fachlich geprüften Befunde.
 
@@ -57,7 +76,7 @@ Die Eingaben stehen in psalm-details.txt, psalm-paare.txt und psalm-lexikon.txt.
 
 ### Weitere Bücher
 
-Vorgesehen sind Hohelied, Amos, Hosea, Micha, Jeremia, Habakuk und Prediger. Die Reihenfolge richtet sich nach dem erwarteten Ertrag aus dichterischen Passagen und der Vielfalt der Parallelformen. Die Liste beschreibt den Plan, es läuft kein automatischer Folgeauftrag.
+Vorgesehen sind Jeremia, Habakuk und Prediger. Die Reihenfolge richtet sich nach dem erwarteten Ertrag aus dichterischen Passagen und der Vielfalt der Parallelformen. Die Liste beschreibt den Plan, es läuft kein automatischer Folgeauftrag.
 
 ## Sprüche 1–31
 

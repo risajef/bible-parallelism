@@ -40,6 +40,10 @@ for line in open('analyse.txt'):
   r['paare'].append(dict(a=L,b=R,art=name))
  D.append(r)
 from expand import expand
-expand(D,b[19],ET.fromstring(z.read(z.namelist()[0]+'wlc/Prov.xml')),b[18],ET.fromstring(z.read(z.namelist()[0]+'wlc/Ps.xml')),b[17],ET.fromstring(z.read(z.namelist()[0]+'wlc/Job.xml')),b[22],ET.fromstring(z.read(z.namelist()[0]+'wlc/Isa.xml')),b[24],ET.fromstring(z.read(z.namelist()[0]+'wlc/Lam.xml')))
+books=[]
+for code,title,i,count in [('Song','Hohelied',21,117),('Amos','Amos',29,146),('Hos','Hosea',27,197),('Mic','Micha',32,105)]:
+    root=ET.fromstring(z.read(z.namelist()[0]+'wlc/'+code+'.xml'))
+    books.append((code,title,count,b[i],root))
+expand(D,b[19],ET.fromstring(z.read(z.namelist()[0]+'wlc/Prov.xml')),b[18],ET.fromstring(z.read(z.namelist()[0]+'wlc/Ps.xml')),b[17],ET.fromstring(z.read(z.namelist()[0]+'wlc/Job.xml')),b[22],ET.fromstring(z.read(z.namelist()[0]+'wlc/Isa.xml')),b[24],ET.fromstring(z.read(z.namelist()[0]+'wlc/Lam.xml')),books)
 from wordindex import build
 build(D)

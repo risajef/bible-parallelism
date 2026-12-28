@@ -1,0 +1,28 @@
+1.2|1:3:6|Höret~merke auf~ Und der|k|Die Aufforderung zum Hören weitet sich von allen Völkern auf die ganze Erde aus.|1:4 hören/aufmerken;2~5 Völker/Erde
+1.4|1:3:5|Und die~und die Täler~ wie das|e|Berge und Täler reagieren mit unterschiedlichen Bewegungen auf das Kommen Gottes.|2!4 Berge/Täler;1~5 zerschmelzen/sich spalten
+1.8|8:10:13|ich will eine~und eine Trauer|s|Die beiden Tierstimmen veranschaulichen die Klage des Sprechers.|9:11 Wehklage/Trauer;10~12-13 Schakale/Strauße
+2.1|2:3:5|die Unheil~und Böses~ auf ihren|s|Die Planung des Unrechts wird in zwei Wendungen beschrieben.|2~4 sinnen/vorbereiten;3:5 Unheil/Böses
+2.2|1:3:5|Und sie~und nach Häusern~; und sie|s|Die Täter eignen sich sowohl Land als auch Wohnraum an. Das Begehren gilt für beide Objekte.|2~4 Äcker/Häuser;3:5 rauben/wegnehmen
+2.12|1:4:8|Sammeln~versammeln~ Ich werde|s|Zwei jeweils verdoppelte Verben betonen die Gewissheit der Sammlung. Der Überrest bezeichnet die Angesprochenen näher.|2:6 sammeln/versammeln;3~8 Jakob/Israel
+3.1|4:5:8|ihr Häupter~und ihr Fürsten~: Ich|s|Die doppelte Anrede verbindet die Führungsschicht mit zwei Namen für das Volk.|4:6 Häupter/Fürsten;5~8 Jakob/Israel
+3.2|1:2:4|Die ihr~und das Böse~; die ihr|g|Die entgegengesetzten Verben und Wertungen entlarven die verkehrten Maßstäbe der Führenden.|1!3 hassen/lieben;2!4 gut/böse
+3.6|1:4:7|Darum~und Finsternis~; und die|s|Zwei Bilder der Dunkelheit stehen für das Ausbleiben prophetischer Auskunft.|2:5 Nacht/Finsternis;4~7 Gesicht/Wahrsagung
+3.8|10:12:14|um Jakob~und Israel|s|Dem Wechsel des Volksnamens entspricht ein zweites Wort für die Schuld.|11~13 Jakob/Israel;12:14 Übertretung/Sünde
+3.10|3|und Jerusalem|s|Zion und Jerusalem bezeichnen dieselbe Stadt. Unrecht führt den Vorwurf des Blutvergießens weiter.|2~4 Zion/Jerusalem;3~5 Blut/Unrecht
+4.2|18:21:24|Denn von Zion~und das Wort|s|Die Ortsnamen rahmen die beiden Ausdrücke für Gottes Weisung in umgekehrter Reihenfolge.|19~24 Zion/Jerusalem;21~22 Gesetz/Wort
+4.3|10:12:14|Und sie werden ihre~und ihre Speere~; nicht|s|Die zweite Umwandlung von Waffen in Werkzeuge setzt das Verb des ersten Gliedes voraus.|11~13 Schwerter/Speere;12~14 Pflugmesser/Winzermesser
+4.4|3:4:6|unter seinem Weinstock~und unter~, und niemand|e|Die wiederholte Ortsangabe veranschaulicht das sichere Wohnen durch zwei Kulturpflanzen.|4~6 Weinstock/Feigenbaum
+5.2|15:16:18|und seine Ausgänge~von den Tagen|s|Die Wendung von den Tagen der Ewigkeit entfaltet den zeitlichen Rückblick auf die Urzeit.|16:18 Urzeit/Ewigkeit
+5.7|13:16:20|der nicht~und nicht|s|Die zweimalige Verneinung unterstreicht die Unabhängigkeit vom menschlichen Handeln.|15:18 warten/harren;16~19-20 Menschen/Menschenkinder
+5.8|8:10:13|wie ein Löwe~wie ein junger~, der, wenn|s|Das Bild wechselt vom Wald zur Herde. Der junge Löwe nimmt das erste Raubtierbild auf.|8:11 Löwe/junger Löwe;9~13 Tiere/Schafe
+5.7-8|g|Der Überrest Jakobs erscheint unter denselben Völkern einmal als lebensspendender Tau und dann als bedrohlicher Löwe.|2=2 Überrest/Überrest;3=3 Jakob/Jakob;5=6 Völker/Völker;7~8 Tau/Löwe
+6.2|9:13:16|Denn Jehova~und mit Israel|s|Der zweite Satz nennt das Volk beim Namen und greift den Rechtsstreit als Verb auf.|10~16 Rechtsstreit/rechten;13~15 Volk/Israel
+6.7|1:4:7|Wird Jehova~an Zehntausenden~ Soll ich|k|Die Menge wächst von Tausenden zu Zehntausenden. Ströme von Öl steigern die Vorstellung eines maßlosen Opfers.|3~5 Tausende/Zehntausende;4~7 Widder/Öl
+6.8|12:13:15|Recht zu üben~und Güte~, und demütig|e|Die ersten beiden Forderungen verbinden das Tun des Rechts mit der Liebe zur Güte.|12~14 üben/lieben;13~15 Recht/Güte
+7.5|1:3:6|Trauet~verlasset~; verwahre|s|Die Warnung vor Vertrauen wird mit einem zweiten Verb und einer zweiten Bezeichnung für den Nahestehenden wiederholt.|2:5 trauen/sich verlassen;3:6 Genosse/Vertrauter
+7.8|5:7:13|Denn bin~denn sitze|s|Auf den Fall folgt das Aufstehen. Im zweiten Bild entspricht der Finsternis die Not und dem Licht die Rettung.|6~10 fallen/Finsternis;7~12 aufstehen/Licht
+7.18|4:5:10|der die Ungerechtigkeit~und die Übertretung~ Er behält|s|Die beiden Verben der Vergebung beziehen sich auf verwandte Bezeichnungen von Schuld.|4:6 vergeben/übersehen;5:8 Ungerechtigkeit/Übertretung
+7.19|3:4:9|wird unsere~und du wirst|s|Zwei Bilder machen die Beseitigung der Schuld anschaulich. Dabei wechselt der Sprecher zur direkten Anrede.|3~5 niedertreten/werfen;4:9 Ungerechtigkeiten/Sünden
+7.20|1:3:5|Du wirst~an Abraham~, die du|e|Den beiden Erzvätern sind zwei Aspekte der zugesagten Zuwendung zugeordnet.|2~4 Wahrheit/Güte;3~5 Jakob/Abraham
+6.15|1:4:10|Du wirst~du wirst Oliven~, und Most|s|Zwei Arbeiten verlieren ihren Ertrag. Weder folgt die Ernte auf die Saat noch die Salbung auf das Keltern.|2~6 säen/keltern;4~9 ernten/salben
+7.7|1:3:6|Ich aber~will harren~; mein Gott|s|Die zweite Aussage beschreibt das Ausschauen als geduldiges Warten auf Rettung.|3:4 ausschauen/harren;2~5 Jehova/Gott

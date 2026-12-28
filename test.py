@@ -139,3 +139,28 @@ for r in L:
         if p['art']=='Wiederholung':
             assert [w['strong'] for w in p['a']['wort']]==[w['strong'] for w in p['b']['wort']],r['mt']
 print(len(L),sum('–' in r['mt'] for r in L),collections.Counter(r['sicherheit'] for r in L),collections.Counter(p['ebene'] for r in L for p in r['paare']),len(used))
+
+for code,title,count,chapters in [('Song','Hohelied',117,8),('Amos','Amos',146,9),('Hos','Hosea',197,14),('Mic','Micha',105,7)]:
+    verses=rows(title.lower()+'-verse')
+    lookup={v['Elb1905']:v for v in verses}
+    assert len(lookup)==len({v['MT'] for v in verses})==count
+    records=[r for r in data if r['mt'].startswith(code+'.')]
+    assert {int(r['stelle'].split(',')[0].split()[1]) for r in records}==set(range(1,chapters+1))
+    for r in records:
+        c,n,*tail=map(int,re.findall(r'\d+',r['stelle']))
+        vs=[lookup[f'{title} {c},{v}'] for v in [n,*tail]]
+        assert all(r['mt'] in v['Zuordnungen'].split(', ') for v in vs)
+        assert r['mt'].split('–')[0].rstrip('a')==vs[0]['MT']
+        if tail:assert r['mt'].split('–')[1]==vs[-1]['MT'].split('.')[-1]
+        text=vs[0]['Elberfelder 1905']
+        assert r['a'] in text and r['b'] in (vs[-1]['Elberfelder 1905'] if tail else text[text.index(r['a'])+len(r['a']):]),r['mt']
+        main=r['paare'][-1]
+        assert main['ebene']=='Fragment'
+        for p in r['paare'][:-1]:
+            for s in 'ab':
+                assert all(w in main[s]['wort'] for w in p[s]['wort']),r['mt']
+                if p['ebene']!='Form':assert all(w['strong'] in names for w in p[s]['wort'] if w['strong'])
+            if p['art']=='Wiederholung':
+                assert [w['strong'] for w in p['a']['wort']]==[w['strong'] for w in p['b']['wort']],r['mt']
+    print(title,len(records))
+assert sum(r['typ']=='Zahlenfolge' and r['mt'].startswith('Amos.') for r in data)==8
