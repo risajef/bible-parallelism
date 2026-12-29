@@ -30,3 +30,7 @@ bdi{font-size:21px}.gold{color:var(--gold)}.group .evidence p{font-size:14px}sum
 footer{border-top:1px solid var(--line);margin:34px 0;padding:18px 0}#more{border:1px solid var(--line)}
 @media(max-width:650px){header{flex-direction:column;align-items:start;padding:12px 0;margin-bottom:22px}nav{width:100%}nav button{flex:1;padding:10px 3px;font-size:14px}.brand{font-size:24px}.entry{padding:9px 7px;gap:3px}.entry button{padding:5px}.tag{font-size:12px;padding:4px 6px}.evidence,.card{padding:12px}.examples button{font-size:13px;padding:6px 7px}#filters{gap:6px}#filters>label:not(.switch){min-width:41%;flex-basis:41%}#filters summary{font-size:14px}.switch{margin-left:auto}.pair{grid-template-columns:1fr 30% 1fr;gap:5px}.pair small{font-size:12px;overflow-wrap:anywhere}.name{font-size:19px}}
 .entry .unit{flex:1 1 0%;min-width:0}.entry button{max-width:100%;overflow-wrap:anywhere}.entry button.next{flex:none}.pair button{padding:3px}.group .unit small{flex-basis:100%}
+.testaments{display:inline-flex;max-width:100%;background:#e9eee7;padding:4px;border-radius:10px;margin:0 0 18px}
+.testaments a{padding:8px 12px;text-decoration:none;border-radius:7px;font-size:14px;text-align:center}
+.testaments a[aria-current]{color:white;background:var(--green)}
+bdi[lang=grc]{font:20px/1.45 Georgia,serif;overflow-wrap:anywhere}

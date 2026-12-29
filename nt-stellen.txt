@@ -1,0 +1,210 @@
+Mat.5.4|3|denn|b|Der Trost ist die Antwort auf die Trauer.|3~6 trauern/trösten
+Mat.5.6|7|denn|b|Hunger und Durst nach Gerechtigkeit werden mit dem Bild der Sättigung beantwortet.|3,5~10 hungern und dürsten/gesättigt werden
+Mat.5.45|10:18:24|denn er läßt~und läßt|s|Sonne und Regen erreichen beide Gruppen. Gut und gerecht stehen an vertauschten Positionen.|14~20 aufgehen lassen/regnen lassen;16~24 böse/ungerecht;18~22 gut/gerecht
+Mat.6.14-15|g|Die gleiche Bedingung erscheint zuerst bejaht, dann verneint. Beide Male antwortet der Vater entsprechend.|3=4 vergeben/vergeben;9=14 vergeben/vergeben;13=12 Vater/Vater
+Mat.6.21|6|da wird|f|Was als Schatz gilt, bestimmt die Ausrichtung des Herzens.|5~11 Schatz/Herz
+Mat.6.24|6:14:21|denn entweder~oder er wird~ Ihr könnet|s|Im zweiten Bild wechseln die Rollen. Anhänglichkeit entspricht der Liebe und Verachtung dem Hass.|10~21 hassen/verachten;14~17 lieben/anhangen
+Mat.7.7a|1:4:7|Bittet~suchet~ klopfet|s|Bitten und Suchen sind zwei Bilder für eine Initiative, auf die eine Antwort folgt.|1~5 bitten/suchen;3~7 gegeben werden/finden
+Mat.7.7b|5:7:11|suchet~klopfet|e|Zum Finden kommt das Bild der geöffneten Tür.|5~8 suchen/anklopfen;7~10 finden/geöffnet werden
+Mat.7.8|1:5:9|Denn jeder~und der Suchende~ und dem|s|Die Zusage wiederholt die ersten beiden Aufforderungen als allgemeine Aussage.|4~8 bitten/suchen;5~9 empfangen/finden
+Mat.7.17|7|aber der|g|Der Zustand des Baums entspricht der Qualität seiner Früchte.|3=11 Baum/Baum;4!10 gut/faul;5=12 Frucht/Frucht;6!13 gut/schlecht
+Mat.10.39|7|und wer|g|Finden und Verlieren tauschen in der zweiten Aussage ihre Plätze.|2!10 finden/verlieren;4=12 Leben/Leben;6!16 verlieren/finden
+Mat.16.25|9|wer aber|g|Die beiden Wege führen jeweils zum Gegenteil der ursprünglichen Absicht.|8!14 retten/verlieren;6=16 Leben/Leben;9!20 verlieren/finden
+Mat.20.16|1:5:9|Also werden~und die Ersten~ denn viele|g|Die Rangfolge wird umgekehrt. Der Zusatz der deutschen Ausgabe bleibt ausgeklammert.|4!8 Letzter/Erster;5!9 Erster/Letzter
+Mat.23.12|5|und wer|g|Erhöhen und Erniedrigen wechseln zwischen eigener Handlung und erfahrenem Ergebnis.|3!8 erhöhen/erniedrigen;5!10 erniedrigen/erhöhen
+Mat.24.35|6|meine Worte|g|Die Wiederholung des Verbs mit Verneinung betont die Beständigkeit der Worte.|6=13 vergehen/vergehen
+Mat.25.35|1:6:10|denn mich~mich dürstete~ ich war|e|Zwei Bedürfnisse werden jeweils durch eine Gabe gestillt.|1~7 hungern/dürsten;4,6~9 zu essen geben/tränken
+Mat.26.41|9:12:16|der Geist~das Fleisch|g|Dem Willen des Geistes steht die Schwäche des Fleisches gegenüber.|11!15 Geist/Fleisch;12~16 willig/schwach
+Mrk.2.27|4:9:16|Der Sabbath~nicht der Mensch|g|Der Rollentausch von Mensch und Sabbat klärt, wem die Ordnung dienen soll.|5=16 Sabbat/Sabbat;8=13 Mensch/Mensch
+Mrk.4.25|5|und wer|g|Besitz und Mangel führen zu gegenläufigen Ergebnissen.|3=9 haben/haben;4!13 geben/nehmen
+Mrk.8.35|8|wer aber|g|Wer sein Leben retten will, verliert es. Im zweiten Glied kehrt sich die Bewegung um.|6=15 Leben/Leben;7!13 retten/verlieren;8!22 verlieren/retten
+Mrk.9.35|9:13:19|Wenn jemand~so soll|g|Die letzte Stelle wird durch den Dienst an allen ausgelegt.|12!16 Erster/Letzter
+Mrk.10.43-44|k|Aus groß wird der Erste und aus dem Diener der Knecht aller.|11~8 groß/Erster;17~11 Diener/Knecht
+Mrk.10.45|9|sondern um|g|Das griechische Verb wechselt vom Passiv ins Aktiv.|9=11 bedient werden/dienen
+Mrk.13.31|6|meine Worte|g|Dasselbe Verb wird für Himmel und Erde bejaht und für die Worte verneint.|6=12 vergehen/vergehen
+Luk.1.47|6|und mein Geist|s|Maria beschreibt ihren Lobpreis mit Seele und Geist. Der erste griechische Satzteil beginnt in 1,46.|3~10 Seele/Geist;1~8 erheben/frohlocken;6~14 Herr/Gott
+Luk.1.52|4|und Niedrige|g|Gott kehrt die gesellschaftliche Stellung der beiden Gruppen um.|1!6 hinabstoßen/erhöhen;2!7 Mächtige/Niedrige
+Luk.1.53|3|und Reiche|g|Wer Hunger hat, empfängt Gaben. Die Reichen gehen leer aus.|1~5 Hungrige/Reiche;2~6 erfüllen/fortschicken;3~7 Güter/leer
+Luk.6.21|6|Glückselig, die ihr jetzt weinet|s|Hunger und Tränen bezeichnen gegenwärtige Not, Sättigung und Lachen ihre Überwindung.|3~9 hungern/weinen;6~12 gesättigt werden/lachen;1=7 glückselig/glückselig
+Luk.6.21-25|g|Der Weheruf kehrt die zeitliche Bewegung beider Seligpreisungen um.|3!4 hungern/satt sein;9!10 weinen/lachen;12!15 lachen/weinen
+Luk.6.27|6:9:14|Liebet~tut wohl|p|Das Wohltun beschreibt, wie Feindesliebe praktisch wird.|6~10-11 lieben/wohltun;8~13 Feind/hassen
+Luk.6.28|4|betet|s|Auf Fluch und Beleidigung antworten Segen und Gebet.|1~5 segnen/beten;3~8 fluchen/beleidigen
+Luk.6.37|1:7:14|Und richtet~verurteilet~ Lasset|p|Das zweite Verbot präzisiert das Richten als Verurteilen.|3~10 richten/verurteilen;7~14 gerichtet werden/verurteilt werden
+Luk.9.24|9|wer aber|g|Retten und Verlieren wechseln in der zweiten Aussage die Plätze.|6=16 Leben/Leben;8!14 retten/verlieren;9!21 verlieren/retten
+Luk.14.11|6|und wer|g|Die beiden Verben kehren in umgekehrter Reihenfolge wieder.|4!9 erhöhen/erniedrigen;6!11 erniedrigen/erhöhen
+Luk.16.10|9|und wer|g|Beide Verhaltensweisen zeigen sich unabhängig von der Größe der Aufgabe.|2!14 treu/ungerecht;4=13 gering/gering;7=17 viel/viel;8!18 treu/ungerecht
+Luk.19.26|7|von dem aber|g|Geben und Wegnehmen sind die entgegengesetzten Folgen.|6=12 haben/haben;7!16 geben/nehmen
+Jhn.1.3|4|und ohne|s|Die Verneinung schließt jede Ausnahme von der ersten Aussage aus.|1~10 alles/eines;4=8 werden/werden
+Jhn.1.5|7|und die Finsternis|g|Die Finsternis wechselt von der Umgebung des Lichts zum handelnden Gegenüber.|6=10 Finsternis/Finsternis
+Jhn.1.11|4|und die Seinigen|g|Das gleiche Adjektiv bezeichnet zunächst den eigenen Bereich und dann die eigenen Leute.|3=7 das Eigene/die Eigenen;4~10 kommen/aufnehmen
+Jhn.3.6|7|und was aus|g|Die Herkunft bestimmt in beiden Aussagen das Wesen des Geborenen.|2=10 geboren werden/geboren werden;5!13 Fleisch/Geist;6!14 Fleisch/Geist
+Jhn.3.30|3|ich aber|g|Die gegenläufigen Bewegungen beziehen sich auf Jesus und Johannes.|3!6 wachsen/abnehmen
+Jhn.5.29|3:9:16|die das Gute~die aber das Böse|g|Den gegensätzlichen Taten entsprechen unterschiedliche Ausgänge der Auferstehung.|5!12 gut/böse;6:13 tun/verüben;8=15 Auferstehung/Auferstehung;9~16 Leben/Gericht
+Jhn.6.35|11:17:26|wer zu mir~und wer an|s|Zu Jesus kommen entspricht hier dem Glauben an ihn. Hunger und Durst bilden das zweite Paar.|12~20 kommen/glauben;17~25 hungern/dürsten
+Jhn.8.12|14:22:28|wer mir~sondern wird|g|Der Weg in der Finsternis wird dem Besitz des Lebenslichts gegenübergestellt.|22!26 Finsternis/Licht;19~24 wandeln/haben
+Jhn.10.10|12|Ich bin gekommen|g|Das wiederholte Kommen verbindet gegensätzliche Absichten.|4=14 kommen/kommen;12~16 verderben/Leben
+Jhn.12.25|7|und wer|g|Lieben und Hassen des eigenen Lebens führen zu Verlust und Bewahrung.|2!10 lieben/hassen;4=12 Leben/Leben;6!21 verlieren/bewahren
+Jhn.14.27|1:3:8|Frieden lasse~meinen Frieden~ nicht wie|p|Das zweite Glied bestimmt den Frieden als persönliche Gabe Jesu.|1=4 Frieden/Frieden;2~7 hinterlassen/geben
+Jhn.15.15|14|aber ich habe|g|Die Bezeichnung Freunde ersetzt Knechte. Der Unterschied zeigt sich am geteilten Wissen.|4~18 Knecht/Freund;9~27 wissen/kundtun
+Jhn.16.20|5:9:13|daß ihr weinen~aber die Welt~ ihr werdet|g|Die Trauer der Jünger und die Freude der Welt fallen zeitlich zusammen.|6!13 weinen/sich freuen
+Act.2.17|27:32:38|und eure Jünglinge~und eure Ältesten|s|Visionen und Träume beschreiben die Gabe des Geistes für unterschiedliche Generationen.|29~35 Jünglinge/Älteste;31~37 Gesichte/Träume;32~38 sehen/träumen
+Act.2.19|1:7:13|Und ich werde~und Zeichen~ Blut und|e|Zeichen und Wunder umspannen beide Bereiche der Schöpfung.|3~9 Wunder/Zeichen;6~12 Himmel/Erde;7!13 oben/unten
+Act.2.20|1:5:10|die Sonne~und der Mond~ ehe der|e|Beide Himmelskörper verändern ihr Aussehen vor dem Tag des Herrn.|2~8 Sonne/Mond;5~10 Finsternis/Blut
+Act.4.11|10|der zum Eckstein|g|Dem verworfenen Stein wird eine tragende Stellung zugewiesen.|4~14-15 Stein/Eckstein
+Act.20.35|21:24:26|Geben ist~als Nehmen|v|Die beiden Seiten eines Austauschs werden unterschiedlich bewertet.|24!26 geben/nehmen
+Act.26.18|6:9:17|von der Finsternis~und von der Gewalt~ auf daß sie|p|Der Wechsel aus dem Dunkel ins Licht wird als Wechsel der Herrschaft ausgelegt.|7~12,14 Finsternis/Gewalt Satans;9~17 Licht/Gott
+Rom.5.19|12|so werden|g|Gehorsam und Ungehorsam eines Einzelnen haben entgegengesetzte Folgen für viele.|5!17 Ungehorsam/Gehorsam;9!20 Sünder/Gerechte;12=23 viele/viele
+Rom.6.23|6|die Gnadengabe|g|Der verdiente Sold und das Geschenk unterscheiden sich ebenso wie Tod und Leben.|3~9 Lohn/Gnadengabe;5~11 Sünde/Gott;6!12 Tod/Leben
+Rom.8.6|6|die Gesinnung des Geistes|g|Der wiederholte Ausdruck Gesinnung erhält zwei verschiedene Bestimmungen und Folgen.|3=9 Gesinnung/Gesinnung;5!11 Fleisch/Geist;6!12 Tod/Leben
+Rom.8.13|7|wenn ihr aber|g|Leben und Sterben wechseln die Seiten. Die zweite Aussage unterscheidet das Töten der Handlungen vom eigenen Sterben.|4!10 Fleisch/Geist;7!16 sterben/leben
+Rom.10.10|5|und mit dem|e|Herz und Mund stehen für inneren Glauben und öffentliches Bekenntnis.|1~6 Herz/Mund;3~8 glauben/bekennen;5~10 Gerechtigkeit/Heil
+Rom.12.15|3|weinet|e|Beide Aufforderungen verlangen Anteilnahme in gegensätzlichen Gemütslagen.|1!4 sich freuen/weinen;3!6 sich freuen/weinen
+Rom.12.21|5|sondern überwinde|g|Der Wechsel vom Passiv ins Aktiv kehrt die Rolle des Bösen um.|2=7 überwunden werden/überwinden;5=12 Böses/Böses
+Rom.14.8|1:7:13|Denn sei~sei es, daß wir sterben~ Sei es nun|e|Der Gegensatz von Leben und Tod wird durch die gleiche Zugehörigkeit zum Herrn umfasst.|4!10 leben/sterben;6=12 Herr/Herr;7!13 leben/sterben
+1Co.1.18|11|uns aber|g|Die gegensätzlichen Urteile über die Kreuzesbotschaft hängen an der Perspektive der Hörer.|9!14 verloren gehen/gerettet werden;10~16 Torheit/Kraft
+1Co.1.25|9|und das Schwache|s|Zwei paradoxe Vergleiche entsprechen einander. Weisheit steht in der Rolle der Stärke.|3~12 töricht/schwach;5=14 Gott/Gott;6~15 weiser/stärker;8=17 Mensch/Mensch
+1Co.3.6|1:2:4|Ich habe~Apollos~ Gott aber|e|Das Bild der Landwirtschaft ordnet zwei Mitarbeitern verschiedene Aufgaben zu.|2~4 pflanzen/begießen
+1Co.3.6-7|w|Der Folgesatz nimmt die drei Tätigkeiten auf und bewertet ihre Bedeutung.|2=4 pflanzen/pflanzen;4=9 begießen/begießen;8=12 wachsen lassen/wachsen lassen
+1Co.13.8|5:8:11|seien es aber~seien es Sprachen~ sei es Erkenntnis|s|Unterschiedliche Gaben werden mit zwei Ausdrücken für ihr Ende verbunden.|7~10 Prophetie/Sprachen;8~11 weggetan werden/aufhören
+1Co.13.12a|1:7:12|Denn wir~dann aber von~ Jetzt erkenne|g|Auf den Blick in den Spiegel folgt die Begegnung von Angesicht zu Angesicht.|3~8 jetzt/dann;5~10 Spiegel/Angesicht
+1Co.13.12b|13:16:22|Jetzt erkenne~dann aber werde|g|Auf die gegenwärtige Teilkenntnis folgt eine umfassendere Erkenntnis.|13~17 jetzt/dann;14~19 erkennen/vollständig erkennen
+1Co.15.22|7|also werden|g|Adam und Christus stehen für die beiden Geschicke der Menschheit.|5~12 Adam/Christus;6=13 alle/alle;7!14 sterben/lebendig gemacht werden
+1Co.15.42|7:9:12|Es wird gesät~es wird auferweckt|g|Der Wechsel von Saat zu Auferweckung wird als Überwindung der Vergänglichkeit beschrieben.|7~10 säen/auferwecken;9!12 Verwesung/Unverweslichkeit
+1Co.15.43a|1:3:6|Es wird gesät~es wird auferweckt~ es wird gesät|g|Das wiederholte Bild von Saat und Auferweckung verbindet zwei gegensätzliche Wertungen.|1~4 säen/auferwecken;3!6 Unehre/Herrlichkeit
+1Co.15.43b|7:9:12|es wird gesät in Schwachheit~es wird auferweckt|g|An die Stelle der Schwachheit tritt Kraft.|7~10 säen/auferwecken;9!12 Schwachheit/Kraft
+1Co.15.44|1:3:6|es wird gesät~es wird auferweckt~ Wenn es|g|Die Wiederholung von Leib unterstreicht den Wechsel seiner Beschaffenheit.|1~4 säen/auferwecken;2=5 Leib/Leib;3~6 natürlich/geistig
+2Co.4.8|6|keinen Ausweg|s|Beide Aussagen benennen eine Not und verneinen ihre äußerste Folge.|3~7 bedrängt sein/ratlos sein;6~10 eingeengt sein/verzweifeln
+2Co.4.9|4|niedergeworfen|s|Die Bedrohung wird jeweils durch eine verneinte Folge begrenzt.|1~5 verfolgt werden/niedergeworfen werden;4~8 verlassen werden/umkommen
+2Co.4.16|4:11:19|sondern wenn~so wird|g|Äußerer Verfall und innere Erneuerung geschehen gleichzeitig.|8!14 außen/innen;11!16 verfallen/erneuert werden
+2Co.4.17|6|bewirkt uns|g|Die Gegensätze betreffen Dauer und Gewicht von Drangsal und Herrlichkeit.|3!11 vorübergehend/ewig;4!12 leicht/Gewicht;6~13 Drangsal/Herrlichkeit
+2Co.4.18|10:13:18|denn das~das aber|g|Sichtbarkeit und Unsichtbarkeit werden mit zwei Zeitperspektiven verbunden.|12=17 sehen/sehen;13!18 zeitlich/ewig
+2Co.5.7|4|nicht durch|g|Glaube und sichtbarer Eindruck sind zwei mögliche Orientierungen für den Weg.|2~7 Glaube/Schauen
+2Co.6.10a|1:2:5|als Traurige~aber allezeit~ als Arme|g|Trauer und Freude werden gleichzeitig ausgesagt.|2!5 traurig sein/sich freuen
+2Co.6.10b|11:13:16|als nichts~und alles|g|Der Gegensatz von nichts und allem steht neben zwei ähnlichen Besitzverben.|12!15 nichts/alles;13:16 haben/besitzen
+2Co.6.14|5:10:16|Denn welche~Oder welche|s|Die zweite Frage übersetzt den ethischen Gegensatz in das Bild von Licht und Dunkelheit.|7:13 Genossenschaft/Gemeinschaft;8~14 Gerechtigkeit/Licht;10~16 Gesetzlosigkeit/Finsternis
+2Co.8.9|10:15:21|daß er~auf daß ihr|f|Die Armut Christi wird im zweiten Glied zum Grund des Reichtums anderer.|13~20 arm werden/Armut;14~21 reich/reich werden
+2Co.9.6|3:8:17|Wer sparsam~und wer|g|Säen und Ernten werden jeweils durch das Maß der Freigebigkeit verbunden.|4=11 säen/säen;5~13 sparsam/Segen;8=17 ernten/ernten
+Gal.3.28|1:5:10|Da ist~da ist nicht Sklave~ da ist nicht Mann|e|Die wiederholte Formel erfasst ethnische und soziale Unterschiede.|2=7 da sein/da sein
+Gal.5.17|1:7:13|Denn das~der Geist aber~ diese aber|g|Fleisch und Geist vertauschen die Rollen von Subjekt und Gegenüber.|3=13 Fleisch/Fleisch;7=10 Geist/Geist
+Gal.6.7|6:10:13|Denn was~das wird|f|Die Ernte entspricht der Saat.|9~13 säen/ernten
+Gal.6.8|12|wer aber|g|Der Gegensatz zwischen Fleisch und Geist wird an den beiden Ernten sichtbar.|3=15 säen/säen;6!18 Fleisch/Geist;11=22 ernten/ernten;12~23 Verderben/Leben
+Eph.2.8|7|und das nicht|p|Die Gabe Gottes erläutert den Ursprung der Rettung aus Gnade.|3~15 Gnade/Gabe
+Eph.4.22-24|g|Ablegen und Anziehen stellen den Wechsel vom alten zum neuen Menschen als Kleiderwechsel dar.|1!2 ablegen/anziehen;8!4 alt/neu;9=5 Mensch/Mensch
+Eph.5.8|1:4:9|Denn einst~jetzt aber~ wandelt|g|Der zeitliche Wechsel wird durch den Gegensatz von Licht und Finsternis ausgedrückt.|4!7 Finsternis/Licht
+Eph.5.14|3:5:10|Wache auf~und stehe~ und der Christus|k|Das Aufwachen aus dem Schlaf wird zum Aufstehen aus den Toten gesteigert.|3~7 aufwachen/aufstehen;5~10 Schlafender/Tote
+Eph.5.18|8|sondern werdet|g|Die beiden Aufforderungen unterscheiden, was den Menschen bestimmen soll.|3~10 sich berauschen/erfüllt werden;4~12 Wein/Geist
+Php.1.21|5|und das Sterben|e|Leben und Sterben erhalten jeweils eine knappe persönliche Deutung. Christus und Gewinn stehen dabei an gleicher Satzposition.|4!8 leben/sterben;5~9 Christus/Gewinn
+Php.2.8-9|f|Auf die Selbsterniedrigung Christi antwortet Gott mit seiner Erhöhung.|6!6 erniedrigen/hoch erhöhen
+Php.3.7|5|habe ich|g|Die Neubewertung verwendet das Bild einer Rechnung mit Gewinn und Verlust.|5!11 Gewinn/Verlust
+Php.4.12|13:16:20|sowohl satt~sowohl Überfluß|s|Sättigung und Hunger veranschaulichen den umfassenderen Gegensatz von Überfluss und Mangel.|14~18 satt sein/Überfluss haben;16~20 hungern/Mangel leiden
+Col.1.16|14:15:18|die sichtbaren~und die unsichtbaren~ es seien|e|Die beiden Adjektive schließen den gesamten Bereich der Schöpfung ein.|15!18 sichtbar/unsichtbar
+Col.1.17|5|und alle|e|Der Vorrang vor allem wird durch die Aussage über den Zusammenhalt aller Dinge ergänzt.|5=8 alles/alles
+Col.3.2|3|nicht auf|g|Oben und Erde bezeichnen zwei Ausrichtungen des Denkens.|2~8 droben/Erde
+Col.3.9|4:12:16|da ihr~und den neuen|g|Das Bild vom Wechsel der Kleidung verbindet den alten mit dem neuen Menschen.|5!14 ausziehen/anziehen;7!16 alt/neu
+1Th.5.5|9|wir sind|g|Die Bilder stehen über Kreuz. Licht entspricht dem Gegenpol der Finsternis und Tag dem der Nacht.|5!14 Licht/Finsternis;9!12 Tag/Nacht
+1Th.5.6|7|sondern wachen|g|Die Aufforderung zur Wachsamkeit greift das Bild vom Schlaf auf.|4!9 schlafen/wachen
+1Th.5.15|8|sondern strebet|g|An die Stelle der Vergeltung tritt das aktive Suchen des Guten.|4!12 böse/gut;8~13 vergelten/nachstreben
+1Th.5.21-22|g|Das Ergebnis des Prüfens wird in zwei entgegengesetzten Handlungen sichtbar.|5!4 gut/böse;6!5 festhalten/sich fernhalten
+2Th.1.6-7|g|Den Bedrängern wird Bedrängnis und den Bedrängten Ruhe zugesprochen.|7=4 bedrängen/bedrängt werden;9!5 Drangsal/Ruhe
+2Th.2.17|4|und befestige|e|Der Segenswunsch verbindet inneren Trost mit Festigkeit im Handeln und Reden.|1~6 trösten/festigen
+2Th.3.10|11:15:17|Wenn jemand~so soll|f|Die Ablehnung der Arbeit hat eine Folge für die Teilnahme an der Mahlzeit.|15~17 arbeiten/essen
+1Ti.3.16a|10:12:15|geoffenbart~gerechtfertigt~ gesehen|e|Fleisch und Geist stehen in zwei gleich gebauten Aussagen über Christus.|10~13 offenbaren/rechtfertigen;12~15 Fleisch/Geist
+1Ti.3.16b|16:17:20|gesehen~gepredigt~ geglaubt|e|Engel und Völker sind die beiden Gruppen, denen Christus bekannt wird.|16~18 gesehen werden/gepredigt werden;17~20 Engel/Nationen
+1Ti.4.8|1:8:15|denn die~die Gottseligkeit~ indem sie|k|Das doppelte nützlich wird von einem begrenzten auf einen umfassenden Nutzen gesteigert.|4~11 Übung/Gottseligkeit;6~13 wenig/alles;8=14 nützlich/nützlich
+1Ti.6.7|6|so ist|s|Geburt und Tod erscheinen als entgegengesetzte Bewegungen ohne Besitz.|3!9 hereinbringen/hinausbringen
+2Ti.1.7|8|sondern der|g|Der Furchtsamkeit steht eine dreifache Gabe gegenüber.|8~10,12,14 Furchtsamkeit/Kraft, Liebe und Besonnenheit
+2Ti.2.11|4:6:8|denn wenn~so werden|f|Die Verbvorsilbe für das gemeinsame Geschick verbindet Tod und Leben mit Christus.|6!8 mitsterben/mitleben
+2Ti.2.12|5:6:9|wenn wir verleugnen~so wird|f|Bei der Wiederholung des Verbs wechseln die Handelnden.|6=8 verleugnen/verleugnen
+2Ti.2.13|1:2:5|wenn wir~er bleibt~ denn er|g|Der menschlichen Untreue wird bleibende Treue gegenübergestellt.|2!4 untreu sein/treu
+2Ti.2.22|5|strebe aber|g|Die beiden Bewegungen führen von den Begierden weg und den Tugenden entgegen.|5!6 fliehen/nachstreben
+2Ti.4.7a|1:4:7|Ich habe~ich habe den Lauf~ ich habe den Glauben|s|Kampf und Lauf sind Bilder für den abgeschlossenen Dienst.|3~6 Kampf/Lauf;4~7 kämpfen/vollenden
+2Ti.4.7b|5:7:10|ich habe den Lauf~ich habe den Glauben|p|Das Bewahren des Glaubens deutet den vollendeten Lauf.|6~9 Lauf/Glaube;7~10 vollenden/bewahren
+Tit.1.15|1:4:11|Den Reinen~den Befleckten~ sondern befleckt|g|Der Gegensatz der Gruppen wird durch alles und nichts verstärkt.|1!10 alles/nichts;4~7 rein/befleckt;2=11 rein/rein
+Tit.1.16|1:3:7|Sie geben~aber in~ und sind|g|Das Bekenntnis wird durch das eigene Verhalten widerrufen.|2!7 bekennen/verleugnen
+Tit.3.5|11|sondern nach|g|Eigene Werke und Gottes Barmherzigkeit stehen als mögliche Gründe der Rettung gegenüber.|3~14 Werke/Barmherzigkeit
+Phm.1.11|4|jetzt aber|g|Der zeitliche Wechsel wird durch zwei ähnlich klingende Gegenwörter ausgedrückt.|4!10 unnütz/nützlich
+Phm.1.16|1:3:8|nicht länger~sondern mehr~ besonders|k|Die Anrede als geliebter Bruder geht über die soziale Rolle des Sklaven hinaus.|3~7 Sklave/Bruder
+Phm.1.18|1:4:7|Wenn er~oder dir~ so rechne|e|Unrecht und offene Schuld werden gemeinsam in das Angebot der Erstattung einbezogen.|4~7 Unrecht tun/schulden
+Heb.1.9|1:2:5|du hast~und Gesetzlosigkeit~ darum|g|Der Gegensatz der Haltungen entspricht dem der Gegenstände.|1!4 lieben/hassen;2!5 Gerechtigkeit/Gesetzlosigkeit
+Heb.1.11|1:2:5|sie werden~du aber~ und sie|g|Der Vergänglichkeit der Schöpfung steht das Bleiben des Angeredeten gegenüber.|2!5 untergehen/bleiben
+Heb.7.23-24|g|Der Tod begrenzt die Amtszeit vieler Priester. Das Bleiben des einen begründet sein dauerhaftes Priestertum.|7~13 Priester/Priestertum;12~5 fortbestehen/bleiben
+Heb.10.39|7|sondern von|g|Zwei Haltungen werden anhand ihrer Folgen unterschieden.|5~9 Zurückweichen/Glaube;7!11 Verderben/Errettung
+Heb.12.6|5|er geißelt|s|Die zweite Aussage entfaltet die erste im Bild der Aufnahme als Sohn.|3~11 lieben/aufnehmen;5~6 züchtigen/geißeln
+Heb.13.14|6|sondern die|g|Der gegenwärtige Besitz wird verneint und die Suche nach der kommenden Stadt bejaht.|3~10 haben/suchen;5~9 bleibend/zukünftig
+Jas.1.9-10|g|Niedriger und Reicher sollen sich jeweils einer Umkehr ihrer Stellung rühmen.|6~3 niedrig/reich;9!6 Höhe/Erniedrigung
+Jas.1.17|1:3:7|Jede gute~und jedes~ kommt von|s|Die zweite Formulierung verbindet das Geschenk mit Vollkommenheit.|2:6 Gabe/Geschenk;3~7 gut/vollkommen
+Jas.1.19|9:12:16|schnell zum~langsam zum Reden~ langsam zum Zorn|g|Für Hören und Reden werden entgegengesetzte Geschwindigkeiten empfohlen.|9!13 schnell/langsam;12~16 hören/reden
+Jas.1.22|1:4:7|Seid aber~und nicht~ die sich|g|Dem bloßen Hören wird die Ausführung des Wortes gegenübergestellt.|3~7 Täter/Hörer
+Jas.2.26|7|also ist|v|Die Werke haben im Vergleich für den Glauben die Rolle des Geistes für den Körper.|3~11 Leib/Glaube;5~13 Geist/Werke;6=14 tot/tot
+Jas.3.9|7|und mit ihr|g|Dieselbe Zunge preist Gott und verflucht Menschen, die sein Bild tragen.|3!11 preisen/fluchen;5~13 Herr/Mensch
+Jas.4.6|8:10:14|Gott widersteht~den Demütigen|g|Die Haltung der Menschen und die Antwort Gottes stehen in zwei gegenläufigen Paaren.|9!11 hochmütig/demütig;10~13-14 widerstehen/Gnade geben
+Jas.4.8|7:9:13|Säubert~und reiniget|s|Die Hände stehen für sichtbares Handeln, das Herz für die innere Ausrichtung.|7:11 säubern/reinigen;8~12 Hände/Herz;9~13 Sünder/Wankelmütige
+Jas.4.9|6:11:16|euer Lachen~und eure Freude|s|Der Wechsel der Stimmung wird durch zwei verwandte Wortpaare beschrieben.|7~14 Lachen/Freude;10:16 Traurigkeit/Niedergeschlagenheit
+1Pe.1.24a|1:5:12|denn~und alle seine~ Das Gras|v|Gras und Blüte veranschaulichen die Vergänglichkeit von Menschen und ihrem Glanz.|3~8 Fleisch/Herrlichkeit;5~11 Gras/Blume
+1Pe.1.24b|13:15:19|Das Gras~und seine Blume|s|Die zwei Pflanzenbilder werden durch unterschiedliche Vorgänge des Vergehens fortgesetzt.|15~18 Gras/Blume;13~19 verdorren/abfallen
+1Pe.1.24-25|g|Der vergänglichen Pflanze steht das bleibende Wort gegenüber.|13~5 verdorren/bleiben
+1Pe.2.17|6:8:11|fürchtet~ehret|e|Gott und dem König gelten zwei unterschiedlich formulierte Aufforderungen.|7~10 Gott/König;8~11 fürchten/ehren
+1Pe.2.23|1:4:7|der, gescholten~leidend~ sondern|s|Auf beide Formen des Leidens verzichtet Christus auf eine aggressive Antwort.|2~5 gescholten werden/leiden;4~7 zurückschimpfen/drohen
+1Pe.2.24|14:17:20|auf daß wir~der Gerechtigkeit~ durch dessen|g|Zwei gegensätzliche Lebensrichtungen werden als Sterben und Leben beschrieben.|16!19 Sünde/Gerechtigkeit;17!20 absterben/leben
+1Pe.3.9|1:5:9|und vergeltet~oder Scheltwort~ sondern|p|Das zweite Glied nennt die Beleidigung als Beispiel für Böses.|3~7 Böses/Scheltwort;5~9 Böses/Scheltwort
+1Pe.3.11|1:4:7|er wende~und tue~ er suche|g|Die Abwendung vom Bösen wird durch aktives Gutestun ergänzt.|4!7 böse/gut;1~6 sich abwenden/tun
+1Pe.3.18|15:17:20|getötet~aber lebendig|g|Die gegensätzlichen Vorgänge werden Fleisch und Geist zugeordnet.|15!18 töten/lebendig machen;17~20 Fleisch/Geist
+1Pe.5.5|13:15:19|Gott widersteht~den Demütigen|g|Wie in Jakobus 4,6 werden Hochmut und Demut mit Gottes Antwort verbunden.|14!16 hochmütig/demütig;15~18-19 widerstehen/Gnade geben
+2Pe.2.19|1:3:8|ihnen Freiheit~während sie~ denn von|g|Dem Versprechen von Freiheit widerspricht die eigene Knechtschaft.|1~5 Freiheit/Sklave
+2Pe.3.8|8:15:21|daß ein Tag~und tausend|v|Die Zeitmaße wechseln die Plätze und machen den Vergleich wechselseitig.|9=21 eins/eins;10=20 Tag/Tag;14=17 tausend/tausend;15=18 Jahr/Jahr
+2Pe.3.9|1:9:13|Der Herr~sondern er~ da er|g|Das vermeintliche Zögern wird als Geduld gedeutet.|2~11 zögern/langmütig sein
+1Jn.1.5|13:17:22|daß Gott~und gar keine|s|Die Verneinung der Finsternis bekräftigt die Aussage über das Licht.|16!19 Licht/Finsternis
+1Jn.1.6-7|g|Dem Wandel im Dunkel wird der Wandel im Licht gegenübergestellt.|11!5 Finsternis/Licht;12=6 wandeln/wandeln;4=13 Gemeinschaft/Gemeinschaft
+1Jn.2.9-10|g|Das Verhältnis zum Bruder entscheidet, ob vom Leben in Licht oder Dunkelheit gesprochen wird.|11!2 hassen/lieben;9=4 Bruder/Bruder;14!8 Finsternis/Licht
+1Jn.2.17|8|wer aber|g|Die Welt vergeht, der Handelnde bleibt. Die Verben tragen den Kontrast.|4!16 vergehen/bleiben
+1Jn.3.18|7|sondern in Tat|g|Die Liebe soll sich im Tun bewähren und über bloße Worte hinausgehen.|4~10 Wort/Tat;7~12 Zunge/Wahrheit
+1Jn.4.18|1:6:14|Furcht ist~sondern die~ denn die|p|Furcht und Liebe wechseln die Reihenfolge. Die zweite Aussage beschreibt das aktive Verdrängen der Furcht.|1=14 Furcht/Furcht;6=10 Liebe/Liebe
+1Jn.4.20|4:7:12|Ich liebe~und haßt~ so ist|g|Das Bekenntnis der Liebe zu Gott kollidiert mit dem Hass gegen den Bruder.|5!12 lieben/hassen;7~10 Gott/Bruder
+1Jn.5.12|7|wer den Sohn Gottes|g|Die zweite Aussage verneint die beiden Besitzverhältnisse der ersten.|2=10 haben/haben;4=12 Sohn/Sohn;5=18 haben/haben;7=16 Leben/Leben
+2Jn.1.6|10|Dies ist das Gebot|p|Der zweite Satz greift das Gebot auf und beschreibt die Liebe als Lebensführung.|5~14 Liebe/Gebot;7=23 wandeln/wandeln;10=14 Gebot/Gebot
+2Jn.1.9|14|wer in der Lehre|g|Bleiben und Nichtbleiben in der Lehre führen zu entgegengesetzten Aussagen über das Verhältnis zu Gott.|6=16 bleiben/bleiben;9=19 Lehre/Lehre;14=27 haben/haben
+3Jn.1.11a|1:5:8|Geliebter~sondern das~ Wer Gutes|g|Die Aufforderung zur Nachahmung unterscheidet zwei Vorbilder.|5!8 böse/gut
+3Jn.1.11b|9:14:20|Wer Gutes~wer Böses|g|Die beiden Arten des Handelns werden auf das Verhältnis zu Gott bezogen.|10!16 Gutes tun/Böses tun;13=20 Gott/Gott
+3Jn.1.14|13:16:21|Es grüßen~Grüße die|w|Die Freunde wechseln von den Grüßenden zu den Gegrüßten.|13=17 grüßen/grüßen;16=19 Freunde/Freunde
+Jud.1.10|7|was irgend|g|Unkenntnis und instinktives Verstehen führen zu zwei unterschiedlichen Fehlhandlungen.|6~15 kennen/verstehen;7~18 lästern/sich verderben
+Jud.1.24|6|und vor seiner|e|Das Bewahren vor dem Stolpern mündet in das tadellose Stehen vor Gott.|4~8 bewahren/darstellen;6~13 ohne Straucheln/tadellos
+Rev.1.18|4:6:15|und ich war tot~und siehe~ und habe|g|Dem vergangenen Tod steht das gegenwärtige Leben ohne Ende gegenüber.|6!9 tot/lebendig
+Rev.2.9|1:7:10|Ich kenne~(du bist~ und die Lästerung|g|Die Anrede legt neben der sichtbaren Armut einen anderen Maßstab für Reichtum an.|7!9 Armut/reich
+Rev.3.1|26:30:33|daß du den Namen~und bist tot|g|Ruf und tatsächlicher Zustand der Gemeinde widersprechen sich.|30!32 leben/tot
+Rev.3.7|20:24:29|der da öffnet~und schließt|g|Öffnen und Schließen wechseln die Plätze. Niemand kann die jeweilige Handlung rückgängig machen.|21!26 öffnen/schließen;24!29 schließen/öffnen
+Rev.7.16|1:3:6|Sie werden~auch werden~ noch wird|e|Der doppelte Wegfall von Hunger und Durst beschreibt die Versorgung.|2~5 hungern/dürsten
+Rev.21.6|5:10:15|Ich bin das Alpha~der Anfang~ Ich will|p|Die beiden Buchstaben werden durch die Grenzen einer Folge erklärt.|7~12 Alpha/Anfang;10~15 Omega/Ende
+Rev.22.11a|1:4:9|Wer unrecht~und wer unrein~ und wer gerecht|s|Die Wiederholung von noch verbindet zwei negative Handlungsweisen.|2~7 Unrecht tun/unrein;3~8 Unrecht tun/sich verunreinigen
+Rev.22.11b|10:15:20|und wer gerecht~und wer heilig|s|Gerechtes Handeln und Heiligung bilden die positive Entsprechung.|12~18 gerecht/heilig;13-14~19 Gerechtigkeit üben/geheiligt werden
+Rev.22.13a|1:6:11|Ich bin~der Erste~ der Anfang|p|Die äußeren Buchstaben des Alphabets bezeichnen die erste und letzte Position.|3~8 Alpha/Erster;6~11 Omega/Letzter
+Rev.22.13b|7:11:16|der Erste~der Anfang|s|Die Reihenfolge wird als Anfang und Ende entfaltet.|8~13 Erster/Anfang;11~16 Letzter/Ende
+Rev.22.17|14:17:23|Und wen~wer da will|p|Der Durst veranschaulicht das Verlangen nach dem angebotenen Wasser.|16~19 dürsten/wollen;17~20 kommen/nehmen
+Mat.5.3-10|w|Die identische Verheißung des Himmelreichs rahmt die Seligpreisungen ein.|1=1 glückselig/glückselig;10=10 Reich/Reich;12=12 Himmel/Himmel
+Mat.6.19-20|g|Die beiden Sammelorte unterscheiden sich durch die Gefährdung der Schätze.|2=1 sammeln/sammeln;4=4 Schatz/Schatz;7~6 Erde/Himmel;12=12 zerstören/zerstören;18=19 stehlen/stehlen
+Mat.7.13-14|g|Die Wege unterscheiden sich in Breite, Ziel und Zahl der Menschen.|9!5 breit/schmal;11=7 Weg/Weg;16~12 Verderben/Leben;18!14 viele/wenige
+Mat.19.30|5|und Letzte|g|Die erste und letzte Position werden gegeneinander vertauscht.|4!7 Erster/Letzter;5!8 Letzter/Erster
+Mrk.10.31|5|und Letzte|g|Die wiederholten Rangbezeichnungen kehren ihre Reihenfolge um.|4!8 Erster/Letzter;5!9 Letzter/Erster
+Jhn.1.1a|1:5:12|Im Anfang~und das Wort war bei~ und das Wort war Gott|w|Das Wort verbindet die Aussage über den Anfang mit seiner Beziehung zu Gott.|5=8 Wort/Wort
+Jhn.1.1b|6:12:17|und das Wort war bei~und das Wort war Gott|w|Das Ende des zweiten Gliedes eröffnet im Griechischen das dritte. Wort und Gott wechseln die Position.|8=17 Wort/Wort;12=14 Gott/Gott
+Jhn.8.47|10|Darum höret|g|Die Verneinung kehrt zugleich die Abfolge von Zugehörigkeit und Hören um.|5=19 Gott/Gott;10=15 hören/hören
+Jhn.10.15|1:5:9|gleichwie der Vater~und ich den Vater~ und ich lasse|w|Vater und Sohn sind wechselseitig Erkennender und Erkannter.|2=7 kennen/kennen;5=9 Vater/Vater
+Jhn.15.9|1:5:8|Gleichwie~habe auch ich~ bleibet|v|Die Liebe des Vaters zum Sohn ist das Vorbild der Liebe Jesu zu den Jüngern.|2=8 lieben/lieben
+Jhn.15.12|9|gleichwie|v|Jesu Liebe wird zum Maßstab gegenseitiger Liebe.|8=11 lieben/lieben
+1Co.7.3|7|gleicherweise|w|Der zweite Satz übernimmt das Verb und vertauscht die Rollen der Eheleute.|2=12 Frau/Frau;4=14 Mann/Mann
+1Co.13.6|1:5:9|sie freut~sondern sie~ sie erträgt|g|Die Gegenüberstellung zeigt, woran die Liebe Freude hat.|2~6 sich freuen/sich mitfreuen;5~9 Ungerechtigkeit/Wahrheit
+1Co.13.7|1:2:4|sie glaubt~sie hofft~ sie erduldet|e|Dasselbe alles verbindet Glauben und Hoffen als Ausdruck der Liebe.|1=3 alles/alles;2~4 glauben/hoffen
+1Co.13.13|9|die größte|k|Die Liebe wird aus der Dreierreihe herausgehoben.|6=14 Liebe/Liebe
+2Co.3.17|6|wo aber|e|Der zweite Satz nimmt Geist und Herr auf und benennt die Freiheit als Folge der Gegenwart des Geistes.|3=11 Herr/Herr;5=10 Geist/Geist
+1Th.5.7|5|und die da|s|Schlaf und Trunkenheit dienen als zwei Bilder nächtlichen Verhaltens.|3~8 schlafen/sich betrinken;4=9 Nacht/Nacht
+1Ti.2.5|3|und einer Mittler|e|Die Einzahl verbindet das Bekenntnis zu Gott mit der Aussage über den Mittler.|1=4 einer/einer;3~6 Gott/Mittler
+1Jn.3.4|9|und die Sünde|p|Die zweite Aussage legt den Zusammenhang zwischen Sünde und Gesetzlosigkeit ausdrücklich aus.|5=12 Sünde/Sünde;8=15 Gesetzlosigkeit/Gesetzlosigkeit
+1Jn.4.7-8|g|Die Verneinung bestätigt den Zusammenhang von Liebe und Gotteserkenntnis.|14=3 lieben/lieben;20=5 erkennen/erkennen;22=7 Gott/Gott;6=11 Liebe/Liebe
+1Jn.4.19|2|weil er|b|Unsere Liebe wird als Antwort auf die vorausgehende Liebe Gottes erklärt.|2=6 lieben/lieben
+Rev.21.4|9:14:23|und der Tod~noch Trauer~ denn das Erste|e|Das Ende des Todes wird um das Verschwinden der Leidensformen erweitert.|11~16,18,20 Tod/Trauer, Geschrei und Schmerz
+1Th.1.3a|2:6:11|eures Werkes~und der Bemühung~ und des Ausharrens|e|Glaube und Liebe werden durch ihre sichtbaren Auswirkungen beschrieben, durch Werk und Mühe.|4~9 Werk/Bemühung;6~11 Glaube/Liebe
+1Th.1.3b|7:11:16|und der Bemühung~und des Ausharrens~ auf unseren|e|Der Mühe aus Liebe entspricht das beharrliche Warten aus Hoffnung.|9~14 Bemühung/Ausharren;11~16 Liebe/Hoffnung
+1Th.5.8|6:10:14|angetan~und als Helm|v|Glaube und Liebe bilden gemeinsam den Brustschutz. Die Hoffnung hat die Rolle des Helms.|7~12 Brustharnisch/Helm;8,10~13 Glaube und Liebe/Hoffnung
+1Jn.4.16|18:23:27|und wer in der Liebe~bleibt in Gott~ und Gott in ihm|s|Das wiederholte Bleiben verbindet die Liebe mit der Gemeinschaft mit Gott.|20=27 bleiben/bleiben;23~26 Liebe/Gott
+1Jn.4.21|8:12:17|daß, wer Gott~auch seinen Bruder|e|Die gleiche Liebe wird auf zwei verschiedene Gegenüber bezogen.|10=13 lieben/lieben;12~16 Gott/Bruder
+1Co.13.1-2|k|Auf das Bild des bloßen Klanges folgt das Urteil, nichts zu sein. Beide Male fehlt die Liebe.|10=21 Liebe/Liebe;13=24 haben/haben
+Jhn.5.24|16:23:31|hat ewiges Leben~sondern er ist|p|Das Bild des Übergangs aus dem Tod beschreibt den bereits zugesprochenen Besitz des Lebens.|17=31 Leben/Leben;21~28 Gericht/Tod

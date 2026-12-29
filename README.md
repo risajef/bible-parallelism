@@ -1,10 +1,37 @@
-# Parallelismen im Alten Testament
+# Parallelismen im Alten und Neuen Testament
 
 [Zur Wortsuche und zum Bearbeitungsstand](https://retoweber.info/bible-parallelism/)
 
 Untersucht werden Parallelismen innerhalb von Versen und zwischen benachbarten Versen sowie bei wiederkehrenden Formulierungen über größere Abstände. Eine Zuordnung gilt für die konkrete Stelle. Auch in antithetischen Versen können zwei Wörter dieselbe Rolle spielen, ohne Gegensätze zu sein.
 
-## Erster Durchgang durch alle 39 Bücher
+## Neues Testament
+
+[Wortsuche im NT](https://retoweber.info/bible-parallelism/?nt#wort/G5457) · [Bibelstellen](https://retoweber.info/bible-parallelism/?nt#verses) · [Fortschritt](https://retoweber.info/bible-parallelism/?nt#plan)
+
+Alle 27 Bücher sind erfasst. Von den 7.957 Verspositionen der deutschen Datei haben 213 mindestens eine Zuordnung. 210 ausgewählte Analysen enthalten 409 Wortpaare und elf Verbindungen mit Wortgruppen. 365 griechische Strong-Nummern sind auswählbar. Die Auswahl ist vorläufig und fachlich ungeprüft. Sie erfasst vor allem parallele Aussagen, Gegenüberstellungen, Vergleiche und Wiederholungen. Eine vollständige Identifizierung aller Parallelismen steht aus.
+
+* [Licht G5457](https://retoweber.info/bible-parallelism/?nt#wort/G5457) entspricht in 2. Korinther 6,14 der Gerechtigkeit. Der Gegensatz zur Finsternis steht in der zweiten Frage.
+* [Geist G4151](https://retoweber.info/bible-parallelism/?nt#wort/G4151) entspricht in Jakobus 2,26 den Werken. Der Körper ohne Geist veranschaulicht dort den Glauben ohne Werke.
+* [Liebe G26](https://retoweber.info/bible-parallelism/?nt#wort/G26) und [lieben G25](https://retoweber.info/bible-parallelism/?nt#wort/G25) sind getrennt auswählbar. Auch griechische Grundformen und belegte Wortformen lassen sich mit oder ohne Akzente suchen.
+
+[Analysen als JSON](data/nt/parallelismen.json) · [Paare als CSV](data/nt/parallelismen.csv) · [Versverzeichnis](data/nt/verse.csv) · [Buchstatistik](data/nt/stand.csv) · [Prüfliste](data/nt/sichtung.csv)
+
+### Quellen und Bearbeitung des NT
+
+Elberfelder 1905 aus GetBible, dieselbe deutsche Datei wie beim AT. Für das Griechische wurde das [Translators Amalgamated Greek New Testament](https://STEPBible.github.io/STEPBible-Data/) von STEPBible.org und Tyndale House, Cambridge, unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) verwendet. Die Auswahl beschränkt sich auf Wörter mit der Editionsmarkierung WH (Westcott und Hort). Schreibung und Reihenfolge folgen der zusammengesetzten TAGNT-Datei. Die Auswahl ist keine diplomatische Wiedergabe der Druckausgabe. Der Index nutzt die Spalte sStrong mit G-Präfix ohne führende Nullen. Auch erweiterte Kennungen der Quelle wie G6063 bleiben erhalten.
+
+Für die Analyse wurden Satzzeichen an Wortgrenzen entfernt, Versgrenzen für die deutsche Ausgabe angepasst, Ausschnitte gebildet und deutsche Kurzglossen, Beziehungen und Erklärungen ergänzt. Die ursprünglichen Wortkennungen stehen im JSON. Bei 17 Verspositionen fehlt eine WH-Zuordnung. Die deutsche Vorlage enthält auch Platzhalter. Das Verzeichnis nennt die jeweiligen TAGNT-Referenzen, darunter die abweichenden Grenzen in Lukas 1,46–47 und 3. Johannes 1,14. Unterschiede zwischen den Textfassungen bleiben möglich.
+
+In nt-stellen.txt bezeichnen die Zahlen die griechischen Wortpositionen ab 1 nach Anpassung der Versgrenzen. Bei Verspaaren beginnt die Zählung rechts erneut bei 1. Das Zeichen = steht für dieselbe Strong-Nummer, : für Ähnlichkeit, ~ für Entsprechung und ! für Gegensatz. Die Beziehung einzelner Wörter kann von der Beziehung der Aussagen abweichen. Die 478 zusätzlichen automatischen Vorschläge beruhen auf wiederholten Inhaltswörtern nahe einer möglichen deutschen Satzgrenze. Darunter sind auch Erzählungen und Namenslisten. Diese Vorschläge fließen nicht in das Wortregister ein.
+
+### NT-Daten reproduzieren
+
+Aus dem [verwendeten Stand von STEPBible](https://github.com/STEPBible/STEPBible-Data/tree/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Translators%20Amalgamated%20OT%2BNT) die beiden Dateien mit dem Präfix TAGNT als Mat-Jhn.txt und Act-Rev.txt in einem lokalen Ordner tagnt speichern. Das Skript prüft die Dateiprüfsummen. Die Quelldateien werden nicht im Repository mitgeliefert.
+
+    python nt.py elb.json tagnt
+    python test_nt.py
+
+## Altes Testament · Erster Durchgang durch alle 39 Bücher
 
 Die [Übersicht](data/stand.csv) zählt 23.145 Verse der Elberfelder 1905. Für 5.761 Verse gibt es mindestens eine Zuordnung. Die 5.937 Analysen umfassen auch Verspaare und mehrere Gliederungen einzelner Verse. Das Verzeichnis ist vollständig, die Auswahl der Parallelismen ist vorläufig und fachlich ungeprüft.
 
@@ -36,16 +63,16 @@ Die Versverzeichnisse nennen bei 4. Mose 26,1, 1. Samuel 20,42, 1. Könige 22,43
 
 Beim Build durchsucht sichtung.py die 39 Verzeichnisse nach weiteren möglichen Paaren. Bei bisher unbelegten Versen mit eindeutiger MT-Referenz und höchstens 22 Wörtern im Ausgangstext sucht es nach einem Einschnitt und mindestens zwei lexikalischen Verbindungen, darunter mindestens eine über bloße Wiederholung hinaus. Die [311 Prüfvorschläge](data/sichtung.csv) können auch unpassende Trennungen, Aufzählungen oder bloße Erzählfolgen enthalten. Sie werden getrennt von der Wortsuche geführt.
 
-## Quellen
+## Quellen des Alten Testaments
 
 * [Open Scriptures Hebrew Bible](https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901), Daniel Owens und David Troidl, Westminster Leningrad Codex, Christopher V. Kimball. Wortformen ohne Trennschrägstriche, OSHB-Lemmata zu Strong-Nummern normalisiert. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 * [Unrevidierte Elberfelder 1905](https://api.getbible.net/v2/elberfelder1905.json), GetBible, Version 1.6, Public Domain. Verszählung dieser digitalen Ausgabe. Die Versglieder wurden für die Analyse getrennt.
 
-## Wortverzeichnis
+## Wortverzeichnis des Alten Testaments
 
 [Wörter auswählen](https://retoweber.info/bible-parallelism/#wort/H6666) · [Bibelstellen](https://retoweber.info/bible-parallelism/#verses) · [Stand je Buch](https://retoweber.info/bible-parallelism/#plan)
 
-Die Startseite gruppiert 1.740 auswählbare Strong-Nummern aus 39 Büchern nach ihren belegten Beziehungen. Deutsch ist voreingestellt. Hebräische und aramäische Wortformen können eingeblendet werden. Die Formen stammen aus den Belegen und sind keine normalisierten Wörterbucheinträge. Die deutschen Stichwörter sind kontextabhängige Kurzglossen. Die Suche liest Zuordnungen in beiden Richtungen und zählt jede Belegstelle je Gruppe einmal. Die Kategorien unterscheiden sich nach Kontext. Eine Wortgruppe wird zusammen angezeigt und nicht in ungesicherte Einzelpaare aufgelöst. Eine reine grammatische Übereinstimmung, ein Zusatz ohne Gegenstück oder das Vorkommen im selben Fragment erzeugen keine Wortbeziehung.
+Die AT-Ansicht gruppiert 1.740 auswählbare Strong-Nummern aus 39 Büchern nach ihren belegten Beziehungen. Deutsch ist voreingestellt. Hebräische und aramäische Wortformen können eingeblendet werden. Die Formen stammen aus den Belegen und sind keine normalisierten Wörterbucheinträge. Die deutschen Stichwörter sind kontextabhängige Kurzglossen. Die Suche liest Zuordnungen in beiden Richtungen und zählt jede Belegstelle je Gruppe einmal. Die Kategorien unterscheiden sich nach Kontext. Eine Wortgruppe wird zusammen angezeigt und nicht in ungesicherte Einzelpaare aufgelöst. Eine reine grammatische Übereinstimmung, ein Zusatz ohne Gegenstück oder das Vorkommen im selben Fragment erzeugen keine Wortbeziehung.
 
 ## 5. Mose, 2. Mose und 2. Samuel
 
@@ -210,7 +237,7 @@ Alle Zuordnungen sind Vorschläge ohne fachliche Prüfung. Die weite Kandidatena
 
 Die Sicherheit bezieht sich auf das ganze Paar. Hoch steht für eine deutliche individuell analysierte Struktur, mittel für Verspaare, mehrdeutige Einzelanalysen oder lexikalische Hinweise. Niedrig markiert regelgestützte Vorschläge ohne passenden lexikalischen Treffer. Diese Einstufung ist keine statistische Wahrscheinlichkeit. Insbesondere bei mehrgliedrigen Versen kann die Abgrenzung abweichen. Die hebräische Trennung nutzt den Atnach mit stellenspezifischen Anpassungen. Die deutsche Übersetzung kann Wörter umstellen. OSHB-Wörter ohne numerisches Lemma erhalten keinen erfundenen Code.
 
-## Reproduktion
+## AT-Daten reproduzieren
 
 Python 3 benötigt das [OSHB-Archiv](https://github.com/openscriptures/morphhb/archive/db6c5c9b46b8f39346f10915ddb1a70dcd429901.zip) und die oben verlinkte GetBible-Datei.
 
