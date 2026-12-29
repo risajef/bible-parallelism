@@ -8,13 +8,13 @@ Untersucht werden Parallelismen innerhalb von Versen und zwischen benachbarten V
 
 [Wortsuche im NT](https://retoweber.info/bible-parallelism/?nt#wort/G5457) · [Bibelstellen](https://retoweber.info/bible-parallelism/?nt#verses) · [Fortschritt](https://retoweber.info/bible-parallelism/?nt#plan)
 
-Alle 27 Bücher sind erfasst. Von den 7.957 Verspositionen der deutschen Datei haben 213 mindestens eine Zuordnung. 210 ausgewählte Analysen enthalten 409 Wortpaare und elf Verbindungen mit Wortgruppen. 365 griechische Strong-Nummern sind auswählbar. Die Auswahl ist vorläufig und fachlich ungeprüft. Sie erfasst vor allem parallele Aussagen, Gegenüberstellungen, Vergleiche und Wiederholungen. Eine vollständige Identifizierung aller Parallelismen steht aus.
+Alle 27 Bücher sind erfasst. Von den 7.957 Verspositionen der deutschen Datei haben 512 mindestens eine Zuordnung. 509 ausgewählte Analysen enthalten 1.132 Wortpaare und 15 Verbindungen mit Wortgruppen. 641 griechische Strong-Nummern sind auswählbar. Die Auswahl ist vorläufig und fachlich ungeprüft. Sie erfasst vor allem parallele Aussagen, Gegenüberstellungen, Vergleiche und Wiederholungen. Eine vollständige Identifizierung aller Parallelismen steht aus.
 
 * [Licht G5457](https://retoweber.info/bible-parallelism/?nt#wort/G5457) entspricht in 2. Korinther 6,14 der Gerechtigkeit. Der Gegensatz zur Finsternis steht in der zweiten Frage.
 * [Geist G4151](https://retoweber.info/bible-parallelism/?nt#wort/G4151) entspricht in Jakobus 2,26 den Werken. Der Körper ohne Geist veranschaulicht dort den Glauben ohne Werke.
 * [Liebe G26](https://retoweber.info/bible-parallelism/?nt#wort/G26) und [lieben G25](https://retoweber.info/bible-parallelism/?nt#wort/G25) sind getrennt auswählbar. Auch griechische Grundformen und belegte Wortformen lassen sich mit oder ohne Akzente suchen.
 
-[Analysen als JSON](data/nt/parallelismen.json) · [Paare als CSV](data/nt/parallelismen.csv) · [Versverzeichnis](data/nt/verse.csv) · [Buchstatistik](data/nt/stand.csv) · [Prüfliste](data/nt/sichtung.csv)
+[Analysen als JSON](data/nt/parallelismen.json) · [Paare als CSV](data/nt/parallelismen.csv) · [Versverzeichnis](data/nt/verse.csv) · [Buchstatistik](data/nt/stand.csv) · [Prüfbericht zu 478 Vorschlägen](data/nt/pruefung.csv)
 
 ### Quellen und Bearbeitung des NT
 
@@ -22,7 +22,7 @@ Elberfelder 1905 aus GetBible, dieselbe deutsche Datei wie beim AT. Für das Gri
 
 Für die Analyse wurden Satzzeichen an Wortgrenzen entfernt, Versgrenzen für die deutsche Ausgabe angepasst, Ausschnitte gebildet und deutsche Kurzglossen, Beziehungen und Erklärungen ergänzt. Die ursprünglichen Wortkennungen stehen im JSON. Bei 17 Verspositionen fehlt eine WH-Zuordnung. Die deutsche Vorlage enthält auch Platzhalter. Das Verzeichnis nennt die jeweiligen TAGNT-Referenzen, darunter die abweichenden Grenzen in Lukas 1,46–47 und 3. Johannes 1,14. Unterschiede zwischen den Textfassungen bleiben möglich.
 
-In nt-stellen.txt bezeichnen die Zahlen die griechischen Wortpositionen ab 1 nach Anpassung der Versgrenzen. Bei Verspaaren beginnt die Zählung rechts erneut bei 1. Das Zeichen = steht für dieselbe Strong-Nummer, : für Ähnlichkeit, ~ für Entsprechung und ! für Gegensatz. Die Beziehung einzelner Wörter kann von der Beziehung der Aussagen abweichen. Die 478 zusätzlichen automatischen Vorschläge beruhen auf wiederholten Inhaltswörtern nahe einer möglichen deutschen Satzgrenze. Darunter sind auch Erzählungen und Namenslisten. Diese Vorschläge fließen nicht in das Wortregister ein.
+In nt-stellen.txt und nt-auswahl.txt bezeichnen die Zahlen die griechischen Wortpositionen ab 1 nach Anpassung der Versgrenzen. Bei Verspaaren beginnt die Zählung rechts erneut bei 1. Das Zeichen = steht für dieselbe Strong-Nummer, : für Ähnlichkeit, ~ für Entsprechung und ! für Gegensatz. Die Beziehung einzelner Wörter kann von der Beziehung der Aussagen abweichen. Die 478 zusätzlichen automatischen Vorschläge beruhen auf wiederholten Inhaltswörtern nahe einer möglichen deutschen Satzgrenze. Darunter sind auch Erzählungen und Namenslisten. Für jeden Vorschlag ist die Entscheidung in nt-pruefung.csv festgehalten. 299 wurden nach Prüfung von Satzbau, Bedeutung und griechischen Wortpositionen aufgenommen. Für diese Stellen berücksichtigt der Import auch WH-Lesarten im Variantenfeld und WH-Markierungen mit abweichender Wortstellung in TAGNT-Reihenfolge. 179 blieben wegen Aufzählungen und Formeln (liste), Erzählzusammenhang (bericht), Redeaufnahme (rede) oder unsicherer Gliederung im Argument (logik) außerhalb des Registers. Der Prüfbericht enthält die ursprüngliche Teilung, den Entscheidungsgrund und bei Aufnahme (a) die tatsächlich ausgewählten Ausschnitte. Die Prüfung erfolgte durch KI. Die offene Liste data/nt/sichtung.csv ist derzeit leer.
 
 ### NT-Daten reproduzieren
 

@@ -10,7 +10,12 @@ codes='Mat Mrk Luk Jhn Act Rom 1Co 2Co Gal Eph Php Col 1Th 2Th 1Ti 2Ti Tit Phm H
 out=Path('data/nt')
 files={'Mat-Jhn':'d4c0c820fdf9f2b450c9f96ce6103d6875028affd2e44094d753f1329ca1fd85',
        'Act-Rev':'122040eeeaeba50d6abbf67b39cacaff687211bda69b080e5d53927c830d9968'}
-def sources(elb,folder):
+variant_lemmas={'G4653':'σκοτία','G5342':'φέρω','G1909':'ἐπί','G5399':'φοβέω','G302':'ἄν',
+    'G1325':'δίδωμι','G3768':'οὔπω','G142':'αἴρω','G1519':'εἰς','G3588':'ὁ','G225':'ἀλήθεια',
+    'G3956':'πᾶς','G191':'ἀκούω','G1537':'ἐκ','G1398':'δουλεύω','G3303':'μέν','G3767':'οὖν',
+    'G1065':'γέ','G266':'ἁμαρτία','G846':'αὐτός','G165':'αἰών'}
+
+def sources(elb,folder,reviewed=()):
     books=json.load(open(elb))['books'][39:66]
     de={f"{code}.{c['chapter']}.{v['verse']}":re.sub(r'\(G\d+:\d+\)\s*','',v['text']).strip()
         for code,b in zip(codes,books) for c in b['chapters'] for v in c['verses']}
@@ -20,8 +25,30 @@ def sources(elb,folder):
         assert hashlib.sha256(path.read_bytes()).hexdigest()==digest
         for line in path.open():
             x=line.split('\t')
-            if len(x)<12 or 'WH' not in x[5].split('+'):continue
-            key=re.match(r'\w+\.\d+\.\d+',x[0])[0]
+            if len(x)<12:continue
+            editions=x[5].split('+')
+            primary='WH' in editions
+            if not primary and 'WH' not in x[5]+x[6]:continue
+            m=re.match(r'\w+\.\d+\.\d+',x[0])
+            if not m:continue
+            key=m[0]
+            if not primary and key not in reviewed:continue
+            if not primary and not any(re.fullmatch(r'WH[»«]\d+',e) for e in editions):
+                # Bei abweichender Wortwahl nennt TAGNT die WH-Lesart im Variantenfeld.
+                for variant in x[6].split(' ¦ '):
+                    reading,sep,versions=variant.partition(' in: ')
+                    if not sep or 'WH' not in versions.split('+'):continue
+                    forms,_,tags=reading.rpartition(' - ')
+                    forms=forms.split(' (')[0].split()
+                    tags=tags.split(' + ')
+                    assert len(forms)==len(tags),(key,variant)
+                    for form,tag in zip(forms,tags):
+                        strong,morph=tag.split('=')
+                        number='G'+str(int(re.match(r'G(\d+)',strong)[1]))
+                        gr[key].append(dict(id=x[0],gr=unicodedata.normalize('NFC',form),
+                            lemma=variant_lemmas[number],morph=morph,strong=number,quelle='TAGNT-Variante WH'))
+                    break
+                continue
             if key=='2Co.13.12' and '[13.13]' in x[0]:key='2Co.13.13'
             elif key=='2Co.13.13':key='2Co.13.14'
             elif key=='3Jn.1.15':key='3Jn.1.14'
@@ -42,7 +69,7 @@ def align_refs(gr):
 
 def analyses(de,gr):
     types['w']='Wiederholung'
-    for line in Path('nt-stellen.txt').read_text().splitlines():
+    for line in (Path('nt-stellen.txt').read_text()+'\n'+Path('nt-auswahl.txt').read_text()).splitlines():
         if not line:continue
         name,*items=line.split('|')
         key,*end=name.rstrip('ab').split('-')
@@ -95,7 +122,13 @@ def candidates(words,text):
 
 def build(elb,folder):
     out.mkdir(exist_ok=True)
-    books,de,gr=sources(elb,folder)
+    with open('nt-pruefung.csv',encoding='utf-8-sig') as f:
+        header,*decisions=csv.reader(f,delimiter=';')
+    done={r[1] for r in decisions}
+    approved={r[1] for r in decisions if r[-1]=='a'}
+    assert len(done)==len(decisions)
+    assert approved=={line.split('|')[0] for line in Path('nt-auswahl.txt').read_text().splitlines()}
+    books,de,gr=sources(elb,folder,approved)
     align_refs(gr)
     titles={k:v['name'] for k,v in zip(codes,books)}
     def ref(key):
@@ -104,7 +137,7 @@ def build(elb,folder):
     records=[]
     index=defaultdict(list)
     labels=defaultdict(Counter)
-    labels_extra={'G2906':'Geschrei','G4192':'Schmerz','G5315':'essen','G2573':'gut','G2776':'Haupt','G1137':'Ecke','G1849':'Vollmacht',
+    labels_extra={'G5460':'hell / licht','G4639':'Schatten','G3588':'der / die / das','G5259':'unter','G2906':'Geschrei','G4192':'Schmerz','G5315':'essen','G2573':'gut','G2776':'Haupt','G1137':'Ecke','G1849':'Vollmacht',
                   'G4567':'Satan','G4995':'Besonnenheit','G5485':'Gnade','G5590':'Leben / Seele',
                   'G26':'Liebe','G622':'verlieren / umkommen','G4151':'Geist','G25':'lieben','G4102':'Glaube'}
     for name,a,b,A,B,t,note,links in analyses(de,gr):
@@ -157,13 +190,31 @@ def build(elb,folder):
             words=gr.get(key,[])
             ids=list(dict.fromkeys(w['id'].split('#')[0] for w in words))
             verses.append([ref(key),key,' + '.join(ids) or 'Keine WH-Zuordnung',de[key],', '.join(index[key])])
-            if not index[key] and words:
+            if key not in done and not index[key] and words:
                 match=candidates(words,de[key])
                 if match:pending.append([ref(key),key,*match[1:]])
         stats.append([code,book['name'],len(book['chapters']),len(keys),sum(bool(index[k]) for k in keys),
                       sum(r['ref'].startswith(code+'.') for r in records),len(pending)-start])
+        reviewed={k for k in keys if k in done}
+        stats[-1].extend([len(reviewed),len(reviewed & approved),len(reviewed - approved)])
+    reasons={
+        'liste':'Aufzählung oder feste Formel ohne hinreichend deutliches paralleles Aussagenpaar.',
+        'bericht':'Die Wiederholung verbindet Teile eines Berichts oder einer Beschreibung. Ein eigenständiges Aussagenpaar ist unsicher.',
+        'rede':'Die Wiederholung erklärt sich durch die Aufnahme einer Äußerung im Dialog oder Bericht.',
+        'logik':'Die Wiederholung führt den Gedankengang fort. Ein paralleler Aufbau der Aussagen ist zu unsicher.'}
+    report=[]
+    by_id={r['ref']:r for r in records}
+    for place,key,x,y,strong,choice in decisions:
+        assert place==ref(key) and x+' '+y==de[key],key
+        assert bool(index[key])==(choice=='a'),key
+        r=by_id.get(key)
+        reason=r['grund'] if r else reasons[choice]
+        if key.startswith('Mat.1.') and not r:reason='Wiederkehrende Zeugungsformel im Stammbaum.'
+        report.append([place,key,x,y,strong,'Aufgenommen' if r else 'Nicht aufgenommen',
+                       reason,r['a'] if r else '',r['b'] if r else ''])
+    save_csv('pruefung',header[:-1]+['Entscheidung','Grund','Teil A','Teil B'],report)
     save_csv('verse',['Elb1905','ID','TAGNT','Elberfelder 1905','Zuordnungen'],verses)
-    save_csv('stand',['Buch','Titel','Kapitel','Verse','Verse mit Zuordnung','Analysen','Prüfvorschläge'],stats)
+    save_csv('stand',['Buch','Titel','Kapitel','Verse','Verse mit Zuordnung','Analysen','Prüfvorschläge','Geprüft','Aufgenommen','Nicht aufgenommen'],stats)
     save_csv('sichtung',['Stelle','ID','Vorschlag A','Vorschlag B','Wiederholte Strong-Nummern'],pending)
     print(len(de),len(records),len(names),len(pending),sum(r[4] for r in stats),Counter(p['ebene'] for r in records for p in r['paare']))
 

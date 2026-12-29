@@ -64,3 +64,27 @@ for v in read_csv('sichtung'):
 assert [lookup['Luk.1.47']['paare'][0][s]['wort'][0]['strong'] for s in 'ab']==['G5590','G4151']
 assert [lookup['Jas.2.26']['paare'][1][s]['wort'][0]['strong'] for s in 'ab']==['G4151','G2041']
 print('NT',len(verses),len(records),len(names))
+
+report=read_csv('pruefung')
+reviewed={r['ID'] for r in report}
+assert len(report)==len(reviewed)==478
+assert reviewed.isdisjoint(r['ID'] for r in read_csv('sichtung'))
+approved={r['ID'] for r in report if r['Entscheidung']=='Aufgenommen'}
+assert len(approved)==299
+assert approved=={line.split('|')[0] for line in Path('nt-auswahl.txt').read_text().splitlines()}
+for r in report:
+    key=r['ID']
+    assert r['Vorschlag A']+' '+r['Vorschlag B']==verses[key]['Elberfelder 1905']
+    assert r['Grund']
+    if key in approved:
+        assert [r['Teil A'],r['Teil B'],r['Grund']]==[lookup[key][x] for x in ('a','b','grund')]
+    else:
+        assert r['Entscheidung']=='Nicht aufgenommen' and not verses[key]['Zuordnungen']
+for s in stats:
+    keys={k for k in reviewed if k.startswith(s['Buch']+'.')}
+    assert int(s['Geprüft'])==len(keys)
+    assert int(s['Aufgenommen'])==len(keys & approved)
+    assert int(s['Nicht aufgenommen'])==len(keys - approved)
+assert any([[w['strong'] for w in p[s]['wort']] for s in 'ab']==[['G4653'],['G4639','G2288']]
+           for p in lookup['Mat.4.16']['paare'])
+assert any([p[s]['glosse'] for s in 'ab']==['Frucht','Milch'] for p in lookup['1Co.9.7']['paare'])

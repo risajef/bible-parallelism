@@ -52,7 +52,7 @@ function suggest(all=false){
   $('options').hidden=false
   return
  }
- const rank=k=>k.toLowerCase()===s||norm(names[k])===s?0:norm(names[k]).startsWith(s)?1:2
+ const rank=k=>k.toLowerCase()===s||norm(names[k])===s||(s&&norm(lemmas.get(k)||"")===s)?0:norm(names[k]).startsWith(s)?1:2
  options=[...index.keys()].filter(k=>!s||norm(names[k]).includes(s)||k.toLowerCase().includes(s)||norm(lemmas.get(k)||"").includes(s)||[...forms.get(k)].some(f=>norm(f).includes(s)))
  options.sort((a,b)=>rank(a)-rank(b)||names[a].localeCompare(names[b],'de')||Number(a.slice(1))-Number(b.slice(1)))
  $('options').innerHTML=options.map(k=>'<button type="button" data-code="'+k+'"><span>'+names[k]+heb([['',lemmas.get(k)||[...forms.get(k)][0]]])+'</span>'+tag(k)+'</button>').join('')||'<p>Kein zugeordnetes Wort. <button type="button" id="fulltext">Im Bibeltext suchen</button></p>'
@@ -141,7 +141,8 @@ if(nt){
  $('plan-scope').textContent='Neues Testament'
  $('bookcount').textContent='27 von 27 Büchern erfasst'
  $('method').textContent='Alle Verspositionen der Elberfelder 1905 sind verzeichnet. Die Auswahl der Parallelismen ist vorläufig. Die griechischen Formen folgen der Markierung für Westcott und Hort in TAGNT. Bei 17 Verspositionen fehlt eine entsprechende Lesart. Die Stellensuche verwendet die deutsche Verszählung.'
- $('downloads').innerHTML='<a href="data/nt/stand.csv">Stand je Buch · CSV</a><a href="data/nt/sichtung.csv">Weitere Vorschläge zur Prüfung · CSV</a>'
+ $('downloads').innerHTML='<a href="data/nt/stand.csv">Stand je Buch · CSV</a><a href="data/nt/pruefung.csv">Prüfbericht zu 478 Vorschlägen · CSV</a>'
+ $('review-info').textContent='Alle 478 Vorschläge wurden einzeln durch KI geprüft. 299 sind im Wortregister enthalten, 179 blieben außerhalb der Auswahl. Der Bericht enthält die Gründe und die gewählten Satzteile.'
  $('exports').innerHTML='<a href="data/nt/parallelismen.json">NT · JSON</a><a href="data/nt/parallelismen.csv">NT · CSV</a><a href="data/nt/verse.csv">Alle NT-Verse · CSV</a>'
 }
 $(nt?'nt':'at').setAttribute('aria-current','page')
@@ -296,7 +297,7 @@ $('query').onkeydown=e=>{
 $('lookup').onsubmit=e=>{e.preventDefault();if(!$('options').hidden&&options.length)choose(options[0])}
 $('filters').onchange=e=>{if(e.target.id==='book')chapters();limit=20;render()}
 $('passage').oninput=()=>{limit=20;render()}
-fetch((nt?'data/nt/':'data/')+'suche.json?v=nt1').then(res=>res.json()).then(data=>{
+fetch((nt?'data/nt/':'data/')+'suche.json?v=nt2').then(res=>res.json()).then(data=>{
  ;[names,rows]=data
  for(const r of rows)r.key=nt?r.ref:r.mt
  prepare();chapters()
