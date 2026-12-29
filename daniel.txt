@@ -1,0 +1,12 @@
+2.21a|5:6:8|setzt Könige ab~und setzt~ er gibt|g|Die gegenläufigen Handlungen betreffen dieselben Amtsträger.|5!7 absetzen/einsetzen;6=8 Könige/Könige
+2.21b|9:11:14|er gibt~und Verstand|s|Weisheit und Erkenntnis sind Gaben an entsprechend beschriebene Empfänger.|10:12 Weisheit/Verstand;11~13-14 Weise/Verständige
+2.22|5:7:10|er weiß~und bei ihm|e|Gottes Wissen umfasst selbst das Dunkel, während das Licht bei ihm wohnt.|7!8 Finsternis/Licht
+4.3a|1:3:6|Wie groß~und wie mächtig~ Sein Reich|s|Größe und Macht charakterisieren Gottes Taten.|1~4 Zeichen/Wunder;3~6 groß/mächtig
+4.3b|7:9:13|Sein Reich~und seine Herrschaft|s|Die Abfolge der Generationen veranschaulicht die Dauer der Herrschaft.|7~10 Reich/Herrschaft;9~12-13 ewig/Generation um Generation
+4.34|17:20:24|dessen Herrschaft~und dessen Reich|s|Die Reihenfolge von Reich und Herrschaft aus 4,3 wird umgekehrt.|18~21 Herrschaft/Reich;20~23-24 ewig/Generation um Generation
+6.26|23:26:29|und sein Reich~und seine Herrschaft|s|Die Unzerstörbarkeit des Reiches wird als zeitliche Dauer formuliert.|23~27 Reich/Herrschaft
+6.27|1:1:2|der da rettet~und befreit~ und Zeichen|s|Zwei aramäische Verben für Befreiung eröffnen das Bekenntnis nach Daniels Rettung.|1:2 retten/befreien
+7.14|12:17:21|seine Herrschaft~und sein Königtum|s|Zwei Verneinungen beschreiben die Beständigkeit des Königtums.|12~18 Herrschaft/Königtum;17~21 vergehen/zerstört werden
+9.7|1:3:6|Dein, o Herr~unser aber~ wie es|g|Das Gebet stellt Gottes Gerechtigkeit der eigenen Beschämung gegenüber.|3~5 Gerechtigkeit/Beschämung
+12.2|6:8:12|diese zu~und jene|g|Die Dauer ist gleich, die beiden Ausgänge sind gegensätzlich.|7~10 Leben/Schande;8=12 ewig/ewig
+12.3|4|und die, welche|s|Das Leuchten der Verständigen wird durch das Bild der Sterne entfaltet.|1~5-6 Verständige/die Vielen zur Gerechtigkeit weisen;3-4~7 Glanz der Himmelsfeste/Sterne

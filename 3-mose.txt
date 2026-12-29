@@ -1,0 +1,5 @@
+19.15|5:8:12|du sollst~und nicht die~ in Gerechtigkeit|g|Das Gebot der Unparteilichkeit umfasst Arme und Mächtige.|8!12 Geringer/Großer;7=11 Person/Person
+19.17|1:5:9|Du sollst~Du sollst deinen Nächsten~ damit|e|Dem verborgenen Hass steht die offene Zurechtweisung gegenüber.|4~9 Bruder/Nächster;2~7 hassen/zurechtweisen
+24.20|4:6:9|Auge~Zahn~ wie er|w|Die gleiche Rechtsformel wird auf zwei Körperteile angewendet.|4~7 Auge/Zahn;6~9 Auge/Zahn
+26.8|1:4:8|und fünf~und hundert~ und eure|k|Die Zahl der Verfolgten steigt stärker als die der Verfolger.|1=8 jagen/jagen;3~5 fünf/hundert;4~7 hundert/zehntausend
+26.29|3|und das Fleisch|w|Das Verb essen rahmt die beiden gleich gebauten Aussagen ein.|1=6 essen/essen;2=4 Fleisch/Fleisch;3~5 Söhne/Töchter

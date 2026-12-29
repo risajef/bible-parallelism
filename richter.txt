@@ -1,0 +1,17 @@
+5.3a|1:2:4|Höret~horchet~ Ich will|s|Die Aufforderung zum Hören gilt den Herrschern.|1:3 hören/horchen;2~4 Könige/Fürsten
+5.3b|5:8:12|Ich will~und spielen|e|Gesang und Musik richten sich an denselben Gott.|8~9 singen/spielen;6=10 Jehova/Jehova
+5.4a|2:3:6|Als du~als du einher~ da erzitterte|s|Seir wird über das Gebiet Edoms beschrieben.|2~4 ausziehen/einherschreiten;3~6 Seir/Edom
+5.4b|9:11:15|auch troffen die Himmel~auch troffen die Wolken|p|Die Wolken konkretisieren den tropfenden Himmel.|10~13 Himmel/Wolken;11=14 tropfen/tropfen
+5.7|5:7:10|bis ich, Debora~bis ich aufstand|p|Debora beschreibt ihre Rolle in Israel als Mutter.|6=8 aufstehen/aufstehen;7~9 Debora/Mutter
+5.12|1:3:7|Wache auf~Wache auf, wache auf, sprich~ Mache dich|k|Der doppelte Weckruf mündet in den Auftrag zum Lied.|1=4 aufwachen/aufwachen;2=5 aufwachen/aufwachen
+5.20|3|von ihren Bahnen|p|Die Bahnen der Sterne präzisieren den Ort des Kampfes.|2~5 Himmel/Bahnen;3=6 streiten/streiten
+5.24|6|vor Weibern in|w|Der wiederholte Segen rahmt Jaels Namen ein.|1=9 gesegnet/gesegnet;2=7 Frauen/Frauen
+5.25a|1:2:4|Wasser~Milch gab~ in einer|e|Die Antwort Jaels weicht vom erbetenen Getränk ab.|1~3 Wasser/Milch;2~4 verlangen/geben
+5.25b|3:4:8|Milch gab~in einer|p|Die zweite Beschreibung ergänzt das Gefäß und die Art der Milch.|3~8 Milch/geronnene Milch;4:7 geben/reichen
+5.26|1:3:6|Ihre Hand~und ihre Rechte~ und sie hämmerte|e|Der Griff nach dem Pflock wird durch den Griff zum Hammer ergänzt.|1~4 Hand/Rechte;2~5 Pflock/Hammer
+5.27|1:5:9|Zwischen ihren~zwischen ihren~ da, wo|w|Der verkürzte zweite Durchgang wiederholt Siseras Sturz.|2=7 Füße/Füße;3=8 sich krümmen/sich krümmen;4=9 fallen/fallen
+5.28|9:12:16|Warum zaudert~Warum zögern|s|Die Mutter wiederholt ihre Frage nach der verspäteten Rückkehr.|10:14 zaudern/zögern;11~16 Wagen/Gespanne
+5.31|1:5:9|Also mögen~Aber die~ Und das Land|g|Dem Ende der Feinde steht die aufgehende Sonne als Bild für die Liebenden gegenüber.|4!6 Feinde/Liebende;2~7 umkommen/aufgehen
+14.14|3:5:8|Aus dem Fresser~und aus dem~ Und sie vermochten|s|Beide Hälften des Rätsels beschreiben den Löwen und den Honig.|3~6 Fresser/Starker;4=7 herauskommen/herauskommen;5~8 Fraß/Süßigkeit
+14.18|10:12:15|Was ist süßer~Und was ist~ Und er sprach|e|Die Antwort kehrt die Reihenfolge der Bilder aus Vers 14 um.|11~14 süß/stark;12~15 Honig/Löwe
+4.8|4:7:13|Wenn du~wenn du aber|g|Barak wiederholt Bedingung und Antwort in verneinter Form.|5=10 gehen/gehen;7:13 gehen/gehen

@@ -50,6 +50,22 @@ function suggest(all=false){
  $('options').hidden=false
 }
 const books=[
+ ['Gen', '1. Mose', 50, '1.533', '1mose|1mos|gen|genesis'],
+ ['Lev', '3. Mose', 27, '859', '3mose|3mos|lev|levitikus'],
+ ['Num', '4. Mose', 36, '1.288', '4mose|4mos|num|numeri'],
+ ['Josh', 'Josua', 24, '658', 'josua|josh|jos'],
+ ['Judg', 'Richter', 21, '618', 'richter|ri|judg'],
+ ['Ruth', 'Rut', 4, '85', 'rut|ruth|rt'],
+ ['1Sam', '1. Samuel', 31, '810', '1samuel|1sam'],
+ ['1Kgs', '1. Könige', 22, '816', '1könige|1kön|1koen|1kgs'],
+ ['2Kgs', '2. Könige', 25, '719', '2könige|2kön|2koen|2kgs'],
+ ['1Chr', '1. Chronik', 29, '942', '1chronik|1chr'],
+ ['2Chr', '2. Chronik', 36, '822', '2chronik|2chr'],
+ ['Ezra', 'Esra', 10, '280', 'esra|ezra|esr'],
+ ['Neh', 'Nehemia', 13, '406', 'nehemia|neh'],
+ ['Esth', 'Ester', 10, '167', 'ester|esther|est|esth'],
+ ['Dan', 'Daniel', 12, '357', 'daniel|dan'],
+
  ['Deut','5. Mose',34,'959','5mose|5mos|deut|dtn|deuteronomium'],
  ['Exod','2. Mose',40,'1.213','2mose|2mos|exod|ex|exodus'],
  ['2Sam','2. Samuel',24,'695','2samuel|2sam'],
@@ -75,6 +91,9 @@ const books=[
  ['Ps','Psalmen',150,'2.461','psalmen|psalm|ps'],
  ['Prov','Sprüche',31,'915','sprüche|spr'],
  ]
+const canon='Gen Exod Lev Num Deut Josh Judg Ruth 1Sam 2Sam 1Kgs 2Kgs 1Chr 2Chr Ezra Neh Esth Job Ps Prov Eccl Song Isa Jer Lam Ezek Dan Hos Joel Amos Obad Jonah Mic Nah Hab Zeph Hag Zech Mal'.split(' ')
+books.sort(([a],[b])=>canon.indexOf(a)-canon.indexOf(b))
+for(const [code] of books)$('book').append($('book').querySelector('option[value="'+code+'"]'))
 const aliases=new Map(books.flatMap(([id,,,,forms])=>forms.split('|').map(name=>[name,id])))
 function chapters(){
  const b=$('book').value
@@ -144,7 +163,7 @@ function wordView(){
  $('result').innerHTML=html
 }
 function verseView(){
- const s=norm($('passage').value.trim()),match=/^(?:([25]?[a-zäöü]+)\.?\s*)?(\d+)(?:[,.:]\s*(\d+))?$/.exec(s.replace(/^([25])\.?\s*(?=[a-zäöü])/,'$1'))
+ const s=norm($('passage').value.trim()),match=/^(?:([1-5]?[a-zäöü]+)\.?\s*)?(\d+)(?:[,.:]\s*(\d+))?$/.exec(s.replace(/^([1-5])\.?\s*(?=[a-zäöü])/,'$1'))
  const ref=match&&(!match[1]||aliases.has(match[1]))?match:null
  if(ref&&aliases.get(ref[1])==='Obad'&&!ref[3]){
   ref[3]=ref[2]
@@ -176,7 +195,7 @@ function clearFilters(){
 function route(){
  const h=location.hash.slice(1)
  const k=h.split('/')[1]
- if(h.startsWith('wort/')&&index.has(k))chosen=k
+ if(h.startsWith('wort/')&&index.has(k)&&chosen!==k){choose(k);return}
  $('query').value=names[chosen]+' · '+chosen
  setView(['plan','verses'].includes(h)?h:'words')
 }
@@ -210,13 +229,17 @@ $('query').onkeydown=e=>{
 $('lookup').onsubmit=e=>{e.preventDefault();if(!$('options').hidden&&options.length)choose(options[0])}
 $('filters').onchange=e=>{if(e.target.id==='book')chapters();limit=20;render()}
 $('passage').oninput=()=>{limit=20;render()}
-fetch('data/suche.json?v=lieder1').then(res=>res.json()).then(data=>{
+fetch('data/suche.json?v=at39').then(res=>res.json()).then(data=>{
  ;[names,rows]=data
  prepare();chapters()
+ const covered=rs=>new Set(rs.flatMap(r=>r.refs.map(n=>r.chap+'.'+n))).size
+ const fmt=n=>n.toLocaleString('de-DE')
+ const total=books.reduce((sum,[,,,v])=>sum+Number(v.replace('.','')),0)
+ $('coverage').textContent=fmt(covered(rows))+' von '+fmt(total)+' Versen mit mindestens einer Zuordnung · '+fmt(rows.length)+' Analysen · '+fmt(index.size)+' Strong-Nummern'
  $('totals').innerHTML=books.map(([k,title,ch,v])=>{
  const amount=ch+(k==='Ps'?' Psalmen':' Kapitel')+' · '+v+' Verse'
  const rs=rows.filter(r=>r.book===k)
- return '<div><b>'+title+' · Erster Durchgang abgeschlossen</b><br>'+amount+'<br>'+rs.length+' Kandidaten · '+rs.filter(r=>r.refs.length>1).length+' versübergreifend · '+rs.filter(r=>r.methode==='Einzelanalyse').length+' Einzelanalysen<br><small>Sicherheit '+['hoch','mittel','niedrig'].map(x=>x+' '+rs.filter(r=>r.sicherheit===x).length).join(' · ')+'</small></div>'
+ return '<div><b>'+title+'</b><br>'+amount+' · '+fmt(covered(rs))+' mit Zuordnung'+'<br>'+rs.length+' Kandidaten · '+rs.filter(r=>r.refs.length>1).length+' versübergreifend · '+rs.filter(r=>r.methode==='Einzelanalyse').length+' Einzelanalysen<br><small>Sicherheit '+['hoch','mittel','niedrig'].map(x=>x+' '+rs.filter(r=>r.sicherheit===x).length).join(' · ')+'</small></div>'
  }).join('')
  $('query').placeholder=index.size+' Wörter · Deutsch oder Strong-Nummer';
  $('loading').hidden=true;document.querySelector('main').hidden=false

@@ -1,0 +1,11 @@
+16.8|1:2:4|Preiset~rufet~ machet|e|Der Aufruf zum Lob geht in die Anrufung des Namens über.|1~3 preisen/anrufen;2~4 Jehova/Name
+16.9|1:2:4|Singet~singet ihm Psalmen~ sinnet|s|Der zweite Aufruf nennt die musikalische Form des Lobes.|1:3 singen/Psalmen singen
+16.11|3|suchet|s|Die Suche nach Gott wird als Suche nach seinem Angesicht beschrieben.|1:4 trachten/suchen;2~5 Jehova/Angesicht
+16.16|4|und seines Eides|e|Der Bund mit Abraham wird durch den Eid an Isaak fortgeführt.|4~6 Abraham/Isaak
+16.22|3|und meinen|s|Beide Verbote schützen dieselben Menschen unter zwei Bezeichnungen.|2~6 antasten/Übles tun;3~4 Gesalbte/Propheten
+16.23|4|Verkündet|e|Das Lied soll Gottes Rettung bekannt machen.|1~5 singen/verkünden
+16.24|4|unter allen|s|Die Wundertaten zeigen den Völkern Gottes Herrlichkeit.|2:6 Nationen/Völker;4~7 Herrlichkeit/Wundertaten
+16.27|3|Stärke und|e|Zwei Wortpaare beschreiben die Gegenwart Gottes.|1~4 Majestät/Stärke;2~5 Pracht/Freude;3~6 Angesicht/Wohnstätte
+16.31|1:2:4|Es freue~und es frohlocke~ Und man|s|Himmel und Erde stimmen gemeinsam in den Jubel ein.|1:3 sich freuen/frohlocken;2~4 Himmel/Erde
+16.32|3|Es frohlocke|s|Das Brausen des Meeres entspricht dem Jubel des Feldes.|1~4 brausen/frohlocken;2~5 Meer/Gefilde
+29.12|7:9:13|und in deiner Hand sind~und in deiner Hand ist|p|Stärke zeigt sich darin, andere stark zu machen.|7=10 Hand/Hand;9~12 Stärke/stark machen

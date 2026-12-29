@@ -4,6 +4,38 @@
 
 Untersucht werden Parallelismen innerhalb von Versen und zwischen benachbarten Versen sowie bei wiederkehrenden Formulierungen über größere Abstände. Eine Zuordnung gilt für die konkrete Stelle. Auch in antithetischen Versen können zwei Wörter dieselbe Rolle spielen, ohne Gegensätze zu sein.
 
+## Erster Durchgang durch alle 39 Bücher
+
+Die [Übersicht](data/stand.csv) zählt 23.145 Verse der Elberfelder 1905. Für 5.761 Verse gibt es mindestens eine Zuordnung. Die 5.937 Analysen umfassen auch Verspaare und mehrere Gliederungen einzelner Verse. Das Verzeichnis ist vollständig, die Auswahl der Parallelismen ist vorläufig und fachlich ungeprüft.
+
+Die letzten 15 Bücher umfassen 10.360 Verse. Die 140 neu erfassten Analysen enthalten 277 Wortpaare und 17 Zuordnungen mit Wortgruppen. Schwerpunkte sind Jakobs Segen, Bileams Sprüche, Deboras Lied, Hannas Gebet und die aramäischen Lobpreisungen in Daniel.
+
+| Buch | Verse | Verse mit Zuordnung | Analysen |
+|---|---:|---:|---:|
+| [1. Mose](data/1-mose-verse.csv) | 1533 | 19 | 23 |
+| [3. Mose](data/3-mose-verse.csv) | 859 | 5 | 5 |
+| [4. Mose](data/4-mose-verse.csv) | 1288 | 13 | 14 |
+| [Josua](data/josua-verse.csv) | 658 | 5 | 5 |
+| [Richter](data/richter-verse.csv) | 618 | 14 | 17 |
+| [Rut](data/rut-verse.csv) | 85 | 4 | 5 |
+| [1. Samuel](data/1-samuel-verse.csv) | 810 | 12 | 14 |
+| [1. Könige](data/1-könige-verse.csv) | 816 | 5 | 5 |
+| [2. Könige](data/2-könige-verse.csv) | 719 | 5 | 5 |
+| [1. Chronik](data/1-chronik-verse.csv) | 942 | 11 | 11 |
+| [2. Chronik](data/2-chronik-verse.csv) | 822 | 8 | 8 |
+| [Esra](data/esra-verse.csv) | 280 | 5 | 5 |
+| [Nehemia](data/nehemia-verse.csv) | 406 | 7 | 7 |
+| [Ester](data/ester-verse.csv) | 167 | 3 | 4 |
+| [Daniel](data/daniel-verse.csv) | 357 | 10 | 12 |
+
+In 4. Mose 24,17 stehen [Stern und Zepter](https://retoweber.info/bible-parallelism/#wort/H3556) für kommende Herrschaft. In Richter 5,25 entspricht der Bitte um Wasser die Gabe von Milch. Solche Beziehungen gelten für den jeweiligen Kontext.
+
+Die Versverzeichnisse nennen bei 4. Mose 26,1, 1. Samuel 20,42, 1. Könige 22,43 und 1. Chronik 12,4 jeweils zwei MT-Stellen. Bei Nehemia 7,68 fehlt ein entsprechender OSHB-Vers. Das MT-Feld bleibt leer. Ab 7,69 wird die verschobene Zählung berücksichtigt. Daniel 4,3 entspricht MT 3,33.
+
+### Zusätzliche Sichtung
+
+Beim Build durchsucht sichtung.py die 39 Verzeichnisse nach weiteren möglichen Paaren. Bei bisher unbelegten Versen mit eindeutiger MT-Referenz und höchstens 22 Wörtern im Ausgangstext sucht es nach einem Einschnitt und mindestens zwei lexikalischen Verbindungen, darunter mindestens eine über bloße Wiederholung hinaus. Die [311 Prüfvorschläge](data/sichtung.csv) können auch unpassende Trennungen, Aufzählungen oder bloße Erzählfolgen enthalten. Sie werden getrennt von der Wortsuche geführt.
+
 ## Quellen
 
 * [Open Scriptures Hebrew Bible](https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901), Daniel Owens und David Troidl, Westminster Leningrad Codex, Christopher V. Kimball. Wortformen ohne Trennschrägstriche, OSHB-Lemmata zu Strong-Nummern normalisiert. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
@@ -11,9 +43,9 @@ Untersucht werden Parallelismen innerhalb von Versen und zwischen benachbarten V
 
 ## Wortverzeichnis
 
-[Wörter auswählen](https://retoweber.info/bible-parallelism/#wort/H6666) · [Bibelstellen](https://retoweber.info/bible-parallelism/#verses) · [Arbeitsplan](https://retoweber.info/bible-parallelism/#plan)
+[Wörter auswählen](https://retoweber.info/bible-parallelism/#wort/H6666) · [Bibelstellen](https://retoweber.info/bible-parallelism/#verses) · [Stand je Buch](https://retoweber.info/bible-parallelism/#plan)
 
-Die Startseite gruppiert 1.651 auswählbare Strong-Nummern aus 24 Büchern nach ihren belegten Beziehungen. Deutsch ist voreingestellt. Hebräische Wortformen können eingeblendet werden. Die Formen stammen aus den Belegen und sind keine normalisierten Wörterbucheinträge. Die deutschen Stichwörter sind kontextabhängige Kurzglossen. Die Suche liest Zuordnungen in beiden Richtungen und zählt jede Belegstelle je Gruppe einmal. Die Kategorien unterscheiden sich nach Kontext. Eine Wortgruppe wird zusammen angezeigt und nicht in ungesicherte Einzelpaare aufgelöst. Eine reine grammatische Übereinstimmung, ein Zusatz ohne Gegenstück oder das Vorkommen im selben Fragment erzeugen keine Wortbeziehung.
+Die Startseite gruppiert 1.740 auswählbare Strong-Nummern aus 39 Büchern nach ihren belegten Beziehungen. Deutsch ist voreingestellt. Hebräische und aramäische Wortformen können eingeblendet werden. Die Formen stammen aus den Belegen und sind keine normalisierten Wörterbucheinträge. Die deutschen Stichwörter sind kontextabhängige Kurzglossen. Die Suche liest Zuordnungen in beiden Richtungen und zählt jede Belegstelle je Gruppe einmal. Die Kategorien unterscheiden sich nach Kontext. Eine Wortgruppe wird zusammen angezeigt und nicht in ungesicherte Einzelpaare aufgelöst. Eine reine grammatische Übereinstimmung, ein Zusatz ohne Gegenstück oder das Vorkommen im selben Fragment erzeugen keine Wortbeziehung.
 
 ## 5. Mose, 2. Mose und 2. Samuel
 
@@ -153,10 +185,6 @@ Im [Versverzeichnis](data/psalmen-verse.csv) sind alle 2.461 Verse der deutschen
 Die Zuordnung berücksichtigt die Überschriften in der hebräischen Zählung und die Teilung von MT Psalm 13,6 in zwei deutsche Verse. In der Suche gilt die Nummerierung der deutschen GetBible-Datei. Die OSHB-Stelle steht jeweils beim Beleg. Die maschinelle Gliederung orientiert sich an hebräischen Akzenten und sucht in der deutschen Ausgabe eine nahe gelegene Satzgrenze. Die Zuordnung ist bei freier Wortfolge, mehrgliedrigen Versen, Anreden und Auslassungen besonders unsicher. Das Wortregister beruht auf Lemmata, Vergleichslisten und Einzelanalysen. Die maschinellen Hinweise sind keine fachlich geprüften Befunde.
 
 Die Eingaben stehen in psalm-details.txt, psalm-paare.txt und psalm-lexikon.txt. Wortpositionen in den Detailzeilen beziehen sich auf den zugeordneten hebräischen Vers einschließlich eingebetteter Überschriften. glossen.txt ergänzt deutsche Stichwörter für das Verzeichnis. Die Dateien suche.json und woerter.json entstehen zusammen mit den Exporten bei jedem Build.
-
-### Weitere Bücher
-
-Vorgesehen sind 1. Mose, 4. Mose und Richter. Die Reihenfolge richtet sich nach dem erwarteten Ertrag aus dichterischen Passagen und der Vielfalt der Parallelformen. Die Liste beschreibt den Plan, es läuft kein automatischer Folgeauftrag.
 
 ## Sprüche 1–31
 

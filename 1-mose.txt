@@ -1,0 +1,23 @@
+1.27|1:5:9|Und Gott~im Bilde~ Mann und|w|Schaffen und Bild kehren in umgekehrter Reihenfolge wieder.|1=8 schaffen/schaffen;2=7 Gott/Gott;5=6 Bild/Bild
+2.23|5:6:8|Gebein von~und Fleisch~ diese soll|s|Gebein und Fleisch drücken zusammen körperliche Zugehörigkeit aus.|5~7 Gebein/Fleisch;6~8 Gebeine/Fleisch
+4.23a|4:7:11|Ada und~Weiber Lamechs~ Einen Mann|s|Die Namen werden durch die gemeinsame Anrede ersetzt.|6:10 hören/horchen;7~11 Stimme/Rede
+4.23b|12:15:17|Einen Mann~und einen Jüngling|s|Im zweiten Glied bleibt das Verb unausgesprochen.|13~16 Mann/Jüngling;15:17 Wunde/Strieme
+4.24|4|so Lamech|k|Lamech steigert Kains siebenfache Rache auf das Siebenundsiebzigfache.|4~5 Kain/Lamech;2~6-7 siebenfach/siebenundsiebzigfach
+9.6|1:3:6|Wer Menschenblut~durch den Menschen~ denn im|f|Die hebräische Folge vergießen, Blut, Mensch wird genau umgekehrt.|1=6 vergießen/vergossen werden;2=5 Blut/Blut;3=4 Mensch/Mensch
+12.3|1:2:4|Und ich will~und wer dir~ und in dir|g|Segen und Fluch werden jeweils erwidert. Die Reihenfolge der Handelnden wechselt.|1!4 segnen/verfluchen;2!3 segnen/fluchen
+27.29a|1:2:5|Völker~und Völkerschaften~ Sei Herr|s|Die Verbeugung macht den Dienst sichtbar.|2:5 Völker/Völkerschaften;1~3 dienen/sich niederbeugen
+27.29b|13:14:16|Wer dir flucht~und wer dich|g|Fluch und Segen kehren zu den Sprechern zurück.|13!15 fluchen/segnen;14!16 verflucht/gesegnet
+49.2|4|und höret auf|w|Jakob und Israel bezeichnen hier den Vater, der seine Söhne ruft.|2=5 hören/hören;4~7 Jakob/Israel
+49.6|1:4:8|Meine Seele~meine Ehre~ Denn in|s|Jakob verweigert die Teilnahme mit zwei Bezeichnungen für sich selbst.|4~8 Seele/Ehre;1~5 Rat/Versammlung;3~7 kommen/sich vereinigen
+49.7a|1:4:7|Verflucht~und ihr Grimm~ Ich werde|s|Zwei Bezeichnungen für den Zorn werden durch seine Härte erläutert.|2:5 Zorn/Grimm;4~7 gewalttätig/grausam
+49.7b|8:9:11|Ich werde~und sie zerstreuen|s|Jakob und Israel stehen hier für das Volk, in dem die Brüder verstreut werden.|8:10 verteilen/zerstreuen;9~11 Jakob/Israel
+49.10|1:4:7|Nicht weichen~noch der~ bis Schilo|s|Zepter und Stab bezeichnen die Herrschaft Judas.|3~5 Zepter/Herrscherstab
+49.11a|1:3:6|Er bindet~und an die~ er wäscht|p|Die Rebe wird genauer bestimmt und das Füllen über seine Mutter bezeichnet.|2~4 Weinstock/Edelrebe;3~5-6 Eselsfüllen/Junges der Eselin
+49.11b|7:9:12|er wäscht~und im Blute|s|Das Blut der Trauben ist ein Bild für den Wein.|8~10-11 Wein/Blut der Trauben;9:12 Kleid/Gewand
+49.12|3|und weiß|e|Zwei Körperteile stehen jeweils mit einem Getränk in Verbindung.|2~5 Augen/Zähne;3~6 Wein/Milch
+49.17|1:5:8|Dan wird~eine Hornotter~ die da|p|Die zweite Zeile benennt die Schlange genauer.|3~6 Schlange/Hornotter;5:8 Weg/Pfad
+49.25|7:9:13|mit Segnungen des Himmels~mit Segnungen der Tiefe~ mit Segnungen der Brüste|e|Höhe und Tiefe umspannen die Quellen des Segens.|7=10 Segnungen/Segnungen;8~11 Himmel/Tiefe;9!13 oben/unten
+49.27|4:6:9|am Morgen~und am Abend|e|Morgen und Abend rahmen die beiden Handlungen am Raub.|4!7 Morgen/Abend;5~8 verzehren/verteilen;6:9 Raub/Beute
+11.1|4:5:7|eine Sprache~und einerlei|s|Die gemeinsame Sprache wird durch gemeinsame Worte beschrieben.|4~6 Sprache/Worte;5=7 eine/einerlei
+21.1|6|und Jehova tat|s|Beide Glieder betonen die Übereinstimmung von Zusage und Handeln an Sara.|1=8 Jehova/Jehova;4=9 Sara/Sara;6:11 sagen/reden;2~7 heimsuchen/tun
+50.20|1:4:7|Ihr zwar~Gott aber~ auf daß|g|Dasselbe Verb für das Planen verbindet zwei entgegengesetzte Absichten.|2=6 im Sinn haben/im Sinn haben;4!7 Böses/Gutes

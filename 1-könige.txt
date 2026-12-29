@@ -1,0 +1,5 @@
+8.13|5|eine Stätte|s|Das gebaute Haus wird als dauerhafter Wohnort beschrieben.|3:6 Haus/Stätte;4~7 Wohnung/Sitz
+8.27|7:12:18|Siehe, die~wieviel weniger|k|Vom weiten Himmel schließt Salomo auf den begrenzten Tempel.|8~15 Himmel/Haus
+8.32|8:12:17|indem du den Schuldigen~und indem|g|Die Urteilssprüche spiegeln die gegensätzliche Stellung der Prozessparteien.|8!13 schuldig sprechen/gerecht sprechen;9!14 Schuldiger/Gerechter;10=15 geben/geben
+12.11|11:14:18|mein Vater hat euch mit~ich aber will euch mit|k|Rehabeam steigert die Drohung seines Vaters durch das Bild der Skorpione.|12=16 züchtigen/züchtigen;14~18 Geißeln/Skorpione
+18.21|14:18:22|Wenn Jehova~wenn aber~ Und das Volk|g|Dieselbe Aufforderung zur Nachfolge stellt zwei konkurrierende Ansprüche nebeneinander.|15~20 Jehova/Baal;17=21 gehen/gehen

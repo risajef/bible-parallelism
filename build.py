@@ -46,9 +46,27 @@ for code,title,i,count in [('Song','Hohelied',21,117),('Amos','Amos',29,146),('H
                            ('Joel','Joel',28,73),('Nah','Nahum',33,47),('Zeph','Zephanja',35,53),
                            ('Obad','Obadja',30,21),('Jonah','Jona',31,48),('Zech','Sacharja',37,211),
                            ('Hag','Haggai',36,38),('Mal','Maleachi',38,55),('Ezek','Hesekiel',25,1273),
-                           ('Deut','5. Mose',4,959),('Exod','2. Mose',1,1213),('2Sam','2. Samuel',9,695)]:
+                           ('Deut','5. Mose',4,959),('Exod','2. Mose',1,1213),('2Sam','2. Samuel',9,695),
+                           ('Gen', '1. Mose', 0, 1533),
+                           ('Lev', '3. Mose', 2, 859),
+                           ('Num', '4. Mose', 3, 1288),
+                           ('Josh', 'Josua', 5, 658),
+                           ('Judg', 'Richter', 6, 618),
+                           ('Ruth', 'Rut', 7, 85),
+                           ('1Sam', '1. Samuel', 8, 810),
+                           ('1Kgs', '1. Könige', 10, 816),
+                           ('2Kgs', '2. Könige', 11, 719),
+                           ('1Chr', '1. Chronik', 12, 942),
+                           ('2Chr', '2. Chronik', 13, 822),
+                           ('Ezra', 'Esra', 14, 280),
+                           ('Neh', 'Nehemia', 15, 406),
+                           ('Esth', 'Ester', 16, 167),
+                           ('Dan', 'Daniel', 26, 357)]:
     root=ET.fromstring(z.read(z.namelist()[0]+'wlc/'+code+'.xml'))
     books.append((code,title,count,b[i],root))
 expand(D,b[19],ET.fromstring(z.read(z.namelist()[0]+'wlc/Prov.xml')),b[18],ET.fromstring(z.read(z.namelist()[0]+'wlc/Ps.xml')),b[17],ET.fromstring(z.read(z.namelist()[0]+'wlc/Job.xml')),b[22],ET.fromstring(z.read(z.namelist()[0]+'wlc/Isa.xml')),b[24],ET.fromstring(z.read(z.namelist()[0]+'wlc/Lam.xml')),books)
 from wordindex import build
 build(D)
+
+from sichtung import scan
+scan(z)

@@ -15,16 +15,27 @@ def add_book(data,code,title,count,book,root):
             heb[key].append(dict(id=w.get('id'),lemma=w.get('lemma'),morph=w.get('morph',''),
                                  he=w.text.replace('/',''),strong='H'+m.group() if m else ''))
     de={(c['chapter'],v['verse']):v['text'].strip() for c in book['chapters'] for v in c['verses']}
-    assert len(de)==len(heb)==count
-    refs=dict(zip(de,heb))
+    assert len(de)==count
+    # Mehrere MT-Verse in einem deutschen Vers. Neh 7,68 fehlt in der OSHB.
+    groups=[[key] for key in heb]
+    for first in {'Num':['Num.25.19'],'1Sam':['1Sam.20.42'],
+                  '1Kgs':['1Kgs.22.43'],'1Chr':['1Chr.12.4']}.get(code,[]):
+        j=groups.index([first])
+        groups[j].extend(groups.pop(j+1))
+    if code=='Neh':groups.insert(groups.index(['Neh.7.68']),[])
+    assert len(groups)==count
+    refs={k:' + '.join(group) for k,group in zip(de,groups)}
+    for group in groups:
+        if len(group)!=1:heb[' + '.join(group)]=[w for key in group for w in heb[key]]
     for k,text in de.items():
         marker=re.match(r'^\(H(\d+):(\d+)\)\s*',text)
         if marker:
             # In Prediger 6,12 steht irrtümlich H6:11, obwohl beide Texte
             # dieselbe Frage in Vers 12 haben.
-            if (code,k)!=('Eccl',(6,12)):
+            if (code,k) not in [('Eccl',(6,12)),('2Kgs',(12,1))]:
                 assert refs[k]==f'{code}.{marker[1]}.{marker[2]}',(k,refs[k],text)
             de[k]=text[marker.end():]
+        if code in ('Num','1Sam','1Kgs','2Kgs'):de[k]=re.sub(r'\(H\d+:\d+\)\s*','',de[k])
     index=defaultdict(list)
     def add(k,a,b,A,B,t,note,links,method,conf,end=None,suffix=''):
         key=refs[k]+suffix
@@ -70,6 +81,7 @@ def add_book(data,code,title,count,book,root):
         'Mic':'6.1'
     }
     for k,text in de.items():
+        if code in ('Gen', 'Lev', 'Num', 'Josh', 'Judg', 'Ruth', '1Sam', '1Kgs', '2Kgs', '1Chr', '2Chr', 'Ezra', 'Neh', 'Esth', 'Dan'):continue
         if refs[k].split('.',1)[1] in skip.get(code,'').split():continue
         words=heb[refs[k]]
         if code=='Amos' and 'Wegen drei Freveltaten' in text:

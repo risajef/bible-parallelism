@@ -1,0 +1,7 @@
+4.17|6:9:12|mit der einen~während die andere|e|Die beiden Hände der Arbeiter stehen für Bau und Verteidigung.|9~12 Werk/Waffe;6=10 eine/andere
+8.10|4:5:7|esset~und trinket~ und sendet|e|Speise und Getränk gehören zur gemeinsamen Feier.|4~6 essen/trinken;5~7 Fettes/Süßes
+9.12|1:4:7|Und in einer~und in einer~ um ihnen|e|Wolke und Feuer sind die Zeichen der Führung bei Tag und Nacht.|1=5 Säule/Säule;2~6 Wolke/Feuer;4!7 Tag/Nacht
+9.19|7:15:26|Die Wolkensäule~noch die|e|Der Weg verbindet die Führung am Tag mit der Beleuchtung bei Nacht.|8=17 Säule/Säule;9~18 Wolke/Feuer;13!19 Tag/Nacht;14~20 leiten/erleuchten;15=23 Weg/Weg
+9.20|5:8:12|und dein Manna~und du gabst ihnen Wasser|s|Die verneinte Verweigerung und die Gabe beschreiben Gottes Versorgung.|5~9 Manna/Wasser;7!10 versagen/geben;8~12 Mund/Durst
+9.36|4|und das Land|w|Die wiederholte Klage über Knechtschaft umrahmt die Erinnerung an das geschenkte Land.|4=16 Knechte/Knechte
+10.30|6|noch ihre|e|Die Verpflichtung der Gemeinschaft erfasst beide Richtungen der Heirat.|3!10 geben/nehmen;4=8 Töchter/Töchter

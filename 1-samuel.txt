@@ -1,0 +1,14 @@
+2.1|4:6:9|Es frohlockt~erhöht ist~ mein Mund|s|Hanna beschreibt Freude und neue Stärke durch Herz und Horn.|5~8 Herz/Horn;4~7 frohlocken/erhöht sein;6=9 Jehova/Jehova
+2.2|6|und kein Fels|s|Der Fels ist ein Bild für die Einzigartigkeit Gottes.|3~9 Jehova/Gott;1=7 keiner/kein
+2.4|3|und die Strauchelnden|g|Die zuvor Starken verlieren ihre Waffen, die Schwachen gewinnen Kraft.|2!4 Helden/Strauchelnde;1~6 Bogen/Kraft
+2.5a|1:3:5|Die satt~und die hungrig~ sogar|g|Die bisherigen Verhältnisse bei der Versorgung mit Brot kehren sich um.|1!4 satt/hungrig
+2.5b|6:9:12|sogar die~und die Kinderreiche|g|Die kinderlose und die kinderreiche Frau erleben eine Umkehr ihres Geschicks.|7!10-11 Unfruchtbare/Kinderreiche;8~12 gebären/dahinwelken
+2.6|3|er führt|s|Tod und Leben werden als Bewegung in die Unterwelt und aus ihr heraus beschrieben.|2~4-5 töten/in den Scheol hinabführen;3~6 lebendig machen/heraufführen
+2.7|3|er erniedrigt|s|Die wirtschaftlichen Gegensätze erscheinen als Bewegung im gesellschaftlichen Rang.|2~4 arm machen/erniedrigen;3~6 reich machen/erhöhen
+2.8|1:3:6|Er hebt~aus dem Kote~ um sie|s|Staub und Schmutz bezeichnen die niedrige Lage des Armen.|1:5 emporheben/erhöhen;2~4 Staub/Kot;3:6 Geringer/Armer
+2.9|1:3:6|Die Füße~aber die~ denn nicht|g|Bewahrung und Verstummen betreffen entgegengesetzte Gruppen.|2!4 Fromme/Gesetzlose
+2.10|11:13:16|und Macht~und erhöhen|s|Das erhöhte Horn veranschaulicht die Macht des Königs.|12~15 Macht/Horn;13~16 König/Gesalbter;11~14 geben/erhöhen
+15.22|10:13:16|Siehe, Gehorchen~Aufmerken|s|Der Gehorsam wird durch aufmerksames Hören und das Opfer durch seinen kostbaren Anteil erläutert.|11~14 gehorchen/aufmerken;12~15-16 Schlachtopfer/Fett der Widder
+15.23a|1:4:7|Denn wie~und der Eigenwille~ Weil du|v|Zwei Formen des Ungehorsams werden mit verbotenen Kultpraktiken verglichen.|4~7 Widerspenstigkeit/Eigenwille;3~6 Wahrsagerei/Götzendienst
+15.23b|8:12:14|Weil du~so hat er|f|Beim zweiten Verwerfen wird Saul vom Handelnden zum Betroffenen.|9=13 verwerfen/verwerfen
+18.7|5:7:9|Saul hat~und David|k|Die Sängerinnen steigern die Zahl für David um das Zehnfache.|6~8 Saul/David;7~9 Tausende/Zehntausende
