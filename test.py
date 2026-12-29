@@ -243,3 +243,33 @@ for file,ref,mt in [
     assert next(v['MT'] for v in rows(file+'-verse') if v['Elb1905']==ref)==mt
 assert any(p['art']=='Entsprechung' and [p[s]['wort'][0]['strong'] for s in 'ab']==['H3556','H7626']
            for p in byref['Num.24.17b']['paare'])
+
+audit=rows('pruefung')
+checked={r['MT'] for r in audit}
+assert len(audit)==len(checked)==311
+assert checked.isdisjoint(r['MT'] for r in suggestions)
+approved={r['MT'] for r in audit if r['Entscheidung']=='Aufgenommen'}
+assert len(approved)==111
+assert approved=={l.split('|')[0] for l in Path('at-auswahl.txt').read_text().splitlines()}
+lookup={r['mt']:r for r in data}
+originals={v['MT']:v for path in Path('data').glob('*verse.csv') for v in rows(path.stem) if v['MT'] in checked}
+for r in audit:
+    k=r['MT']
+    assert originals[k]['Elb1905']==r['Stelle']
+    assert originals[k]['Elberfelder 1905']==r['Vorschlag A']+' '+r['Vorschlag B']
+    assert r['Grund']
+    if k in approved:
+        assert [r['Teil A'],r['Teil B'],r['Grund']]==[lookup[k][x] for x in ('a','b','grund')]
+        for p in lookup[k]['paare'][:-1]:
+            left,right=([w['strong'] for w in p[s]['wort']] for s in 'ab')
+            assert all(left+right) and (left==right)==(p['art']=='Wiederholung'),k
+    else:
+        assert r['Entscheidung']=='Nicht aufgenommen' and originals[k]['Zuordnungen']=='Kein Paar ausgewiesen'
+for s in stand:
+    keys={k for k in checked if k.startswith(s['Buch']+'.')}
+    assert int(s['Geprüft'])==len(keys)
+    assert int(s['Aufgenommen'])==len(keys & approved)
+    assert int(s['Nicht aufgenommen'])==len(keys - approved)
+assert any(p['art']=='Gegensatz' and [p[s]['wort'][0]['strong'] for s in 'ab']==['H216','H2822']
+           for p in lookup['Gen.1.5']['paare'])
+assert lookup['Jer.9.16']['stelle']=='Jeremia 9,17'

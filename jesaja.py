@@ -25,6 +25,10 @@ def excerpt(text,words,items):
     assert a and b and end<=len(words),text
     return a,b,A,B,t,note,manual_links(spec,A,B,words)
 
+def reviewed_at():
+    with open('at-auswahl.txt') as f:
+        return {key:items for key,*items in (line.strip().split('|') for line in f)}
+
 def add_isaiah(data,book,root):
     load_lex('jesaja-lexikon.txt')
     heb={}
@@ -47,6 +51,7 @@ def add_isaiah(data,book,root):
         mc,mn=mt(c,n)
         suffix={(63,19):'a',(64,1):'b',(8,21):'a',(8,22):''}.get((c,n),'')
         return f'Isa.{mc}.{mn}'+suffix
+    reviewed=reviewed_at()
     manual={}
     for line in open('jesaja-details.txt'):
         key,*items=line.strip().split('|')
@@ -67,6 +72,9 @@ def add_isaiah(data,book,root):
                          typ=types[t],grund=note,sicherheit=conf,methode=method,paare=links+[fragment]))
     for (c,n),text in de.items():
         words=mapped[c,n]
+        if ref(c,n) in reviewed:
+            add(c,n,*excerpt(text,words,reviewed[ref(c,n)]),'Einzelanalyse','mittel')
+            continue
         if (c,n) in manual:
             try:add(c,n,*excerpt(text,words,manual[c,n]),'Einzelanalyse','hoch')
             except Exception:

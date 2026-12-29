@@ -69,4 +69,4 @@ from wordindex import build
 build(D)
 
 from sichtung import scan
-scan(z)
+scan(z,D)

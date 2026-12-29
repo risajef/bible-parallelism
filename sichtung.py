@@ -5,7 +5,26 @@ from xml.etree import ElementTree
 from expand import align
 from psalms import split
 
-def scan(z):
+def scan(z,data):
+    reasons={
+        'liste':'Datierung, Aufzählung oder feste Formel ohne eigenständiges paralleles Aussagenpaar.',
+        'rede':'Die Wiederholung ergibt sich aus Rede, Antwort oder Umsetzung einer Äußerung. Die Gliederung ist zu unsicher.',
+        'bericht':'Die wiederkehrenden Begriffe verbinden Teile eines Berichts. Ein paralleler Aufbau ist zu unsicher.',
+        'satz':'Die Wortbezüge gehören zum selben Satzgefüge. Die vorgeschlagenen Teile bilden kein klares paralleles Aussagenpaar.'}
+    with open('at-pruefung.csv',encoding='utf-8-sig') as f:
+        header,*decisions=csv.reader(f,delimiter=';')
+    done={r[1] for r in decisions}
+    assert len(done)==len(decisions)
+    approved={r[1] for r in decisions if r[-1]=='a'}
+    from jesaja import reviewed_at
+    assert approved==set(reviewed_at())
+    by_id={r['mt']:r for r in data}
+    audit=[]
+    for place,key,a,b,hints,choice in decisions:
+        r=by_id.get(key)
+        assert bool(r)==(choice=='a'),key
+        audit.append([place,key,a,b,hints,'Aufgenommen' if r else 'Nicht aufgenommen',
+                      r['grund'] if r else reasons[choice],r['a'] if r else '',r['b'] if r else ''])
     rows=[]
     report=[]
     for path in sorted(Path('data').glob('*verse.csv')):
@@ -20,6 +39,7 @@ def scan(z):
                 covered+=1
                 continue
             key=v['MT']
+            if key in done:continue
             if key not in heb or len(heb[key].findall('{*}w'))>22:continue
             words=[]
             for w in heb[key].findall('{*}w'):
@@ -36,10 +56,12 @@ def scan(z):
             hints=', '.join(f"{label(p,'a')} / {label(p,'b')}" for p in links)
             rows.append([v.get('Elb1905',key),key,a,b,hints])
             found+=1
-        report.append([code,len(verses),covered,found])
+        checked={v['MT'] for v in verses} & done
+        report.append([code,len(verses),covered,found,len(checked),len(checked & approved),len(checked - approved)])
     for file,header,items in [
+        ('pruefung',header[:-1]+['Entscheidung','Grund','Teil A','Teil B'],audit),
         ('sichtung',['Stelle','MT','Vorschlag A','Vorschlag B','Strong-Paare zur Prüfung'],rows),
-        ('stand',['Buch','Verse','Verse mit Zuordnung','Weitere Prüfvorschläge'],report)]:
+        ('stand',['Buch','Verse','Verse mit Zuordnung','Weitere Prüfvorschläge','Geprüft','Aufgenommen','Nicht aufgenommen'],report)]:
         with open('data/'+file+'.csv','w',encoding='utf-8-sig',newline='') as f:
             w=csv.writer(f,delimiter=';')
             w.writerow(header)

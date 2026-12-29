@@ -297,7 +297,7 @@ $('query').onkeydown=e=>{
 $('lookup').onsubmit=e=>{e.preventDefault();if(!$('options').hidden&&options.length)choose(options[0])}
 $('filters').onchange=e=>{if(e.target.id==='book')chapters();limit=20;render()}
 $('passage').oninput=()=>{limit=20;render()}
-fetch((nt?'data/nt/':'data/')+'suche.json?v=nt2').then(res=>res.json()).then(data=>{
+fetch((nt?'data/nt/':'data/')+'suche.json?v=at311').then(res=>res.json()).then(data=>{
  ;[names,rows]=data
  for(const r of rows)r.key=nt?r.ref:r.mt
  prepare();chapters()

@@ -2,7 +2,7 @@
 import csv,re
 from collections import defaultdict
 from expand import types,part,pair,align,structural
-from jesaja import excerpt
+from jesaja import excerpt,reviewed_at
 from psalms import manual_links,split,rule,describe
 
 def add_book(data,code,title,count,book,root):
@@ -80,7 +80,11 @@ def add_book(data,code,title,count,book,root):
         'Hos':'2.22 4.1 8.2 12.6 14.2',
         'Mic':'6.1'
     }
+    reviewed=reviewed_at()
     for k,text in de.items():
+        if refs[k] in reviewed:
+            add(k,*excerpt(text,heb[refs[k]],reviewed[refs[k]]),'Einzelanalyse','mittel')
+            continue
         if code in ('Gen', 'Lev', 'Num', 'Josh', 'Judg', 'Ruth', '1Sam', '1Kgs', '2Kgs', '1Chr', '2Chr', 'Ezra', 'Neh', 'Esth', 'Dan'):continue
         if refs[k].split('.',1)[1] in skip.get(code,'').split():continue
         words=heb[refs[k]]

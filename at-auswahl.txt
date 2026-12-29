@@ -1,0 +1,111 @@
+1Chr.14.10|5:9:15|Soll ich~Und Jehova|e|Die Antwort greift beide Fragen in derselben Reihenfolge als Befehl und Zusage auf. Die Personen wechseln.|5=13 hinaufziehen/hinaufziehen;8=14 geben/geben;9=15 Hand/Hand
+1Kgs.2.11|9:12:17|zu Hebron~und zu Jerusalem|e|Zwei gleich gebaute Zeitangaben teilen Davids Herrschaft nach Residenzen auf.|9~13 Hebron/Jerusalem;10=14 regieren/regieren;12=17 Jahr/Jahr
+1Kgs.8.28|8|daß du hörest|s|Die Bitte um Zuwendung kehrt als Bitte um Gehör wieder. Gebet und Flehen entsprechen Rufen und Gebet.|1~9 sich zuwenden/hören;3=13 Gebet/Gebet;4=15 Knecht/Knecht;6:11 Flehen/Rufen
+1Kgs.10.21|1:6:13|Und alle~und alle Geräte~;|p|Der zweite Satz über die Geräte präzisiert die Qualität des Goldes.|2=8 Gerät/Gerät;6=12 Gold/Gold
+1Kgs.18.24|1:3:7|Und rufet~und ich,~;|g|Elia stellt die beiden Anrufungen mit denselben Verben und verschiedenen Adressaten gegenüber.|1=5 anrufen/anrufen;2=6 Name/Name;3~7 Gott/Jehova
+1Kgs.20.36|9:13:18|siehe, sobald~Und als er|f|Der Bericht spiegelt die Ankündigung. Im Hebräischen tauschen das Verb für Schlagen und der Löwe ihre Position.|10:14 weggehen/weggehen;12=18 schlagen/schlagen;13=17 Löwe/Löwe
+Gen.1.5|1:4:7|Und Gott~und die Finsternis~. Und|g|Die Benennung verbindet zwei Gegensatzpaare. In der zweiten Hälfte wechselt die Stellung des Verbs.|1=6 nennen/nennen;3!5 Licht/Finsternis;4!7 Tag/Nacht
+Gen.2.4|5|an dem Tage|s|Himmel und Erde erscheinen in umgekehrter Reihenfolge. Dem Geschaffenwerden entspricht Gottes Machen.|3=11 Himmel/Himmel;4=10 Erde/Erde;5:7 erschaffen/machen
+Gen.8.13|9:12:22|da waren die~Und Noah|p|Das zweimalige Vertrocknen wechselt vom Wasser zur Oberfläche des Bodens und vom Bericht zu Noahs eigener Wahrnehmung.|9=20 vertrocknen/vertrocknen;12:22 Erde/Erdboden
+Gen.13.12|4|und Lot wohnte in den Städten der Ebene und schlug Zelte auf bis nach Sodom.|e|Die Wohnorte Abrams und Lots werden mit demselben Verb gegenübergestellt.|1~5 Abram/Lot;2=6 wohnen/wohnen;3~7 Land/Stadt
+Gen.22.14|7|daher heutigen Tages gesagt wird: Auf dem Berge Jehovas wird ersehen werden.|p|Die Ortsbenennung wird im Sprichwort mit einer anderen Verbform wieder aufgenommen.|6=12 Jehova/Jehova;7=13 sehen/sehen
+Gen.25.23|4:6:10|Zwei Nationen~und zwei Völker~;|p|Zwei Bezeichnungen für Völker und den Mutterleib verbinden die Schwangerschaft mit der künftigen Trennung.|4=7 zwei/zwei;5:8 Nation/Volk;6:9 Leib/Inneres
+Gen.35.10|6:10:15|dein Name soll~sondern Israel~. Und|g|Der verneinten alten Benennung folgt die Zusage des neuen Namens.|8=15 Name/Name;10~13 Jakob/Israel
+Gen.48.14|1:10:15|Und Israel~und seine Linke~;|e|Die zweite Handbewegung ergänzt die erste mit ausgelassenem Verb und vertauschter Geburtsrangfolge.|4!12 Rechte/Linke;7=14 Haupt/Haupt;8~15 Ephraim/Manasse
+Gen.48.19|7:13:22|Auch er~aber doch|k|Der Segen steigert die Größe des einen Bruders zur noch größeren Zukunft des jüngeren.|9=20 werden/werden;10:22 Volk/Nation;13=17 groß sein/groß sein
+1Sam.17.48|8|da eilte David und lief der Schlachtreihe zu, dem Philister entgegen.|k|Die Gegner wechseln die Rollen von Subjekt und Ziel. David steigert das Gehen zum Laufen.|4=14 Philister/Philister;5~11 gehen/laufen;7=13 entgegen/entgegen;8=10 David/David
+2Chr.6.19|8|daß du hörest|s|Die Bitte um Zuwendung kehrt als Bitte um Gehör wieder. Gebet und Flehen entsprechen Rufen und Gebet.|1~9 sich zuwenden/hören;3=13 Gebet/Gebet;4=15 Knecht/Knecht;6:11 Flehen/Rufen
+2Chr.6.23|9:13:18|indem du dem~und indem|g|Zwei Urteile folgen demselben Maßstab und unterscheiden Schuldige und Gerechte.|10!15 Schuldiger/Gerechter;11=16 geben/geben;12~18 Weg/Gerechtigkeit
+2Chr.9.20|1:6:13|Und alle~und alle Geräte~;|p|Der zweite Satz über die Geräte präzisiert die Qualität des Goldes.|2=8 Gerät/Gerät;6=12 Gold/Gold
+2Chr.24.7|8|und haben auch alle geheiligten Dinge des Hauses Jehovas für die Baalim verwendet.|e|Zerstörung und Zweckentfremdung betreffen dasselbe Heiligtum unter zwei Gottesbezeichnungen.|7=12 Haus/Haus;8~13 Gott/Jehova
+2Chr.25.7|7:11:19|Laß das~denn Jehova|b|Das Heer soll nicht mit dem König ziehen, weil Jehova nicht mit Israel ist. Israel wechselt die Rolle.|9=15 mit/mit;11=16 Israel/Israel
+2Chr.26.5|8|und in den Tagen, da er Jehova suchte, gab Gott ihm Gelingen.|f|Die zweite Zeitangabe greift die Suche nach Gott auf und verbindet sie mit dem Gelingen.|2=10 suchen/suchen;3~12 Gott/Jehova;4=9 Tag/Tag
+2Chr.32.13|9|Haben die Götter der Nationen der Länder irgendwie vermocht, ihr Land aus meiner Hand zu erretten?|g|Zwei Fragen stellen die Macht des Eroberers der behaupteten Ohnmacht der Götter gegenüber.|8:13 Volk/Nation;9=14 Land/Land;4~15 tun/retten
+2Kgs.2.19|6:13:17|Siehe doch~aber das Wasser|g|Die gute Lage steht im Kontrast zum schlechten Wasser und zum unfruchtbaren Boden.|10!15 gut/schlecht
+2Kgs.17.19|8|und sie wandelten in den Satzungen Israels, die es gemacht hatte.|g|Der Ablehnung der Gebote Jehovas entspricht die Befolgung anderer Satzungen.|4~9 beobachten/wandeln;6:10 Gebot/Satzung
+2Kgs.18.35|9|daß Jehova Jerusalem von meiner Hand erretten sollte?|v|Die Frage überträgt das Muster der Rettung aus einer Hand auf Jerusalem und Jehova.|3~12 Gott/Jehova;6=11 retten/retten;8~14 Land/Jerusalem;9=15 Hand/Hand
+2Kgs.19.16|1:4:8|Jehova, neige~Jehova, tue~ Ja,|s|Zwei Bitten um Aufmerksamkeit verbinden jeweils ein Sinnesorgan mit der passenden Wahrnehmung.|1~5 neigen/öffnen;2=6 Jehova/Jehova;3~7 Ohr/Auge;4~8 hören/sehen
+Exod.1.1|6|mit Jakob kamen sie, ein jeder mit seinem Hause:|p|Die zweite Aussage greift das Kommen auf und nennt die Familien als Begleiter.|4~8 Israel/Jakob;5=11 kommen/kommen
+Exod.9.29|12:13:17|der Donner~und der Hagel~, auf daß|s|Das Ende des Unwetters wird mit zwei Wettererscheinungen und zwei Wendungen für ihr Aufhören beschrieben.|12~14 Donner/Hagel
+Exod.10.9|3:5:10|Mit unseren~mit unseren Söhnen~;|e|Das wiederholte Ziehen erweitert den Kreis von den Altersgruppen auf Kinder und Vieh.|5=10 ziehen/ziehen
+Exod.16.13|7|und am Morgen war eine Tauschicht rings um das Lager.|e|Zwei Tageszeiten gliedern die Versorgung am selben Lager.|2!8 Abend/Morgen;4~11 Wachteln/Tau;7=13 Lager/Lager
+Exod.29.39|5|und das zweite Lamm sollst du opfern zwischen den zwei Abenden,|e|Die Anweisung ordnet jedem Lamm eine eigene Tageszeit zu.|2=7 Lamm/Lamm;3~8 eins/zweites;4=9 opfern/opfern;5!11 Morgen/Abend
+Exod.35.21|1:6:15|Und sie~und ein jeder~ für das Werk|s|Der Antrieb des Herzens entspricht der Bereitschaft des Geistes.|6:10 Herz/Geist;5~9 antreiben/willig machen;1=12 kommen/bringen
+2Sam.5.12|8|und daß er sein Königreich erhoben hatte um seines Volkes Israel willen.|p|Der Bestätigung des Königs entspricht die Erhöhung seines Reiches zugunsten Israels.|4~10 bestätigen/erhöhen;6~11 König/Königreich;8=14 Israel/Israel
+2Sam.5.17|15|Und David hörte es und zog in die Burg hinab.|g|Beide Seiten hören eine Nachricht und reagieren mit entgegengesetzter Bewegung.|1=16 hören/hören;2~17 Philister/David;10!18 hinaufziehen/hinabziehen
+2Sam.7.18|8:11:13|Wer bin~und was~, daß|e|Die zweite Frage weitet Davids Frage nach sich selbst auf sein Haus aus.|8=12 wer/wer;9~13 ich/Haus
+2Sam.12.4|12|und er nahm das Lamm des armen Mannes und richtete es zu für den Mann, der zu ihm gekommen war.|g|Dieselben Handlungen werden dem eigenen Vieh erspart und am Lamm des Armen vollzogen.|6=13 nehmen/nehmen;7~15 Kleinvieh/Lamm;9=18 zubereiten/zubereiten;10~19 Wanderer/Mann;11=20 kommen/kommen;4!17 reich/arm
+2Sam.15.25|4:8:18|Bringe die~Wenn ich|f|David lässt die Lade zurückbringen und hofft, selbst zurückgebracht zu werden.|4=14 zurückbringen/zurückbringen;7~13 Gott/Jehova
+2Sam.20.2|10|Die Männer von Juda aber hingen ihrem König an, vom Jordan bis Jerusalem.|g|Israel verlässt David, während Juda an demselben König festhält.|3=11 Mann/Mann;4~12 Israel/Juda;1~13 wegziehen/anhängen;6~14 David/König
+2Sam.23.4|1:4:7|und er~ein Morgen~:|p|Der wolkenlose Morgen präzisiert das Bild des Sonnenaufgangs.|2=5 Morgen/Morgen
+Lev.11.34|9|und alles Getränk, das getrunken wird, wird unrein sein in jedem solchen Gefäße.|e|Die Unreinheitsregel gilt mit entsprechendem Tätigkeitswort für Speise und Getränk.|2~11 Speise/Getränk;4~13 essen/trinken;9=16 unrein sein/unrein sein
+Lev.21.6|1:3:7|Sie sollen~und den Namen~, denn|s|Die Forderung der Heiligkeit wird als Verbot der Entweihung formuliert.|1!5 heilig/entweihen;3=7 Gott/Gott
+Lev.21.8|8:10:15|er soll dir~denn heilig|b|Die Heiligkeit des Priesters wird mit der Heiligkeit Jehovas begründet.|8=12 heilig/heilig
+Lev.21.21|14|ein Gebrechen ist an ihm, er soll nicht herzutreten, das Brot seines Gottes darzubringen.|s|Das wiederholte Verbot bezeichnet dieselbe Opfergabe als Feueropfer und Brot.|5=15 Gebrechen/Gebrechen;10=21 herzutreten/herzutreten;11=22 darbringen/darbringen;13~18 Feueropfer/Brot;14~19 Jehova/Gott
+Lev.25.29|8:13:16|so soll sein~ein volles Jahr|p|Die zweite Fristbestimmung bekräftigt die volle Dauer des Lösungsrechts.|9=16 Lösungsrecht/Lösungsrecht;12~14 Jahr/Tage
+Lev.27.27|8|und wenn es nicht gelöst wird, so soll es verkauft werden nach deiner Schätzung. -|g|Lösung und Verkauf sind alternative Fälle mit derselben Bewertungsgrundlage.|4:11 lösen/auslösen;5=13 Schätzung/Schätzung
+Num.2.2|9|dem Zelte der Zusammenkunft gegenüber sollen sie sich ringsum lagern.|p|Derselbe Lagerplatz wird vom jeweiligen Feldzeichen und vom gemeinsamen Zelt aus bestimmt.|7=14 lagern/lagern
+Num.8.16|8|anstatt alles dessen, was die Mutter bricht, anstatt jedes Erstgeborenen aus den Kindern Israel habe ich sie mir genommen.|p|Die Gabe aus Israel erscheint aus Gottes Perspektive als Nehmen anstelle der Erstgeborenen.|3~17 geben/nehmen;7=15 Sohn/Sohn;8=16 Israel/Israel
+Num.9.21|11|oder einen Tag und eine Nacht, und die Wolke erhob sich, so brachen sie auf;|e|Bei verschiedener Dauer bleibt der Zusammenhang von Aufsteigen und Aufbruch gleich.|8=15 sich erheben/sich erheben;9=16 Wolke/Wolke;11=17 aufbrechen/aufbrechen
+Num.28.4|5|und das zweite Lamm sollst du opfern zwischen den zwei Abenden;|e|Die Anweisung ordnet jedem Lamm eine eigene Tageszeit zu.|2=7 Lamm/Lamm;3~8 eins/zweites;4=9 opfern/opfern;5!11 Morgen/Abend
+Num.35.28|8|und nach dem Tode des Hohenpriesters darf der Totschläger in das Land seines Eigentums zurückkehren. -|g|Der Tod des Hohenpriesters trennt die Pflicht zum Bleiben von der Erlaubnis zur Rückkehr.|4~13 bleiben/zurückkehren;6=10 Tod/Tod;7=11 Priester/Priester;8=12 groß/groß
+Num.36.2|12|und meinem Herrn ist von Jehova geboten worden, das Erbteil Zelophchads, unseres Bruders, seinen Töchtern zu geben.|p|Dem allgemeinen Erbgebot für Israel folgt der besondere Auftrag für die Töchter Zelophchads.|3=13 Herr/Herr;4=14 gebieten/gebieten;5=15 Jehova/Jehova;6=16 geben/geben;9=18 Erbteil/Erbteil;11~21 Sohn/Tochter
+Deut.1.33|8:14:16|des Nachts~und des Tages|e|Feuer und Wolke entsprechen den beiden Tageszeiten. Die Führung bleibt im zweiten Glied mitgedacht.|8~15 Feuer/Wolke;9!16 Nacht/Tag
+Deut.2.6|5|und auch Wasser sollt ihr um Geld von ihnen kaufen, daß ihr trinket.|e|Beide Käufe folgen demselben Satzbau und münden in die passende Tätigkeit.|1~7 Speise/Wasser;2:8 kaufen/kaufen;4=10 Geld/Geld;5~11 essen/trinken
+Deut.4.2|1:8:11|Ihr sollt~und sollt nichts~, damit|g|Die beiden Verbote schließen entgegengesetzte Änderungen am Gebot aus.|2!10 hinzufügen/wegnehmen
+Deut.4.17|5|das Abbild irgend eines geflügelten Vogels, der am Himmel fliegt,|e|Die Bildverbote ordnen den Tieren ihre Lebensräume zu.|1=6 Abbild/Abbild;3~8 Tier/Vogel;5!12 Erde/Himmel
+Deut.4.36|1:6:12|Vom Himmel~und auf der~, und mitten|e|Zwei Formen der Offenbarung verbinden Ort, Wahrnehmung und Gegenstand.|2!8 Himmel/Erde;3~9 hören lassen/sehen lassen;5~11 Stimme/Feuer
+Deut.5.27|9|und du, du sollst alles zu uns reden, was Jehova, unser Gott, zu dir reden wird, und wir wollen hören und es tun.|e|Mose hört Gottes Rede und gibt sie dem Volk weiter. Der Relativsatz kehrt mit einem anderen Redeverb wieder.|3~11 hören/reden;7:16 sagen/reden;8=17 Jehova/Jehova;9=18 Gott/Gott
+Deut.7.12|9|wird Jehova, dein Gott, dir den Bund und die Güte bewahren, die er deinen Vätern geschworen hat;|f|Israels Bewahren der Rechte und Gottes Bewahren des Bundes verwenden dasselbe Verb.|5~15 Rechte/Bund;7=10 bewahren/bewahren
+Deut.23.18|5|und es soll kein Buhler sein unter den Söhnen Israels.|e|Das Verbot wechselt in gleicher Satzform von der weiblichen zur männlichen Bezeichnung.|3~8 Buhlerin/Buhler;4~9 Tochter/Sohn;5=10 Israel/Israel
+Deut.26.5|11:14:20|und hielt~und er wurde|g|Am selben Ort wird aus wenigen Menschen eine große Nation.|12=16 dort/dort;14!20 wenig/viel
+Deut.30.6|8|damit du|f|Das Herz erscheint erst als Gegenstand der Beschneidung, dann als Träger der Liebe. Gott wechselt vom Handelnden zum Ziel der Liebe.|2=11 Jehova/Jehova;3=12 Gott/Gott;5=14 Herz/Herz
+Deut.32.8|1:3:6|Als der~als er~, da|s|Zwei Zeitsätze beschreiben die Verteilung der Völker als Zuteilen und Trennen.|1~4 Erbe zuteilen/trennen;3~5-6 Nationen/Menschenkinder
+Dan.1.8|11|und er erbat sich von dem Obersten der Kämmerer, daß er sich nicht verunreinigen müsse.|f|Daniels Bitte an den Beamten wiederholt wörtlich das Ziel seines inneren Entschlusses.|7=17 sich verunreinigen/sich verunreinigen
+Dan.8.10|4|und es warf von dem Heere und von den Sternen zur Erde nieder und zertrat sie.|g|Dem Wachstum bis zum Himmel folgt der Sturz von Teilen des Heeres zur Erde.|3=8 Heer/Heer;4!6 Himmel/Erde;1~5 groß werden/niederwerfen
+Dan.10.13|1:8:15|Aber der~und siehe~, und ich|g|Zwei Fürsten handeln gegensätzlich. Der eine leistet Widerstand, der andere hilft.|1=12 Fürst/Fürst;4~14 stehen/kommen
+Dan.11.5|5|Und einer wird stark werden über ihn hinaus und wird herrschen: seine Herrschaft wird eine große Herrschaft sein.|k|Stärke wird wiederholt und durch das Übertreffen des ersten Herrschers gesteigert.|1=6 stark werden/stark werden
+Ezek.1.13|3:6:8|Ihr Aussehen~wie das Aussehen~. Das|v|Zwei Feuerbilder veranschaulichen dasselbe Aussehen.|3=7 Aussehen/Aussehen;4~8 Kohlen/Fackeln
+Ezek.3.1|5:8:12|iß, was~iß diese~, und geh|p|Die Wiederholung des Befehls benennt den Gegenstand als Schriftrolle.|8=9 essen/essen
+Ezek.7.2|10:10:16|Es hat~Das Ende|k|Der erneute Ruf vom Ende weitet die Ankündigung auf das ganze Land aus.|10=12 Ende/Ende
+Ezek.12.25|12|Denn in euren Tagen, widerspenstiges Haus, rede ich ein Wort und tue es auch, spricht der Herr, Jehova.|p|Die zweite Aussage greift Reden und Verwirklichen auf und nennt den Zeitraum.|7=17 reden/reden;8=18 Wort/Wort;9=19 tun/tun
+Ezek.12.28|8:12:16|Keines meiner~das Wort, das~, spricht|s|Die verneinte Verzögerung und das zugesagte Eintreffen bekräftigen einander.|12=15 Wort/Wort;9~16 sich hinziehen/geschehen
+Ezek.13.8|6:8:10|Weil ihr~und Lüge~, darum|s|Die Anklage verbindet falsches Reden und trügerisches Schauen.|7~9 reden/schauen;8:10 Nichtigkeit/Lüge
+Ezek.21.16|5|Das Schwert, geschärft ist es und geschliffen, um es in die Hand des Würgers zu geben.|p|Das zweite Glied greift das Schleifen auf und bestimmt die Hand als die des Würgers.|3=10 schleifen/schleifen;5:13 Handfläche/Hand
+Ezek.21.24|16:17:21|und zeichne~am Anfang|p|Der wiederholte Auftrag nennt beim zweiten Mal die Stelle des Wegweisers.|17=21 zeichnen/zeichnen
+Ezek.23.25|7:12:19|Deine Nase~deine Söhne|k|Auf den Verlust von Körperteilen folgt der von Kindern. Beide Glieder schließen mit dem Schicksal des Restes.|9~16 abschneiden/wegnehmen;10=17 Rest/Rest;11~19 Schwert/Feuer;12~18 fallen/verzehrt werden
+Ezek.24.14|8:9:11|und werde kein~und es mich~. Nach|s|Zwei Verneinungen schließen Mitleid und Umkehr vom angekündigten Gericht aus.|9~11 Mitleid haben/bereuen
+Ezek.30.6|4:6:9|Ja, die~und hinsinken~;|s|Das Fallen der Stützen Ägyptens kehrt im Bild des sinkenden Stolzes wieder.|4:7 fallen/hinsinken
+Ezek.30.9|1:10:15|An jenem~und große Angst~;|f|Das beabsichtigte Erschrecken erscheint im zweiten Glied als eingetretene Angst.|1=14 Tag/Tag;7~12 erschrecken/Angst
+Ezek.30.25|1:5:8|Und ich~aber die Arme~. Und|g|Die Arme der beiden Herrscher stehen für Machtgewinn und Machtverlust.|1~8 stärken/sinken;3=6 Arm/Arm;4~7 König/Pharao
+Ezek.31.12|6:11:16|seine Schößlinge~und seine Äste~;|s|Zwei Teile des Baumes und zwei Landschaftsbilder beschreiben denselben Zusammenbruch.|11:13 Schößling/Ast;9~15 Tal/Rinne;10~12 fallen/zerbrechen
+Ezek.33.31|14:18:22|sondern sie~ihr Herz|e|Mund und Herz stehen für die Orientierung an Gefallen und Gewinn.|16~21 Mund/Herz;15~20 Verlangen/Gewinn;18~22 tun/nachgehen
+Ezek.38.16|1:7:13|Und du~Am Ende~, auf daß|p|Gogs eigenes Heraufziehen wird als von Gott geführte Bewegung gegen sein Land beschrieben.|1~11 heraufziehen/heranbringen;7=13 Land/Land
+Ezek.39.7|1:7:13|Und ich~und werde meinen~. Und|e|Bekanntmachen und Verhindern der Entweihung beziehen sich auf denselben heiligen Namen.|2=11 Name/Name;3=12 Heiligkeit/Heiligkeit
+Ezek.45.9|9:11:14|Tut Gewalttat~und übet~;|g|Zwei negative und zwei positive Begriffe stehen mit gegensätzlichen Handlungsaufträgen nebeneinander.|9!12 Gewalttat/Recht;10!13 Bedrückung/Gerechtigkeit;11~14 entfernen/üben
+Hos.1.2|9:15:21|Gehe hin~denn das Land|b|Die Wortwurzel des Auftrags kehrt in der Begründung als Handlung des Landes wieder.|13~18 Hurerei/Hurerei treiben
+Jer.6.17|4:6:9|Merket auf~Aber sie|g|Die Antwort verneint genau das Verb des Aufrufs.|4=9 aufmerken/aufmerken
+Jer.6.22|3:8:13|Siehe, es~und eine große|s|Zwei Bezeichnungen für das Volk verbinden sein Kommen mit dem Aufbruch aus der Ferne.|5:9 Volk/Nation;6~11 kommen/sich aufmachen;7=13 Land/Land
+Jer.9.16|6:8:11|und rufet~und schicket|s|Die Klageweiber werden als kundige Frauen angesprochen. Der Ruf entspricht der Entsendung von Boten.|6~11 rufen/schicken;7~10 Klageweiber/weise Frauen
+Jer.16.15|5:16:22|der die Kinder~Und ich werde|p|Die Rückkehr wird zuerst vom Ausgangsort und dann vom Ziel her beschrieben.|6~17 heraufführen/zurückbringen;13:19 Länder/Land
+Jer.18.10|6|so lasse ich mich des Guten gereuen, das ich ihm zu erweisen gesagt hatte.|f|Das böse Tun des Volkes hat die Rücknahme des zugesagten Guten zur Folge.|2!9 Böses/Gutes
+Jer.23.16|15:17:20|sie reden~und nicht aus|g|Das eigene Herz und der Mund Jehovas stehen für konkurrierende Quellen der Rede.|16~19 Herz/Mund
+Jer.32.4|14:17:21|und sein Mund~und seine Augen|e|Die direkte Begegnung wird durch doppelt genannte Körperteile und deren Tätigkeit ausgedrückt.|14~21 reden/sehen;15~18 Mund/Auge
+Jer.38.23|9:12:17|und du, du~sondern wirst~, und du wirst|s|Das verneinte Entkommen entspricht der angekündigten Gefangennahme.|11!17 entrinnen/ergreifen;12=14 Hand/Hand
+Jer.40.9|10:13:19|Fürchtet euch~bleibet im~, so wird|p|Die Aufforderung zum Dienst nennt zuerst die Chaldäer und dann ihren König.|12=16 dienen/dienen;13~18-19 Chaldäer/König von Babel
+Jer.52.10|7|und er schlachtete auch alle Fürsten von Juda zu Ribla.|e|Das wiederholte Verb verbindet die Tötung der Königssöhne mit der der Fürsten.|1=13 schlachten/schlachten;5~11 Sohn/Fürst
+Jer.52.34|12:14:17|bis zum Tage~alle Tage|s|Das Lebensende und die gesamte Lebensdauer bezeichnen dieselbe zeitliche Grenze der Versorgung.|13=16 Tag/Tag;14!17 Tod/Leben
+Isa.3.16|8:12:17|und einhergehen~und trippelnd|e|Die Wiederholung des Gehens lenkt den Blick von Hals und Augen auf die Füße.|8=15 gehen/gehen
+Isa.36.18|6:7:16|Jehova wird~Haben die|v|Die Zusage der Rettung durch Jehova wird mit einer Frage nach der Rettungsmacht der anderen Götter angegriffen.|6~9 Jehova/Gott;7=8 retten/retten
+Isa.36.20|10|daß Jehova Jerusalem von meiner Hand erretten sollte?|v|Der Redner vergleicht die Rettung der Länder mit der erhofften Rettung Jerusalems.|3~13 Gott/Jehova;7=12 retten/retten;9~15 Land/Jerusalem;10=16 Hand/Hand
+Josh.4.23|10|so wie Jehova, euer Gott, mit dem Schilfmeere tat, das er vor uns austrocknete, bis wir hinübergezogen waren:|v|Das Austrocknen und der Durchzug wiederholen sich an zwei Gewässern für zwei Generationen.|2=18 austrocknen/austrocknen;3=13 Jehova/Jehova;4=14 Gott/Gott;7~15-16 Jordan/Schilfmeer;10=21 hinüberziehen/hinüberziehen
+Josh.22.2|3:12:18|Ihr habt~und habt|s|Das Beachten der Gebote Moses entspricht dem Gehorsam gegenüber Josua.|4:13 beobachten/gehorchen;8=17 gebieten/gebieten
+Josh.22.29|4:5:9|daß wir uns~und uns heute~, indem|s|Die Abkehr vom Nachfolgen umschreibt die Empörung gegen Jehova.|4~6 sich empören/sich abwenden;5=9 Jehova/Jehova
+Mic.6.1|7:10:13|Mache dich~und laß|e|Berge und Hügel bilden das Publikum. Die zweite Aufforderung formuliert die Klage aus der Sicht der Hörenden.|10:12 Berg/Hügel;8~11 rechten/hören
+Neh.9.15|1:5:10|Und Brot~und Wasser~;|e|Zwei Gaben entsprechen zwei Bedürfnissen. Auch die Herkunft und das Geben sind parallel angeordnet.|1~6 Brot/Wasser;2~7 Himmel/Fels;3~8 geben/hervorbringen;5~10 Hunger/Durst
+Eccl.1.17|3:4:7|Weisheit zu~und Unsinn~:|g|Das gleiche Erkenntnisstreben gilt der Weisheit und ihrem Gegenbild.|3=5 erkennen/erkennen;4!7 Weisheit/Torheit
+Eccl.2.15|13|Und ich sprach in meinem Herzen, daß auch das Eitelkeit sei.|f|Die wiederholte Einleitung der inneren Rede verbindet die Frage mit dem Urteil über ihre Vergeblichkeit.|1:14 sagen/reden;3=15 Herz/Herz
+Eccl.8.16|5:6:13|Weisheit zu~und das Treiben~ (denn|e|Zwei Erkenntnisziele stehen in parallelen Infinitivgruppen.|5~7 erkennen/sehen;6~9 Weisheit/Treiben
+Judg.1.3|5:9:14|Ziehe mit~so will auch~. Und|e|Bitte und Gegenversprechen vertauschen die Rollen des Begleiters und des Besitzers.|5~10 hinaufziehen/gehen;7=14 Los/Los
+Judg.8.8|7:10:14|Und die Männer~wie die Männer|v|Das Antwortverhalten der beiden Städte wird ausdrücklich gleichgesetzt.|7=12 antworten/antworten;9=13 Mann/Mann;10~14 Pnuel/Sukkoth
+Zech.8.6|5:12:15|Wenn es~wird es auch~ spricht Jehova|v|Die Frage spiegelt das Urteil der Menschen in Gottes Perspektive und kehrt die Wortfolge um.|6=15 wunderbar sein/wunderbar sein;7=14 Auge/Auge
