@@ -13,7 +13,23 @@ Untersucht werden Parallelismen innerhalb von Versen und zwischen benachbarten V
 
 [Wörter auswählen](https://retoweber.info/bible-parallelism/#wort/H6666) · [Bibelstellen](https://retoweber.info/bible-parallelism/#verses) · [Arbeitsplan](https://retoweber.info/bible-parallelism/#plan)
 
-Die Startseite gruppiert 1.502 auswählbare Strong-Nummern aus achtzehn Büchern nach ihren belegten Beziehungen. Deutsch ist voreingestellt. Hebräische Wortformen können eingeblendet werden. Die Formen stammen aus den Belegen und sind keine normalisierten Wörterbucheinträge. Die deutschen Stichwörter sind kontextabhängige Kurzglossen. Die Suche liest Zuordnungen in beiden Richtungen und zählt jede Belegstelle je Gruppe einmal. Die Kategorien unterscheiden sich nach Kontext. Eine Wortgruppe wird zusammen angezeigt und nicht in ungesicherte Einzelpaare aufgelöst. Eine reine grammatische Übereinstimmung, ein Zusatz ohne Gegenstück oder das Vorkommen im selben Fragment erzeugen keine Wortbeziehung.
+Die Startseite gruppiert 1.586 auswählbare Strong-Nummern aus 21 Büchern nach ihren belegten Beziehungen. Deutsch ist voreingestellt. Hebräische Wortformen können eingeblendet werden. Die Formen stammen aus den Belegen und sind keine normalisierten Wörterbucheinträge. Die deutschen Stichwörter sind kontextabhängige Kurzglossen. Die Suche liest Zuordnungen in beiden Richtungen und zählt jede Belegstelle je Gruppe einmal. Die Kategorien unterscheiden sich nach Kontext. Eine Wortgruppe wird zusammen angezeigt und nicht in ungesicherte Einzelpaare aufgelöst. Eine reine grammatische Übereinstimmung, ein Zusatz ohne Gegenstück oder das Vorkommen im selben Fragment erzeugen keine Wortbeziehung.
+
+## Haggai, Maleachi und Hesekiel
+
+| Buch | Verse erfasst | Verse mit Zuordnung | Einzelanalysen | Verspaare |
+|---|---:|---:|---:|---:|
+| [Haggai](data/haggai-verse.csv) | 38 | 20 | 14 | 8 |
+| [Maleachi](data/maleachi-verse.csv) | 55 | 25 | 23 | 3 |
+| [Hesekiel](data/hesekiel-verse.csv) | 1.273 | 94 | 90 | 12 |
+
+Die 150 Kandidaten enthalten 326 Wortpaare und 15 Beziehungen mit Wortgruppen. Die drei Buchdateien beschreiben alle Zuordnungen einzeln. In Hesekiel liegt der Schwerpunkt auf Klageliedern, Bildreden und Verheißungen. Einige Einträge in Kapitel 40–48 zeigen formale Wiederholungen in Baubeschreibungen. Die Auswahl ist vorläufig und fachlich ungeprüft. Die Versverzeichnisse führen auch die Stellen ohne Zuordnung auf.
+
+Die Suche folgt der Elberfelder Datei. Maleachi 4,1–6 entspricht MT 3,19–24. Hesekiel 20,45–49 entspricht MT 21,1–5 und Hesekiel 21,1–32 entspricht MT 21,6–37.
+
+* In Haggai 1,10 hält der Himmel den Tau zurück und die Erde ihren Ertrag. Das gemeinsame Verb verbindet Ursache und Wirkung.
+* In Maleachi 2,7 entspricht der [Erkenntnis](https://retoweber.info/bible-parallelism/#wort/H1847) auf den Lippen des Priesters das Gesetz, das man aus seinem Mund sucht.
+* In Hesekiel 18,31 und 36,26 stehen [Herz](https://retoweber.info/bible-parallelism/#wort/H3820) und Geist parallel. Die Aufforderung zur Erneuerung wird im zweiten Text zur Zusage.
 
 ## Obadja, Jona und Sacharja
 
@@ -126,7 +142,7 @@ Die Eingaben stehen in psalm-details.txt, psalm-paare.txt und psalm-lexikon.txt.
 
 ### Weitere Bücher
 
-Vorgesehen sind Haggai, Maleachi und Hesekiel. Die Reihenfolge richtet sich nach dem erwarteten Ertrag aus dichterischen Passagen und der Vielfalt der Parallelformen. Die Liste beschreibt den Plan, es läuft kein automatischer Folgeauftrag.
+Vorgesehen sind 5. Mose, 2. Mose und 2. Samuel. Die Reihenfolge richtet sich nach dem erwarteten Ertrag aus dichterischen Passagen und der Vielfalt der Parallelformen. Die Liste beschreibt den Plan, es läuft kein automatischer Folgeauftrag.
 
 ## Sprüche 1–31
 

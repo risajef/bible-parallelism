@@ -81,7 +81,7 @@ def add_book(data,code,title,count,book,root):
         if any('–' not in key for key in index[k]) or k==(1,1):continue
         if code=='Amos' and k[0]==7 and 10<=k[1]<=17:continue
         if code=='Hos' and k[0] in (1,3):continue
-        if code in ('Obad','Jonah','Zech'):continue
+        if code in ('Obad','Jonah','Zech','Hag','Mal','Ezek'):continue
         if code=='Jer':
             c,n=k
             if c in (26,27,28,29,32,34,35,36,37,38,39,40,41,42,43,44,45,52):continue

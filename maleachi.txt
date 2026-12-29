@@ -1,0 +1,26 @@
+1.2|1:4:7|Ich habe~aber ihr~ War nicht|w|Die Gegenfrage übernimmt das Verb der Liebeserklärung und verlangt einen Beleg.|1=7 lieben/lieben
+1.2-3|g|Die beiden Brüder stehen an den entgegengesetzten Polen der Aussage über Liebe und Hass.|14!3 lieben/hassen;16~2 Jakob/Esau
+1.6a|1:3:5|Ein Sohn~und ein Knecht~ Wenn ich|v|Das Ehren wird von der Familie auf das Dienstverhältnis übertragen. Das Verb gilt für beide Glieder.|1~4 Sohn/Knecht;3~5 Vater/Herr
+1.6b|6:10:15|Wenn ich~Und wenn ich~ spricht Jehova|s|Die Frage nach der Ehre des Vaters wird als Frage nach der Furcht vor dem Herrn wiederholt.|7~12 Vater/Herr;10~15 Ehre/Furcht
+1.11|15|Denn mein Name|w|Die Aussage über den großen Namen unter den Völkern umschließt die Beschreibung der Opfergaben.|6=17 groß/groß;7=18 Name/Name;8=19 Nationen/Nationen
+2.6|1:4:8|Das Gesetz~und Unrecht~; er wandelte|s|Die zweite Aussage bestätigt die erste durch Verneinung des Gegenteils. Mund und Lippen stehen für das Reden.|2!5 Wahrheit/Unrecht;4~8 Mund/Lippen
+2.7|1:5:8|Denn die Lippen~und das Gesetz~, denn er|s|Was die Lippen als Erkenntnis bewahren, suchen die Menschen als Weisung aus dem Mund des Priesters.|2~8 Lippen/Mund;5~6 Erkenntnis/Gesetz;4~7 bewahren/suchen
+2.6-8|g|Der vorbildliche Priester führt viele zurück, die Angeredeten bringen viele zum Straucheln. Das Wegbild verbindet beide.|11~2 wandeln/abweichen;13=6 viele/viele;14~5 zurückbringen/straucheln machen
+2.10|1:4:8|Haben wir~Hat nicht~ Warum|s|Die Frage nach dem gemeinsamen Vater wird durch die Frage nach dem einen Schöpfer erläutert.|2~6 Vater/Gott;3=7 einer/einer
+3.1|7:14:19|Und plötzlich~und der Engel~: siehe|s|Die zwei Beschreibungen des Erwarteten verbinden Suchen und Begehren.|11~15-16 Herr/Engel des Bundes;14:19 suchen/begehren
+3.2a|1:5:8|Wer aber~und wer~ Denn er|s|Zwei Fragen nach dem Bestehen beziehen sich auf dasselbe Ereignis.|1=6 wer/wer;2:7 ertragen/bestehen;5:8 Kommen/Erscheinen
+3.2b|9:12:14|Denn er~und wie die Lauge|v|Zwei Handwerke liefern Bilder für Reinigung. Der Lauge entspricht das Feuer.|11~13 Feuer/Lauge;12~14 Schmelzer/Wäscher
+3.3|1:4:12|Und er wird sitzen~und er wird die Kinder~, so daß|p|Die Reinigung des Silbers wird auf die Nachkommen Levis übertragen.|3=5 reinigen/reinigen;4~7-8 Silber/Kinder Levi;2~9 schmelzen/läutern
+3.7|7:8:10|Kehret~so will~, spricht|w|Der Ruf zur Umkehr wird mit demselben Verb beantwortet. Wie in Sacharja 1,3 wechselt die Richtung.|7=9 umkehren/umkehren
+3.18|5|zwischen dem, der|p|Der zweite Gegensatz beschreibt den Unterschied zwischen Gerechten und Gesetzlosen durch ihr Verhalten gegenüber Gott.|4~7-8 Gerechter/Gott dienen;5~10-11 Gesetzloser/nicht dienen
+4.1-2|g|Derselbe Tag bedeutet für die einen Verbrennen, für die anderen Heilung. Ofen und Sonne geben den Bildern ihre Wärme.|6~5 Ofen/Sonne;14~7 verbrennen/Heilung
+4.6|1:5:9|Und er wird~und das Herz~, auf daß|w|Väter und Kinder tauschen die Plätze. Die Hinwendung geschieht in beiden Richtungen.|2=6 Herz/Herz;3=9 Väter/Väter;5=7 Kinder/Kinder
+1.7|1:5:8|Die ihr~und doch~ Damit|w|Die Rückfrage überträgt die Verunreinigung vom Brot auf den Angeredeten.|5=8 unrein/verunreinigen
+1.8|1:6:12|Und wenn~und wenn~ Bringe|w|Die gleiche ironische Bewertung wird bei verschiedenen Mängeln der Opfertiere wiederholt.|2=8 darbringen/darbringen;3~9-10 Blindes/Lahmes und Krankes;6=12 Böses/Böses
+2.2|1:3:8|Wenn ihr~und wenn~, meinem Namen|p|Die zweite Bedingung beschreibt das Hören als inneres Annehmen der Aufforderung.|3~6-8 hören/zu Herzen nehmen
+2.17|1:3:6|Ihr habt~und ihr sprechet~ Damit|w|Der Einwand nimmt das Verb des Vorwurfs auf und fragt nach dessen Anlass.|1=6 ermüden/ermüden
+3.8|1:7:10|Darf ein Mensch~Und ihr sprechet~ In dem Zehnten|w|Die Rückfrage greift die Anschuldigung mit demselben Verb auf. Die Antwort nennt danach die fehlenden Abgaben.|6=10 berauben/berauben
+3.11|4:9:14|daß er euch~und der Weinstock~, spricht|e|Die allgemeine Zusage für die Feldfrucht wird am Beispiel des Weinstocks ausgeführt.|5~11 verderben/fehltragen;9~14 Boden/Feld
+3.13|5|Und ihr sprechet|e|Die Frage nach dem eigenen Reden greift den Vorwurf über die Worte mit einem verwandten Verb auf.|3~8 Worte/bereden
+3.14|1:4:9|Ihr sprechet~und was für Gewinn~, und daß|s|Die Frage nach dem Gewinn wiederholt den Zweifel am Wert des Dienstes.|2~6 vergeblich/Gewinn;3~8-9 dienen/der Hut warten
+3.16|15:16:18|welche Jehova~und welche seinen|s|Die zweite Formulierung beschreibt Gottesfurcht als Achtung vor dem Namen.|15~17 fürchten/achten;16~18 Jehova/Name

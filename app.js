@@ -50,6 +50,9 @@ function suggest(all=false){
  $('options').hidden=false
 }
 const books=[
+ ['Hag','Haggai',2,'38','haggai|hag'],
+ ['Mal','Maleachi',4,'55','maleachi|mal'],
+ ['Ezek','Hesekiel',48,'1.273','hesekiel|hes|ezechiel|ezekiel|ezek|ez'],
  ['Obad','Obadja',1,'21','obadja|obad|ob'],
  ['Jonah','Jona',4,'48','jona|jonah|jon'],
  ['Zech','Sacharja',14,'211','sacharja|sach|zech'],
@@ -204,7 +207,7 @@ $('query').onkeydown=e=>{
 $('lookup').onsubmit=e=>{e.preventDefault();if(!$('options').hidden&&options.length)choose(options[0])}
 $('filters').onchange=e=>{if(e.target.id==='book')chapters();limit=20;render()}
 $('passage').oninput=()=>{limit=20;render()}
-fetch('data/suche.json?v=propheten4').then(res=>res.json()).then(data=>{
+fetch('data/suche.json?v=propheten5').then(res=>res.json()).then(data=>{
  ;[names,rows]=data
  prepare();chapters()
  $('totals').innerHTML=books.map(([k,title,ch,v])=>{

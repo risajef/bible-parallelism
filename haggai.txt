@@ -1,0 +1,22 @@
+1.4|6|während dieses|g|Dem Ausbau der eigenen Häuser steht die Verwüstung des Tempels gegenüber. Beide heißen Haus.|5=7 Häuser/Haus;6!9 getäfelt/wüst
+1.5-7|w|Der Aufruf, die eigenen Wege zu bedenken, rahmt die Aufzählung der enttäuschten Erwartungen.|6=5 richten/richten;7=6 Herz/Herz;9=8 Wege/Wege
+1.6a|1:2:4|Ihr habt~und wenig~; ihr esset|g|Die Ernte bleibt hinter dem Aufwand zurück. Die Mengenangaben kehren die Erwartung um.|1~3 säen/einbringen;2!4 viel/wenig
+1.6b|5:7:10|ihr esset~ihr trinket~; ihr kleidet|s|Beide Tätigkeiten verfehlen ihr Ziel. Der wiederholten Verneinung folgen zwei Formen des Genughabens.|5~8 essen/trinken;7~10 Sättigung/Genüge
+1.6-9|w|Das Missverhältnis von viel und wenig kehrt als Gegensatz zwischen Erwartung und Ertrag wieder.|2=3 viel/viel;4=5 wenig/wenig
+1.9|15:19:23|wegen meines Hauses~während ihr|g|Die Gegenüberstellung der Häuser aus Vers 4 wird mit vertauschter Reihenfolge wieder aufgenommen.|16=23 Haus/Haus
+1.10|6|und die Erde|s|Der Himmel hält den Tau zurück, die Erde den Ertrag. Dasselbe Verb verbindet Ursache und Wirkung.|4=8 zurückhalten/zurückhalten;5~7 Himmel/Erde;6~9 Tau/Ertrag
+2.3|1:10:15|Wer ist~Und wie~ Ist es|g|Der Blick auf das frühere Haus wird dem gegenwärtigen Eindruck gegenübergestellt.|5=13 sehen/sehen;10!15 früher/jetzt
+2.4a|1:5:11|Und nun~und sei stark~, und seid|w|Die Aufforderung an Serubbabel gilt in gleicher Form auch dem Hohenpriester.|2=6 stark sein/stark sein;3~7 Serubbabel/Josua
+2.4b|6:11:17|und sei stark~und seid stark~, und arbeitet|k|Der dritte Aufruf weitet die Anrede von Josua auf das ganze Volk aus.|6=12 stark sein/stark sein;7~14 Josua/Volk
+2.6|12:15:19|den Himmel~und das Meer|e|Zwei Paare bezeichnen zusammen die ganze Welt. Das Erschüttern gilt allen vier Bereichen.|13,15~17,19 Himmel und Erde/Meer und Trockenes
+2.6-21|w|Die Erschütterung von Himmel und Erde wird in der persönlichen Botschaft an Serubbabel erneut angekündigt.|11=8 erschüttern/erschüttern;13=10 Himmel/Himmel;15=12 Erde/Erde
+2.8|1:2:4|Mein ist~und mein~, spricht|s|Die doppelte Besitzangabe verbindet beide Edelmetalle.|2~4 Silber/Gold
+2.3-9|g|Die Frage nach der früheren Herrlichkeit erhält eine Antwort in der Verheißung größerer Herrlichkeit.|7=4 Haus/Haus;9=3 Herrlichkeit/Herrlichkeit;10!6 früher/letzt
+2.16|2:7:15|Kam man~kam man|s|Zwei Erntemengen schrumpfen beim Nachmessen. Die Kufe entspricht dem Garbenhaufen.|2=8 kommen/kommen;4~10 Garbenhaufen/Kufe;5~12 zwanzig/fünfzig;7~15 zehn/zwanzig
+1.2-4|g|Das Zeitargument gegen den Tempelbau wird zur Frage nach der Zeit für die eigenen Häuser. Die beiden Häuser stehen in Spannung zueinander.|10=1 Zeit/Zeit;13=5 Haus/Häuser
+1.4-9|g|Die beiden Häuser erscheinen in umgekehrter Reihenfolge. Der Vorwurf der Frage wird zur Erklärung der Not.|5=23 Häuser/Haus;7=16 Haus/Haus;9=19 wüst/wüst
+2.12-13|g|Der Berührung durch einen Gewandzipfel steht die Berührung durch einen Verunreinigten gegenüber. Die Priester antworten auf die beiden Fragen unterschiedlich.|8=4 berühren/anrühren;21~9 heilig werden/unrein werden;23=11 Priester/Priester
+2.14|4:6:10|Also ist~und also diese~, spricht|s|Die doppelte Einleitung bezieht zwei Bezeichnungen auf dieselbe Gemeinschaft.|5:8 Volk/Nation
+2.15-18|w|Die Aufforderung zur Rückschau wird erneut ausgesprochen und an den Tag der Tempelgründung gebunden.|2=1 richten/richten;4=3 Herz/Herz;6=5 Tag/Tag;14=16 Tempel/Tempel
+2.22a|1:3:7|Und ich werde~und die Macht~; und ich|s|Der Umsturz des Thrones wird als Vernichtung der politischen Macht beschrieben.|1~4 umstürzen/vernichten;2~5 Thron/Macht;3=6 Königreiche/Königreiche
+2.22b|8:10:13|und ich werde die Streitwagen~und die Rosse~, ein jeder|e|Zwei Teile der Streitmacht fallen zusammen mit den zugehörigen Menschen. Das Hebräische verwendet für Fahrer und Reiter dasselbe Verb.|9~12 Streitwagen/Rosse;10=13 Fahrer/Reiter

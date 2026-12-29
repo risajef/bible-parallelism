@@ -1,0 +1,102 @@
+1.19|5|und wenn die lebendigen|s|Die Räder folgen den Wesen in beiden Bewegungen. Die zweite Hälfte überträgt das gemeinsame Gehen auf das Aufsteigen.|2=7 lebendige Wesen/lebendige Wesen;4=11 Räder/Räder;1~6 gehen/sich erheben;3~10 gehen/sich erheben
+2.5|2:3:5|mögen sie hören~oder es lassen~ (denn|g|Die Gegenüberstellung lässt offen, ob die Angeredeten auf den Propheten hören.|3!5 hören/es lassen
+3.7|1:6:11|Aber das Haus~denn sie wollen~ Denn das ganze|b|Die Ablehnung des Propheten wird durch die Ablehnung seines Auftraggebers erklärt.|4=9 wollen/wollen;5=10 hören/hören
+3.8|7|und deine Stirn|s|Die Stirn konkretisiert das Gesicht. Beide Male entspricht die Härte des Propheten der seiner Gegner.|4~9 Angesicht/Stirn;5=10 hart/hart;7~12 Angesicht/Stirn
+3.9|6:8:11|Fürchte sie~und erschrick~, denn|s|Die zweite Aufforderung bekräftigt die erste mit einem weiteren Ausdruck der Angst.|7:10 sich fürchten/erschrecken
+4.16|10:13:17|und sie werden Brot~und Wasser|s|Brot und Wasser werden jeweils zugemessen. Der Rationierung entsprechen Angst und Entsetzen.|10~17 essen/trinken;11~14 Brot/Wasser;12~15 Gewicht/Maß;13:16 Angst/Entsetzen
+5.12|1:6:10|Ein Drittel~und ein Drittel soll~; und ein Drittel werde|e|Die ersten beiden Drittel unterscheiden sich durch Todesart und Ort.|1=7 Drittel/Drittel;3~9 sterben/fallen;6~10 in der Mitte/ringsum
+6.11|5:6:8|Schlage~und stampfe~ und sprich|e|Zwei Gesten begleiten die Klage. Das Schlagen mit der Hand entspricht dem Stampfen mit dem Fuß.|5~7 schlagen/stampfen;6~8 Hand/Fuß
+7.15a|1:2:5|Das Schwert~und die Pest~ Wer auf|g|Draußen und drinnen drohen unterschiedliche Gefahren.|2!5 draußen/drinnen;1~3-4 Schwert/Pest und Hunger
+7.15b|6:9:14|Wer auf~und wer in|g|Feld und Stadt entfalten den Gegensatz zwischen draußen und drinnen aus dem ersten Satz.|7~11 Feld/Stadt;8~12-13 Schwert/Hunger und Pest;9~14 sterben/verzehren
+7.19a|1:3:6|Ihr Silber~und ihr Gold~; ihr Silber|s|Die beiden Edelmetalle verlieren zugleich ihren Wert.|1~4 Silber/Gold
+7.19b|15:17:20|ihren Hunger~und ihren Bauch~ Denn es|s|Das Bild des leeren Bauches erklärt das Ausbleiben der Sättigung.|15~18 Hunger/Bauch;17:20 sättigen/füllen
+7.27|1:2:5|Der König~und der Fürst~, und die Hände|s|Zwei Amtsträger drücken die Erschütterung durch Trauer und das Bild eines Gewandes aus.|1~3 König/Fürst;2~4-5 trauern/sich in Entsetzen kleiden
+8.18|5:7:9|mein Auge~und ich werde~; und rufen|s|Die zweite Verneinung deutet das nicht schonende Auge als verweigertes Erbarmen.|6:9 schonen/sich erbarmen
+9.4|4:6:8|Geh mitten~mitten durch Jerusalem~, und mache|p|Die wiederholte Ortsangabe nennt beim zweiten Mal den Namen der Stadt.|5=7 mitten/mitten;6~8 Stadt/Jerusalem
+10.16|5|und wenn die Cherubim|s|Die Räder bleiben den Cherubim beim Gehen und beim Aufsteigen zur Seite. Das Muster begegnet schon in 1,19.|2=7 Cherubim/Cherubim;4=15 Räder/Räder;1~6 gehen/erheben
+11.17|7:10:14|Ja, ich werde~und euch zusammenbringen~, in welche|s|Die Rückkehr wird einmal von den Völkern und einmal von den Ländern her beschrieben.|7:11 sammeln/zusammenbringen;10~14 Völker/Länder
+11.19a|1:4:8|Und ich werde ihnen~und werde einen~; und ich|e|Ein Herz und ein neuer Geist sind zwei Gaben für das Innere der Gemeinschaft.|1=7 geben/geben;3~5 Herz/Geist
+11.19b|9:12:16|und ich werde das steinerne~und ihnen ein|g|Der Wechsel des Materials veranschaulicht die Veränderung des Herzens.|9!13 wegnehmen/geben;10=15 Herz/Herz;11~16 Stein/Fleisch
+12.2|8:13:18|welche Augen~Ohren haben~; denn|s|Beide Sinnesorgane sind vorhanden, doch die erwartete Wahrnehmung bleibt aus.|9~14 Augen/Ohren;11~16 sehen/hören;13~18 sehen/hören
+12.18|5|und mit Zittern|s|Das Trinken ist von derselben Angst bestimmt wie das Essen. Das Beben wird durch zwei Ausdrücke entfaltet.|3~6 Brot/Wasser;4~7-8 Beben/Zittern und Angst;5~9 essen/trinken
+13.10|6:7:9|und sprechen~obwohl~; und baut|g|Die Verneinung des Friedens widerspricht dem Versprechen mit dessen eigenem Wort.|7=9 Friede/Friede
+13.22|1:8:11|Weil ihr~und weil ihr~, damit|g|Dem gekränkten Herzen des Gerechten stehen die gestärkten Hände des Gesetzlosen gegenüber.|3~10 Herz/Hände;4!11 Gerechter/Gesetzloser;2~9 kränken/stärken
+14.6|11:13:18|und wendet euch~und wendet von|p|Die zweite Aufforderung veranschaulicht das Abwenden durch das Gesicht und erweitert die Götzen auf alle Greuel.|11=17 abwenden/abwenden;13~16 Götzen/Greuel
+14.14-20|w|Dieselben drei Männer und dieselbe Grenze ihrer Rettung rahmen die Reihe der Gerichte. Im zweiten Vers wird die Familie ausdrücklich genannt.|6=1 Noah/Noah;7=2 Daniel/Daniel;8=3 Hiob/Hiob;10=16 Gerechtigkeit/Gerechtigkeit;11=17 retten/retten;12=18 Seele/Seele
+15.4|5:9:11|Hat das Feuer~und ist seine Mitte~, wird es|e|Die Enden und die Mitte umfassen das ganze Stück Holz. Die Schäden machen den folgenden Zweifel an seiner Brauchbarkeit verständlich.|7~10 Enden/Mitte;8~11 verzehren/versengen
+17.24a|8:10:13|den hohen Baum~den niedrigen Baum~, den grünen|g|Die Verben und die Eigenschaften der Bäume wechseln jeweils ins Gegenteil.|8!11 erniedrigen/erhöhen;9=12 Baum/Baum;10!13 hoch/niedrig
+17.24b|14:16:19|den grünen Baum~und den dürren~ Ich, Jehova|g|Das zweite Bild der Umkehr wechselt von der Höhe zur Lebenskraft der Bäume.|14!17 verdorren lassen/grünen lassen;15=18 Baum/Baum;16!19 grün/dürr
+18.20a|5:9:14|Ein Sohn~und ein Vater~; die Gerechtigkeit|w|Vater und Sohn tauschen die Rollen. In beiden Richtungen wird die Übertragung der Schuld verneint.|5=14 Sohn/Sohn;9=10 Vater/Vater;7=12 mittragen/mittragen;8=13 Ungerechtigkeit/Ungerechtigkeit
+18.20b|15:18:22|die Gerechtigkeit~und die Gesetzlosigkeit|g|Die Aussage über persönliche Verantwortung wird für zwei entgegengesetzte Fälle durchgespielt.|15!19 Gerechtigkeit/Gesetzlosigkeit;16!20 Gerechter/Gesetzloser
+18.23|7|Nicht vielmehr|g|Der Gegenfrage zufolge zielt die Umkehr auf Leben und nicht auf den Tod.|3!11 Tod/leben
+18.25|10:12:16|Ist mein Weg~Sind nicht vielmehr|g|Die Gegenfrage übernimmt die Beschuldigung und wendet sie auf die Wege der Angeredeten an.|10=14 Weg/Wege;12=16 recht sein/recht sein
+18.25-29|w|Am Ende der Fallbeispiele kehrt der Vorwurf zurück. Die abschließende Gegenfrage bleibt gleich.|4=6 Weg/Weg;5=7 Herr/Herr;14=14 Wege/Wege
+18.31|9:12:14|und schaffet~und einen neuen~ Denn warum|s|Die doppelte Forderung nach Erneuerung gilt Herz und Geist. In 36,26 wird daraus eine Zusage.|11~13 Herz/Geist;12=14 neu/neu
+19.2|5:7:11|Zwischen Löwen~unter jungen|e|Das Lager unter Löwen wird zum Ort der Aufzucht. Für die jungen Löwen steht ein eigenes Wort.|6~9 Löwen/junge Löwen;7~10 lagern/großziehen
+19.10|6|von vielen Wassern|f|Das Wasser verbindet die Pflanzung des Weinstocks mit seiner Fruchtbarkeit.|5=10 Wasser/Wasser
+19.13|3|in ein dürres|p|Die zweite Ortsangabe erläutert die Wüste durch ihre Trockenheit und das Bild des Durstes.|3~4-6 Wüste/dürres und durstiges Land
+20.33|8:9:11|mit starker Hand~und mit ausgestrecktem~ und mit ausgegossenem|s|Hand und ausgestreckter Arm veranschaulichen die wirksame Macht des Herrschers.|8~10 Hand/Arm;9~11 stark/ausgestreckt
+20.41|5:8:12|wenn ich euch~und euch aus den Ländern~, in welche|s|Das Herausführen aus den Völkern entspricht dem Sammeln aus den Ländern.|5~9 herausführen/sammeln;8~12 Völker/Länder
+21.9-10|p|Der zweite Vers nimmt Schärfen und Schleifen in derselben Reihenfolge auf und nennt jeweils ihren Zweck.|11=4 geschärft/geschärft;13=9 geschliffen/geschliffen
+21.10|1:4:9|Damit es~damit es blitze~ Oder sollen|e|Die Schärfe verweist auf die tödliche Wirkung, der Schliff auf das Blitzen der Klinge.|4~9 geschärft/geschliffen;3~8 Schlachtung/Blitz
+21.26a|5:6:8|Hinweg~und fort~ Dies wird|s|Die beiden Befehle betreffen zwei Zeichen der Amtswürde.|6~8 Kopfbund/Krone
+21.26b|12:13:15|Das Niedrige~und das Hohe|g|Wie im Baumbild in 17,24 werden Rang und Handlung über Kreuz vertauscht.|12!14 niedrig/hoch;13!15 erhöhen/erniedrigen
+22.26a|1:3:5|Seine Priester~und entweihen~; zwischen|s|Die Missachtung der Weisung entspricht der Entweihung heiliger Dinge.|2~4 Gewalt antun/entweihen;3~5 Gesetz/heilige Dinge
+22.26b|6:10:15|zwischen Heiligem~und den Unterschied~; und vor|e|Die Priester versäumen das Unterscheiden und das Unterrichten. Die beiden Gegensatzpaare sind in umgekehrter Wertungsfolge angeordnet.|7~13 heilig/rein;8~12 unheilig/unrein;10~15 unterscheiden/kundtun
+24.17|7:9:12|binde dir~und ziehe~, und deinen|e|Kopfbund und Schuhe sollen angelegt bleiben. Die Kleidung umfasst Kopf und Füße.|7~10 Kopfbund/Schuhe;8~11 umbinden/anziehen
+25.6|6:8:10|Weil du~und mit dem Fuße~ und mit aller|e|Das Klatschen und Stampfen drücken hier Schadenfreude aus. In 6,11 begleiten die Gesten eine Klage.|7~9 klatschen/stampfen;8~10 Hand/Fuß
+23.4|12:13:15|Samaria ist~und Jerusalem|s|Die zwei gleich gebauten Sätze ordnen jeder Schwester eine Stadt zu.|12~14 Samaria/Jerusalem;13~15 Ohola/Oholiba
+26.13|3|und der Klang|s|Das Verstummen der Lieder wird durch die nicht mehr hörbaren Instrumente ergänzt.|2:4 Getön/Klang;3~5 Lieder/Lauten
+27.26|5|der Ostwind|g|Die Ruderer bringen das Schiff aufs offene Wasser. Dort tritt der zerstörerische Wind an ihre Stelle.|1~10 Wasser/Meere;4~6-7 Ruderer/Ostwind
+27.32|1:4:6|Und in ihrem Jammern~und über dich klagen~: Wer|s|Die Handlung des Klagens greift das verwandte Hauptwort Klagelied auf.|4~5 Klagelied/klagen
+28.12|17:18:20|voll von Weisheit~und vollkommen|s|Fülle und Vollkommenheit verbinden zwei Eigenschaften des Königs.|17:19 voll/vollkommen;18~20 Weisheit/Schönheit
+28.17|1:3:7|Dein Herz~du hast~; ich habe|e|Die Schönheit und der Glanz erscheinen als Anlass des Hochmuts und des Verlusts der Weisheit.|3:7 Schönheit/Glanz;2~5 Herz/Weisheit
+28.12-17|g|Was im Klagelied als vollkommene Ausstattung erscheint, wird dem König zum Verhängnis. Die Reihenfolge der beiden Eigenschaften kehrt sich um.|18=5 Weisheit/Weisheit;20=3 Schönheit/Schönheit
+29.3-9|w|Der wiederholte Anspruch des Pharao auf den Strom begründet die Ankündigung des Gerichts.|20=12 Strom/Strom;22=15 machen/machen
+29.12a|1:8:14|Und ich werde das Land~und seine Städte~, vierzig|s|Die Verödung des Landes wird auf der Ebene der Städte wiederholt.|3~9 Land/Städte;5=14 Wüste/Wüste;8:12 verwüstet/verödet
+29.12b|17:20:22|und ich werde die Ägypter~und sie in die Länder|s|Zwei Verben der Zerstreuung richten den Blick auf Menschen und Gebiete.|17:21 versprengen/zerstreuen;20~22 Nationen/Länder
+29.12-13|g|Die Sammlung der Ägypter kehrt die Zerstreuung nach der genannten Zeit um.|17!9 versprengen/sammeln;19=11 Ägypter/Ägypter;20:13 Nationen/Völker;15=7 vierzig/vierzig
+30.3|1:3:6|Denn nahe~ja, der Tag~, ein Tag|p|Die zweite Aussage wiederholt die Nähe und nennt den Tag ausdrücklich den Tag Jehovas.|2=4 nahe/nahe;3=5 Tag/Tag
+30.7|4|und seine Städte|s|Der Wechsel von Ländern zu Städten folgt demselben Muster wie in 29,12.|3~7 Länder/Städte;4:8 verwüstet/verödet
+31.4|1:2:4|Die Wasser~die Flut~; ihre|s|Das Wasser ermöglicht Wachstum. Die zweite Aussage hebt die Höhe des Baumes hervor.|1~3 Wasser/Flut;2:4 großziehen/hoch machen
+32.2|11:13:16|Einem jungen Löwen~und doch~, und du brachst|g|Dem Löwen unter den Völkern wird das Ungeheuer in den Meeren gegenübergestellt. Beide Bilder gelten dem Pharao.|11~15 junger Löwe/Seeungeheuer;12~16 Nationen/Meere
+32.7|7:9:13|ich werde die Sonne~und der Mond|s|Der bedeckten Sonne entspricht der Mond, dessen Licht ausbleibt.|7~10 Sonne/Mond;9~11-12 bedecken/nicht scheinen
+32.8|1:6:10|Alle leuchtenden~und ich werde~, spricht|f|Die Verdunkelung am Himmel bringt Finsternis über das Land.|3!8 Licht/Finsternis;4~10 Himmel/Land
+33.11|8:11:17|ich habe kein Gefallen~sondern daß~ Kehret|g|Der Tod des Gesetzlosen wird der Möglichkeit gegenübergestellt, umzukehren und zu leben. Die Frage aus 18,23 wird hier beantwortet.|10!17 Tod/leben;11=15 Gesetzloser/Gesetzloser
+33.15|1:3:5|so daß der Gesetzlose~Geraubtes~, in den Satzungen|s|Die Rückgabe des Pfandes und die Erstattung des Raubes sind konkrete Schritte der Umkehr.|1~4 Pfand/Geraubtes;2:5 zurückgeben/erstatten
+33.17|7|aber ihr Weg|g|Der Vorwurf gegen den Weg des Herrn fällt mit identischem Wortlaut auf die Sprecher zurück.|6=9 Weg/Weg;5=11 recht sein/recht sein
+34.2|15:21:25|Wehe den Hirten~Sollen die Hirten|g|Die Frage ändert das Objekt des Weidens. Die Fürsorge gilt der Herde statt den Hirten selbst.|16=25 Hirten/Hirten;20=24 weiden/weiden
+34.3|1:3:6|Ihr esset~und kleidet~, das fette|e|Fett und Wolle stehen für die zweifache Nutzung der Herde durch die Hirten.|2~5 Fett/Wolle;3~6 essen/sich kleiden
+34.4a|5:8:11|und das Kranke~und das Verwundete~, und das Versprengte|s|Dem Heilen entspricht die konkrete Versorgung einer Verletzung.|6~9 krank/verwundet;8~11 heilen/verbinden
+34.4b|12:15:19|und das Versprengte~und das Verlorene~; und mit|s|Die Hirten unterlassen sowohl die Rückführung als auch die Suche.|13~17 versprengt/verloren;15~19 zurückführen/suchen
+34.16a|1:3:6|Das Verlorene~und das Versprengte~, und das Verwundete|e|Die Zusage beginnt mit der Suche und führt zur Rückkehr der Tiere.|2~5 verloren/versprengt;3~6 suchen/zurückführen
+34.16b|7:8:11|und das Verwundete~und das Kranke~; das Fette|s|Das Verbinden der Wunden und die Stärkung der Kranken ergänzen einander.|7~10 verwundet/krank;8~11 verbinden/stärken
+34.4-16|g|Die in Vers 4 versäumten Aufgaben werden in umgekehrter Reihenfolge zugesagt. Das Verlorene steht nun am Anfang.|17=2 verloren/verloren;19=3 suchen/suchen;13=5 versprengt/versprengt;15=6 zurückführen/zurückführen;9=7 verwundet/verwundet;11=8 verbinden/verbinden;6=10 krank/krank;8~11 heilen/stärken
+34.26|5|und ich werde den Regen|p|Der zur rechten Zeit fallende Regen macht den versprochenen Segen konkret.|5=10 Segen/Segen;5~7 Segen/Regen
+35.8|4|auf deinen Hügeln|e|Das Bild der Berge weitet sich auf Hügel und Täler aus.|3~5 Berge/Hügel
+36.24|1:4:8|Und ich werde euch~und euch sammeln~ und euch in|s|Die Sammlung aus allen Ländern greift das Holen aus den Nationen auf.|1~5 holen/sammeln;4~8 Nationen/Länder
+36.26a|1:4:8|Und ich werde euch~und einen neuen Geist~; und ich|s|Das neue Herz entspricht dem neuen Geist. Die Aufforderung aus 18,31 wird zur Zusage Gottes.|1=7 geben/geben;3~5 Herz/Geist;4=6 neu/neu
+36.26b|9:13:17|und ich werde das steinerne~und euch ein|g|Die beiden Materialien veranschaulichen den Austausch des Herzens. Das Wegnehmen steht dem Geben gegenüber.|9!14 wegnehmen/geben;11=16 Herz/Herz;12~17 Stein/Fleisch
+36.35|7|und die verödeten|e|Die Wiederherstellung des Landes als Garten wird durch bewohnte Städte ergänzt.|2~8 Land/Städte;4=10 verwüstet/verwüstet
+37.6|1:3:6|Und ich werde Sehnen~und Fleisch~ und euch mit Haut|e|Der Aufbau des Körpers beginnt mit zwei aufeinander bezogenen Schritten.|3~6 Sehnen/Fleisch;1~4 legen/wachsen lassen
+37.11|13:14:16|Unsere Gebeine~und unsere Hoffnung~; wir sind|s|Die zweite Klage deutet die vertrockneten Knochen als Bild einer verlorenen Hoffnung.|14~16 Gebeine/Hoffnung;13~15 verdorrt/verloren
+37.22|13:17:23|und sie sollen nicht~und sollen sich|s|Die Verneinung der Teilung wird mit zwei politischen Begriffen wiederholt.|16=21 zwei/zwei;17~22 Nationen/Königreiche
+38.12|1:2:4|um Raub~und Beute~, um deine|s|Beide Wortgruppen verbinden das Verb mit einem verwandten Hauptwort.|1:3 rauben/erbeuten;2:4 Raub/Beute
+38.20|20:21:23|und die Berge~und die steilen~, und jede Mauer|s|Die zweite Aussage setzt das Bild der einstürzenden Landschaft fort.|21~23 Berge/steile Höhen;20~22 niedergerissen werden/einstürzen
+39.3|4|und deine Pfeile|s|Beide Hände werden entwaffnet. Bogen und Pfeile sind den entgegengesetzten Seiten zugeordnet.|1~8 schlagen/werfen;2~5 Bogen/Pfeile;3=6 Hand/Hand;4!7 links/rechts
+39.10|14:16:19|Und sie werden ihre Räuber~und ihre Plünderer~, spricht|s|Die früheren Täter werden zu Betroffenen ihrer eigenen Handlung. Die beiden verwandten Wortpaare machen die Umkehr hörbar.|14:17 berauben/plündern;16:19 Räuber/Plünderer
+40.23-27|w|Die Messformel wiederholt denselben Abstand für das südliche Tor. Es handelt sich um eine formale Parallele im Baubericht.|8=6 messen/messen;9=7 Tor/Tor;12=12 hundert/hundert;13=13 Ellen/Ellen
+41.21|3|und die auf|v|Die Form der Türpfosten am Tempel wird zum Vergleich für das Heiligtum herangezogen.|1~5 Tempel/Heiligtum
+42.17-18|w|Die Messung an den beiden entgegengesetzten Seiten ergibt denselben Wert. Die Wortfolge des Messens wechselt.|1=4 messen/messen;3!3 Norden/Süden;7=8 Rute/Rute
+43.11|11:15:19|und alle seine Formen~und alle seine Formen~; und schreibe|w|Die wiederholte Wendung über die Formen wird abwechselnd mit Satzungen und Gesetzen verbunden.|12=17 Formen/Formen;15:19 Satzungen/Gesetze
+44.23|6|und sollen ihm|e|Die Aufgaben der Priester greifen die Anklage aus 22,26 auf. Die Zuordnung folgt der Wertung der Begriffe, deren Reihenfolge wechselt.|3~10 lehren/kundtun;5~9 heilig/rein;6~8 unheilig/unrein
+45.11|6:9:12|so daß das Bath~und das Epha~; nach dem|s|Zwei unterschiedliche Maße werden jeweils durch denselben Bruchteil des Homer bestimmt.|9~12 Bath/Epha;8=11 Homer/Homer
+46.9|7:15:23|wer durch das Nordtor~und wer durch das Südtor~; er soll|g|Die Tore tauschen ihre Funktion als Eingang und Ausgang. Beide Wege führen zum jeweils gegenüberliegenden Tor.|7=16 hineingehen/hineingehen;12=20 hinausgehen/hinausgehen;10!19 Norden/Süden;15!23 Süden/Norden
+47.12a|11:13:16|deren Blätter~und deren Früchte~ Monat|s|Die anhaltende Fruchtbarkeit zeigt sich an Blättern und Früchten zugleich.|13~16 Blätter/Früchte;12~15 verwelken/ausgehen
+47.12b|25:27:29|und ihre Früchte~und ihre Blätter|e|Die Reihenfolge von Blättern und Früchten kehrt sich um. Nun wird die jeweilige Wirkung genannt.|26~28 Früchte/Blätter;27~29 Speise/Heilung
+48.31-32|w|Die Dreiergruppe von Toren wiederholt sich an der Ostseite mit anderen Stammesnamen.|7=8 Tore/Tore;8=9 drei/drei;9~3 Norden/Osten
+48.33-34|w|Süd- und Westseite teilen dieselbe Torzahl. Die drei Namen wechseln, die Formel bleibt gleich.|2~2 Süden/Westen;8=7 Tore/Tore;9=8 drei/drei
+16.12|1:4:7|und legte~und Ringe~, und setzte|e|Schmuckstück und Körperteil wechseln gemeinsam. Das Verb gilt für beide Glieder.|2~5 Reif/Ringe;4~7 Nase/Ohren
+16.46|8|und deine Schwester|g|Die zwei Schwesterstädte sind durch ihre Größe und ihre entgegengesetzte Lage unterschieden.|1=9 Schwester/Schwester;2!10 größer/kleiner;3~14 Samaria/Sodom;8!13 links/rechts;5=15 Töchter/Töchter
+16.60|7|und will dir|e|Die Erinnerung an den früheren Bund führt zur Zusage eines ewigen Bundes.|4=10 Bund/Bund;1~8 gedenken/errichten
+16.60-62|w|Die Zusage der Bundesschließung kehrt wieder und wird mit dem Erkennen Jehovas verbunden.|8=1 errichten/errichten;10=4 Bund/Bund

@@ -44,7 +44,8 @@ books=[]
 for code,title,i,count in [('Song','Hohelied',21,117),('Amos','Amos',29,146),('Hos','Hosea',27,197),('Mic','Micha',32,105),
                            ('Jer','Jeremia',23,1364),('Hab','Habakuk',34,56),('Eccl','Prediger',20,222),
                            ('Joel','Joel',28,73),('Nah','Nahum',33,47),('Zeph','Zephanja',35,53),
-                           ('Obad','Obadja',30,21),('Jonah','Jona',31,48),('Zech','Sacharja',37,211)]:
+                           ('Obad','Obadja',30,21),('Jonah','Jona',31,48),('Zech','Sacharja',37,211),
+                           ('Hag','Haggai',36,38),('Mal','Maleachi',38,55),('Ezek','Hesekiel',25,1273)]:
     root=ET.fromstring(z.read(z.namelist()[0]+'wlc/'+code+'.xml'))
     books.append((code,title,count,b[i],root))
 expand(D,b[19],ET.fromstring(z.read(z.namelist()[0]+'wlc/Prov.xml')),b[18],ET.fromstring(z.read(z.namelist()[0]+'wlc/Ps.xml')),b[17],ET.fromstring(z.read(z.namelist()[0]+'wlc/Job.xml')),b[22],ET.fromstring(z.read(z.namelist()[0]+'wlc/Isa.xml')),b[24],ET.fromstring(z.read(z.namelist()[0]+'wlc/Lam.xml')),books)
