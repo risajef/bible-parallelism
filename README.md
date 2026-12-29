@@ -13,7 +13,21 @@ Untersucht werden Parallelismen innerhalb von Versen und zwischen benachbarten V
 
 [Wörter auswählen](https://retoweber.info/bible-parallelism/#wort/H6666) · [Bibelstellen](https://retoweber.info/bible-parallelism/#verses) · [Arbeitsplan](https://retoweber.info/bible-parallelism/#plan)
 
-Die Startseite gruppiert 1.586 auswählbare Strong-Nummern aus 21 Büchern nach ihren belegten Beziehungen. Deutsch ist voreingestellt. Hebräische Wortformen können eingeblendet werden. Die Formen stammen aus den Belegen und sind keine normalisierten Wörterbucheinträge. Die deutschen Stichwörter sind kontextabhängige Kurzglossen. Die Suche liest Zuordnungen in beiden Richtungen und zählt jede Belegstelle je Gruppe einmal. Die Kategorien unterscheiden sich nach Kontext. Eine Wortgruppe wird zusammen angezeigt und nicht in ungesicherte Einzelpaare aufgelöst. Eine reine grammatische Übereinstimmung, ein Zusatz ohne Gegenstück oder das Vorkommen im selben Fragment erzeugen keine Wortbeziehung.
+Die Startseite gruppiert 1.651 auswählbare Strong-Nummern aus 24 Büchern nach ihren belegten Beziehungen. Deutsch ist voreingestellt. Hebräische Wortformen können eingeblendet werden. Die Formen stammen aus den Belegen und sind keine normalisierten Wörterbucheinträge. Die deutschen Stichwörter sind kontextabhängige Kurzglossen. Die Suche liest Zuordnungen in beiden Richtungen und zählt jede Belegstelle je Gruppe einmal. Die Kategorien unterscheiden sich nach Kontext. Eine Wortgruppe wird zusammen angezeigt und nicht in ungesicherte Einzelpaare aufgelöst. Eine reine grammatische Übereinstimmung, ein Zusatz ohne Gegenstück oder das Vorkommen im selben Fragment erzeugen keine Wortbeziehung.
+
+## 5. Mose, 2. Mose und 2. Samuel
+
+| Buch | Verse erfasst | Verse mit Zuordnung | Einzelanalysen | Verspaare |
+|---|---:|---:|---:|---:|
+| [5. Mose](data/5-mose-verse.csv) | 959 | 34 | 39 | 3 |
+| [2. Mose](data/2-mose-verse.csv) | 1.213 | 33 | 30 | 5 |
+| [2. Samuel](data/2-samuel-verse.csv) | 695 | 30 | 32 | 2 |
+
+Die Versverzeichnisse sind vollständig. Die 111 fachlich ungeprüften Analysen konzentrieren sich auf Lieder, Segenssprüche und Klagen. Sie enthalten 226 Wortpaare und vier Beziehungen mit Wortgruppen. Die Suche akzeptiert etwa „5. Mose 32,1“, „Dtn 32,1“ und „2Sam 22,29“. Sie folgt der Elberfelder Zählung. So steht Davids Klage um Absalom in 2. Samuel 18,33 (MT 19,1).
+
+* In 2. Mose 15,13 führt Gott das Volk durch seine [Güte](https://retoweber.info/bible-parallelism/#wort/H2617) und durch seine Stärke. Die beiden Eigenschaften übernehmen dieselbe Rolle in der Beschreibung der Rettung.
+* In 5. Mose 30,19 entspricht Leben dem Segen und Tod dem Fluch. Innerhalb der beiden Reihen stehen jeweils Gegensätze.
+* In 2. Samuel 22,15 erscheint der Blitz als Gegenstück zu den Pfeilen im ersten Versglied.
 
 ## Haggai, Maleachi und Hesekiel
 
@@ -142,7 +156,7 @@ Die Eingaben stehen in psalm-details.txt, psalm-paare.txt und psalm-lexikon.txt.
 
 ### Weitere Bücher
 
-Vorgesehen sind 5. Mose, 2. Mose und 2. Samuel. Die Reihenfolge richtet sich nach dem erwarteten Ertrag aus dichterischen Passagen und der Vielfalt der Parallelformen. Die Liste beschreibt den Plan, es läuft kein automatischer Folgeauftrag.
+Vorgesehen sind 1. Mose, 4. Mose und Richter. Die Reihenfolge richtet sich nach dem erwarteten Ertrag aus dichterischen Passagen und der Vielfalt der Parallelformen. Die Liste beschreibt den Plan, es läuft kein automatischer Folgeauftrag.
 
 ## Sprüche 1–31
 

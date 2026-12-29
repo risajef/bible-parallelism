@@ -1,0 +1,42 @@
+28.3|3|und gesegnet|e|Die Segensformel umfasst Stadt und Feld als Lebensräume.|1=4 gesegnet/gesegnet;3~6 Stadt/Feld
+28.6|3|und gesegnet|e|Die gegenläufigen Bewegungen schließen alle Wege des Tages ein.|1=4 gesegnet/gesegnet;3!6 Eingang/Ausgang
+28.16|3|und verflucht|e|Die Fluchformel erfasst dieselben Orte wie der Segen in Vers 3.|1=4 verflucht/verflucht;3~6 Stadt/Feld
+28.19|3|und verflucht|e|Eingang und Ausgang stehen beide unter dem Fluch.|1=4 verflucht/verflucht;3!6 Eingang/Ausgang
+28.3-16|g|Bei identischen Orten und identischem Satzbau wechselt allein die Wertung.|1!1 gesegnet/verflucht;3=3 Stadt/Stadt;6=6 Feld/Feld
+28.6-19|g|Die Wiederkehr der Bewegungen hebt den Wechsel zwischen Segen und Fluch hervor.|1!1 gesegnet/verflucht;3=3 Eingang/Eingang;6=6 Ausgang/Ausgang
+30.15|5:8:12|das Leben~und den Tod~ vorgelegt|g|Die beiden Wortpaare verbinden das Geschick des Menschen mit dem Gegensatz von Leben und Tod.|6!10 Leben/Tod;8!12 Glück/Unglück
+30.19|8:11:13|Das Leben~den Segen~ So wähle|p|Segen und Fluch deuten die zuvor genannten Möglichkeiten Leben und Tod.|8~12 Leben/Segen;9~13 Tod/Fluch
+32.1|3|und die Erde|s|Himmel und Erde sind die beiden angerufenen Zeugen. Zwei Hörverben eröffnen die Glieder.|1:4 horchen/hören;2~5 Himmel/Erde;3~6 reden/Worte
+32.2a|1:3:6|Es träufle~es fließe~, wie Regenschauer|s|Lehre und Rede werden mit zwei Formen lebensspendender Feuchtigkeit verglichen.|1~4 träufeln/fließen;2~5 Regen/Tau;3~6 Lehre/Rede
+32.2b|7:9:12|wie Regenschauer~und wie Regengüsse|s|Zwei Bezeichnungen für Niederschlag stehen neben zwei Ausdrücken für den Pflanzenwuchs.|7:10 Regenschauer/Regengüsse;9~12 Gras/Kraut
+32.3|4|Gebet|e|Auf das Ausrufen des Namens folgt die Aufforderung an die Hörer, Gott zu ehren.|3~7 Jehova/Gott
+32.4a|1:3:7|Der Fels~denn alle~ Ein Gott|b|Die Gerechtigkeit aller Wege begründet das Urteil über Gottes Tun.|3~6 Tun/Wege;2~7 vollkommen/recht
+32.4b|8:11:14|Ein Gott~gerecht und gerade|s|Die Verlässlichkeit Gottes wird durch zwei Ausdrücke für Rechtschaffenheit entfaltet.|9~12 Treue/gerecht;10-11~13 ohne Trug/gerade
+32.7a|1:3:7|Gedenke~merket~; frage|s|Erinnern und aufmerksames Betrachten gelten den vergangenen Generationen.|1~4 gedenken/aufmerken;2~5 Tage/Jahre;3~6-7 Vorzeit/von Geschlecht zu Geschlecht
+32.7b|8:10:13|frage deinen Vater~deine Ältesten|e|Das Fragen des Vaters wird auf die Ältesten ausgeweitet. Die Antworten stehen in parallelen Verben.|9~11 Vater/Älteste;10:12 kundtun/sagen
+32.9|4|Jakob|s|Jakob nimmt die Bezeichnung Volk auf. Das Erbteil erläutert das Bild des zugeteilten Anteils.|4~5 Volk/Jakob;2~7 Teil/Erbteil
+32.10|1:3:6|Er fand~und in der Öde~; er umgab|p|Die zweite Ortsangabe macht die Wüste durch das Geheul hörbar.|3:6 Wüste/Wildnis
+32.11|7:9:12|seine Flügel~sie trägt|e|Aus dem Aufnehmen wird das Tragen. Die Schwingen greifen das Bild der Flügel auf.|8:12 Flügel/Schwingen;9~10 aufnehmen/tragen
+32.11-12|v|Die Fürsorge des Adlers veranschaulicht die Führung durch Jehova.|1~1 Adler/Jehova;10~3 tragen/leiten
+32.15|7:9:12|Und er verließ~und verachtete|s|Der Schöpfer und der rettende Fels sind zwei Bezeichnungen für den Verlassenen.|7~10 verlassen/verachten;8~11 Gott/Fels
+32.18|3|und vergaßest|s|Der Fels wird als Ursprung des Lebens angeredet. Die zweite Aussage führt das Bild der Geburt weiter.|1~5 Fels/Gott;2~6 zeugen/gebären;3:4 vernachlässigen/vergessen
+32.21|6|so will auch|g|Beide Verben kehren mit vertauschten Rollen wieder. Dem Nicht-Gott entspricht das Nicht-Volk.|2=8 zur Eifersucht reizen/zur Eifersucht reizen;5=13 erbittern/erbittern;3-4~9-10 Nicht-Götter/Nicht-Volk
+32.25|1:3:5|Draußen~und in den Gemächern~: den Jüngling|e|Äußere Bedrohung und innerer Schrecken lassen keinen geschützten Ort übrig.|1~4 draußen/in den Gemächern;3~5 Schwert/Schrecken
+32.30a|1:4:7|Wie könnte~und zwei~, wäre|k|Die Zahl der Verfolger verdoppelt sich, die Zahl der Gejagten verzehnfacht sich.|2:6 jagen/in die Flucht treiben;3~5 einer/zwei;4~7 tausend/zehntausend
+32.30b|8:12:14|wäre es~und Jehova|s|Das Preisgeben erläutert das Bild vom Verkauf. Der Gottesname identifiziert den Fels.|11~13 Fels/Jehova;12~14 verkaufen/preisgeben
+32.32|7:9:12|ihre Beeren~bitter sind|s|Bitterkeit und Gift charakterisieren die Frucht desselben Weinstocks.|7~10 Beeren/Trauben;9~11 Gift/bitter
+32.33|3|und grausames|s|Die Übersetzung wiederholt Gift, während im Hebräischen zwei Bezeichnungen stehen.|1:4 Gift/Gift;2~5 Drachen/Nattern
+32.39a|10:11:12|Ich töte~und ich mache~, ich zerschlage|g|Die beiden gegensätzlichen Handlungen haben denselben Sprecher.|11!12 töten/lebendig machen
+32.39b|13:13:15|ich zerschlage~und ich heile~; und niemand|g|Die Gegenbewegung zur Verletzung ist die Heilung.|13!15 zerschlagen/heilen
+32.42|1:3:6|Meine Pfeile~und mein Schwert~ mit dem Blute|s|Die Waffen erscheinen als Trinkende und Essende. Blut und Fleisch ergänzen das Bild.|2~4 Pfeile/Schwert;1~5 berauschen/fressen;3~6 Blut/Fleisch
+33.2|2:4:7|Jehova ist~und ist ihnen~; er ist|e|Das Kommen vom Sinai wird im zweiten Glied als Aufgehen von Seir geschildert.|3~6 Sinai/Seir;4~5 kommen/aufgehen
+33.9|14:16:18|Denn sie haben~und deinen Bund|s|Die hebräische Wortfolge wechselt von Verb und Objekt zu Objekt und Verb. Das Wort wird als Bund aufgenommen.|15:18 beachten/bewahren;16~17 Wort/Bund
+33.10a|1:3:5|Sie werden~und Israel~; sie werden|s|Zwei Volksnamen entsprechen zwei Bezeichnungen der göttlichen Weisung.|3~5 Jakob/Israel;2~4 Rechte/Gesetz
+33.10b|6:8:11|sie werden Weihrauch~und Ganzopfer|e|Das gemeinsame Verb verbindet zwei Opferhandlungen.|7~9 Weihrauch/Ganzopfer
+33.14|3|und vom Köstlichsten der Triebe|s|Sonne und Monde bezeichnen unterschiedliche Rhythmen des Wachstums.|1=4 Köstlichstes/Köstlichstes;2~5 Erträge/Triebe;3~6 Sonne/Monde
+33.16|7:9:12|Es komme~und auf den Scheitel|s|Der Scheitel bezeichnet das Haupt genauer. Joseph wird durch seine Stellung unter den Brüdern beschrieben.|8:10 Haupt/Scheitel;9~11 Joseph/Abgesonderter
+33.18|3:5:7|Freue dich~und du, Issaschar|e|Die gemeinsame Freude gilt dem Auszug des einen und den Zelten des anderen Stammes.|4~6 Sebulon/Issaschar;5~7 Auszug/Zelte
+33.19|8:11:14|denn sie werden~und die verborgenen|e|Der Fülle der Meere entsprechen die verborgenen Schätze des Sandes.|10~14 Meere/Sand;9~13 Fülle/Schätze
+33.26|4:6:8|der auf den Himmeln~und in seiner Hoheit|s|Die Wolken führen das Bild des Fahrens am Himmel weiter.|5~8 Himmel/Wolken
+33.27|1:3:6|Deine Wohnung~und unter dir~; und er|e|Wohnung und tragende Arme veranschaulichen dauerhaften Schutz.|1~5 Wohnung/Arme;3~6 Urzeit/ewig
+33.29|8:9:12|den Schild~und der das Schwert~ Und es|e|Schild und Schwert stellen zwei Seiten des göttlichen Beistands dar.|8~11 Schild/Schwert;9~12 Hilfe/Hoheit

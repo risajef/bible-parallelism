@@ -1,0 +1,35 @@
+1.12|4:5:7|also mehrte~und also~; und es|s|Die wiederholte Folge der Bedrückung wird als Zunahme und Ausbreitung beschrieben.|5:7 sich mehren/sich ausbreiten
+3.7|3:9:14|Gesehen~und sein Geschrei~; denn|s|Gott sieht das Elend und hört den Schrei. Die zwei Wahrnehmungen beziehen sich auf dieselbe Not.|4~12 sehen/hören;6~11 Elend/Geschrei
+6.6|7:11:14|und ich werde euch~und werde euch erretten~ und euch erlösen|s|Die Befreiung wird als Herausführen aus der Lastarbeit und als Rettung aus dem Dienst angekündigt.|7~12 herausführen/erretten;10~14 Lastarbeiten/Dienst
+13.21|4:8:13|des Tages~und des Nachts~, damit|e|Die Führung passt sich der Tageszeit an. Bei Nacht wird das Licht ausdrücklich genannt.|4!9 Tag/Nacht;5=10 Säule/Säule;6~11 Wolke/Feuer;7~12 leiten/leuchten
+13.22|5|noch des Nachts|e|Die gemeinsame Verneinung umfasst beide Erscheinungen und den ganzen Tageslauf.|3=6 Säule/Säule;4~7 Wolke/Feuer;5!8 Tag/Nacht
+13.21-22|w|Die zweite Aussage bekräftigt, dass die für Tag und Nacht beschriebene Führung anhält.|6=4 Wolke/Wolke;11=7 Feuer/Feuer;4=5 Tag/Tag;9=8 Nacht/Nacht
+14.13|16:21:27|denn die Ägypter~die werdet|g|Das zweimalige Sehen trennt den heutigen Anblick von der Zukunft ohne die Verfolger.|18=24 sehen/sehen;21~27 heute/ewiglich
+14.14|3|und ihr|g|Dem Handeln Jehovas entspricht das Stillsein des Volkes.|2~5 streiten/still sein
+15.1-21|w|Mirjam greift den Anfang des Liedes auf. Aus dem eigenen Singen wird die Aufforderung an die anderen.|12=4 singen/singen;17=9 Roß/Roß;18=10 Reiter/Reiter;19=11 stürzen/stürzen;20=12 Meer/Meer
+15.2|7:9:12|dieser ist~meines Vaters Gott|s|Das eigene Bekenntnis wird durch die Beziehung zur vorigen Generation erweitert. Zwei Verben beschreiben das Lob.|8~10 Gott/Gott;9:12 verherrlichen/erheben
+15.3|3|Jehova sein|w|Der Name eröffnet beide Aussagen und verbindet das Kriegerbild mit der Namensnennung.|1=4 Jehova/Jehova
+15.4|5|und die Auserlesenen|p|Der Blick wechselt von der Streitmacht zu ihren besten Kämpfern und vom Meer zum Schilfmeer.|3~7 Heeresmacht/Wagenkämpfer;4~8 stürzen/versinken;5=9 Meer/Meer
+15.5|2|sie sind|e|Die erste Zeile blickt auf die Fluten, die zweite folgt den Versinkenden in die Tiefe.|1~4 Fluten/Tiefen;2~3 bedecken/hinunterfahren
+15.5-10|s|Die zweite Beschreibung des Untergangs ersetzt den Stein durch Blei. Das Bedecken bleibt in beiden Versen erhalten.|2=3 bedecken/bedecken;6~6 Stein/Blei;3~5 hinunterfahren/versinken
+15.6|4|deine Rechte|p|Das wiederholte Bild der rechten Hand wird durch ihre Wirkung auf den Feind konkret.|1=5 Rechte/Rechte;2=6 Jehova/Jehova
+15.7|4|du ließest|e|Auf das Niederreißen folgt ein Feuerbild. Die Gegner sind darin so leicht zu vernichten wie Stoppeln.|3~7 niederreißen/verzehren
+15.8a|1:4:8|Und durch~es standen~, es gerannen|s|Die aufgetürmten Wasser werden mit einem Damm verglichen.|3~5 sich türmen/stehen;4~8 Wasser/Strömungen
+15.8b|5:8:12|es standen~es gerannen|k|Die stehenden Strömungen erscheinen im nächsten Bild geradezu erstarrt.|8~10 Strömungen/Fluten;5~9 stehen/gerinnen
+15.9|9:10:12|ich will mein Schwert~meine Hand|e|Der Feind nennt erst die Waffe und dann die Hand, die sie führt.|10~12 Schwert/Hand
+15.10|4|sie sanken|s|Das Meer erscheint als gewaltiges Wasser. Das Sinken wie Blei zeigt die Wirkung des Bedeckens.|4~7 Meer/Wasser;3~5 bedecken/sinken
+15.11|4|Wer ist dir gleich, herrlich|w|Die zweite Frage greift die erste auf und führt die Gründe für die Unvergleichlichkeit aus.|1=5 wer/wer;2=6 wie du/wie du
+15.13|5|hast es durch|s|Die beiden Verben des Führens verbinden Güte und Stärke als Eigenschaften desselben Handelnden.|1:6 leiten/führen;2~7 Güte/Stärke
+15.14|3|Angst ergriff|p|Die allgemeine Aussage über das Beben der Völker wird am Beispiel Philistäas erläutert.|2~6 Völker/Bewohner;3~4 beben/Angst
+15.15|1:4:8|Da wurden~die Starken~; es verzagten|s|Die führenden Männer zweier Völker reagieren gleichermaßen mit Angst.|3~5 Fürsten/Starke;4~6 Edom/Moab;2~8 bestürzt sein/Beben
+15.16|9:12:17|bis hindurchzog dein~bis hindurchzog das|p|Die wiederholte Zeitangabe bestimmt das Volk durch seine Zugehörigkeit zu Gott.|10=14 hindurchziehen/hindurchziehen;11=15 Volk/Volk
+15.17|5:8:12|die Stätte~das Heiligtum|s|Das Heiligtum benennt die Wohnstätte genauer. Die Hände führen das Bild des Herstellens aus.|5~9 Stätte/Heiligtum;7:11 machen/bereiten;8~10 Jehova/Herr
+19.4|6:10:13|wie ich euch getragen~und euch zu mir|f|Das zweite Glied nennt das Ziel des Tragens auf Adlerflügeln.|6~11 tragen/bringen
+20.5|1:3:5|Du sollst~und ihnen~; denn|e|Der kultischen Geste des Niederbeugens entspricht der Dienst.|2~5 sich niederbeugen/dienen
+20.5-6|g|Auf die Rede von denen, die Gott hassen, folgt die Zusage an die Liebenden. Die Reichweite der Güte wird durch die Tausende hervorgehoben.|21!4 hassen/lieben;18,20~3 drittes und viertes Glied/Tausende
+21.24a|1:3:6|Auge um Auge~Zahn um Zahn~, Hand|s|Die gleiche Rechtsformel wird auf zwei Verletzungen am Kopf angewandt.|1~4 Auge/Zahn;2=5 um/um
+21.24b|7:9:12|Hand um Hand~Fuß um Fuß|s|Der zweite Fall wechselt das Gliedmaß und behält das Maß des Ausgleichs bei.|7~10 Hand/Fuß
+21.25|1:3:6|Brandmal~Wunde um~, Strieme|s|Das Muster des Ausgleichs gilt auch für unterschiedliche Verletzungsarten.|1~4 Brandmal/Wunde
+33.19|12:15:19|und ich werde begnadigen~und werde mich erbarmen|s|Die gleich gebauten Sätze verbinden Gnade und Erbarmen. Jedes Verb wird im eigenen Glied wiederholt.|12:16 begnadigen/sich erbarmen;15:19 begnadigen/sich erbarmen
+34.6-7|e|Das Bekenntnis zur Güte wird durch die Aussage über ihre Dauer und das Vergeben ausgeführt.|14=2 Güte/Güte
+40.38|1:6:10|Denn die Wolke~und des Nachts~ vor den Augen|e|Die Wolke am Tag und das Feuer bei Nacht greifen am Ende des Buches die Führung aus 13,21 auf.|2~7 Wolke/Feuer;6!9 Tag/Nacht

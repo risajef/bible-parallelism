@@ -13,3 +13,4 @@
 6674=schmutzig
 3972=etwas 2938=kosten
 2724=Trockenes 4397=Bote 3878=Levi 1698=Pest 7269=Zittern
+7256=vierte_Generation 8029=dritte_Generation

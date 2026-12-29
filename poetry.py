@@ -40,7 +40,7 @@ def add_book(data,code,title,count,book,root):
         fragment['ebene']='Fragment'
         data.append(dict(mt=key,stelle=f'{title} {k[0]},{k[1]}'+('–'+str(end[1]) if end else ''),a=a,b=b,
                          typ=types[t],grund=note,sicherheit=conf,methode=method,paare=links+[fragment]))
-    for line in open(title.lower()+'.txt'):
+    for line in open(title.lower().replace('. ','-')+'.txt'):
         name,*items=line.strip().split('|')
         suffix=name[-1] if name[-1] in 'ab' else ''
         name=name.rstrip('ab')
@@ -81,7 +81,7 @@ def add_book(data,code,title,count,book,root):
         if any('–' not in key for key in index[k]) or k==(1,1):continue
         if code=='Amos' and k[0]==7 and 10<=k[1]<=17:continue
         if code=='Hos' and k[0] in (1,3):continue
-        if code in ('Obad','Jonah','Zech','Hag','Mal','Ezek'):continue
+        if code in ('Obad','Jonah','Zech','Hag','Mal','Ezek','Deut','Exod','2Sam'):continue
         if code=='Jer':
             c,n=k
             if c in (26,27,28,29,32,34,35,36,37,38,39,40,41,42,43,44,45,52):continue
@@ -100,7 +100,7 @@ def add_book(data,code,title,count,book,root):
         structural(A,B,links)
         if conf=='niedrig' and (len(words)>16 or not links):continue
         add(k,a,b,A,B,t,note,links,'Regelgestützt',conf)
-    with open('data/'+title.lower()+'-verse.csv','w',encoding='utf-8-sig',newline='') as f:
+    with open('data/'+title.lower().replace('. ','-')+'-verse.csv','w',encoding='utf-8-sig',newline='') as f:
         out=csv.writer(f,delimiter=';')
         out.writerow(['Elb1905','MT','Elberfelder 1905','Zuordnungen'])
         for (c,n),text in de.items():

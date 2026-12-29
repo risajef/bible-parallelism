@@ -144,16 +144,17 @@ for code,title,count,chapters in [('Song','Hohelied',117,8),('Amos','Amos',146,9
                                  ('Jer','Jeremia',1364,52),('Hab','Habakuk',56,3),('Eccl','Prediger',222,12),
                                  ('Joel','Joel',73,3),('Nah','Nahum',47,3),('Zeph','Zephanja',53,3),
                                  ('Obad','Obadja',21,1),('Jonah','Jona',48,4),('Zech','Sacharja',211,14),
-                                 ('Hag','Haggai',38,2),('Mal','Maleachi',55,4),('Ezek','Hesekiel',1273,48)]:
-    verses=rows(title.lower()+'-verse')
+                                 ('Hag','Haggai',38,2),('Mal','Maleachi',55,4),('Ezek','Hesekiel',1273,48),
+                                 ('Deut','5. Mose',959,34),('Exod','2. Mose',1213,40),('2Sam','2. Samuel',695,24)]:
+    verses=rows(title.lower().replace('. ','-')+'-verse')
     lookup={v['Elb1905']:v for v in verses}
     assert len(lookup)==len({v['MT'] for v in verses})==count
     records=[r for r in data if r['mt'].startswith(code+'.')]
-    assert {int(v.split(',')[0].split()[1]) for v in lookup}==set(range(1,chapters+1))
-    if code!='Jer':
-        assert {int(r['stelle'].split(',')[0].split()[1]) for r in records}==set(range(1,chapters+1))
+    assert {int(v.split(',')[0].split()[-1]) for v in lookup}==set(range(1,chapters+1))
+    if code not in ('Jer','Deut','Exod','2Sam'):
+        assert {int(r['stelle'].split(',')[0].split()[-1]) for r in records}==set(range(1,chapters+1))
     for r in records:
-        c,n,*tail=map(int,re.findall(r'\d+',r['stelle']))
+        c,n,*tail=map(int,re.findall(r'\d+',r['stelle'][len(title):]))
         vs=[lookup[f'{title} {c},{v}'] for v in [n,*tail]]
         assert all(r['mt'] in v['Zuordnungen'].split(', ') for v in vs)
         assert r['mt'].split('–')[0].rstrip('ab')==vs[0]['MT']
@@ -196,3 +197,6 @@ for book,ref,mt in [('hesekiel','Hesekiel 20,45','Ezek.21.1'),('maleachi','Malea
     assert next(v['MT'] for v in rows(book+'-verse') if v['Elb1905']==ref)==mt
 for key in ('Ezek.18.31','Ezek.36.26a','Ezek.11.19a'):
     assert any([p[s]['wort'][0]['strong'] for s in 'ab']==['H3820','H7307'] for p in byref[key]['paare'][:-1])
+
+for key,stelle in [('Deut.32.1','5. Mose 32,1'),('Exod.15.13','2. Mose 15,13'),('2Sam.19.1','2. Samuel 18,33')]:
+    assert byref[key]['stelle']==stelle

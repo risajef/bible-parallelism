@@ -1,0 +1,34 @@
+1.19|5|Wie sind|s|Die Klage über Israels Zierde mündet in den Kehrvers über die gefallenen Helden.|5~7 erschlagen/fallen
+1.20a|1:3:7|Berichtet~verkündet~ daß sich|s|Das Verbot der Nachricht wird für zwei Philisterstädte ausgesprochen.|2:5 berichten/verkünden;3~7 Gath/Askalon
+1.20b|8:11:15|daß sich~daß nicht frohlocken|s|Die zwei Bezeichnungen meinen hier dieselben Frauen.|9:13 sich freuen/frohlocken;10=14 Töchter/Töchter;11~15 Philister/Unbeschnittene
+1.22|5:9:14|wich Jonathans~und Sauls|s|Bogen und Schwert stehen für den Erfolg der beiden Krieger.|5~10 Bogen/Schwert;6~11 Jonathan/Saul;8:13 zurückweichen/zurückkehren
+1.23|9:10:12|sie waren schneller~stärker|s|Adler und Löwen verkörpern die beiden Fähigkeiten der Krieger.|9~11 Adler/Löwen;10~12 schnell/stark
+1.24|6:9:14|der euch~der goldenen|e|Zum kostbaren Stoff tritt der Schmuck auf den Kleidern.|7~12 Karmesin/Gold
+1.25|5|Wie ist Jonathan|p|Die Klage über die Helden verengt sich auf Jonathan.|3~6 Helden/Jonathan;2~9 fallen/erschlagen
+1.27|3|und umgekommen|s|Mit den Helden gehen auch die Waffen des Kampfes verloren.|2:4 fallen/umkommen;3~5 Helden/Rüstzeuge
+1.19-25|w|Das Ende der ersten Strophe kehrt am Anfang der späteren Klage wieder.|7=2 fallen/fallen;8=3 Helden/Helden
+1.25-27|w|Der Refrain eröffnet auch den Schluss des Liedes.|2=2 fallen/fallen;3=3 Helden/Helden
+3.34|1:3:7|Deine Hände~und nicht~ Wie man|s|Die freien Hände und Füße Abners machen seinen Tod zum Rätsel.|1~4 Hände/Füße;3~6 gebunden/Fesseln
+7.14|1:4:8|Ich will~und er soll~ so daß|e|Die Zusage stellt die beiden Seiten der Verwandtschaft einander gegenüber.|4~8 Vater/Sohn;2=6 sein/sein
+18.33|11:12:15|Mein Sohn Absalom~Mein Sohn, mein~ Wäre ich|k|David verdoppelt in der zweiten Anrede das Wort Sohn.|11=13 Sohn/Sohn;12=15 Absalom/Absalom
+22.5|4|die Ströme|s|Die Gefahr erscheint zweimal als bedrohliche Wassermasse.|3~5 Wogen/Ströme;4~6 Tod/Belial
+22.6|3|es ereilten|s|Die Bilder des Gefangenseins verbinden Unterwelt und Tod.|1~5 Bande/Fallstricke;2~6 Scheol/Tod
+22.7a|1:4:7|In meiner~und ich rief~ und er hörte|w|Der wiederholte Ruf gilt demselben Adressaten.|3=7 rufen/rufen;4~6 Jehova/Gott
+22.7b|8:10:12|und er hörte~und mein Schrei|s|Vom Hören Gottes wechselt der Blick zum Schrei des Beters.|10~11 Stimme/Schrei;8~12 hören/Ohren
+22.8|1:3:7|Da wankte~die Grundfesten~ weil er|s|Das Beben umfasst beide Pole der Schöpfung.|1=7 wanken/wanken;2:6 beben/zittern;3~5 Erde/Himmel
+22.14|4|und der Höchste|s|Das Donnern wird als Stimme des Höchsten gedeutet.|4~5 Jehova/Höchster;1~7 donnern/Stimme
+22.15|3|seinen Blitz|s|Der Blitz nimmt die Stelle der Pfeile ein. Beide bringen die Gegner auseinander.|2~4 Pfeile/Blitz;3~5 zerstreuen/verwirren
+22.18|1:3:4|Er errettete~von meinen Hassern~ denn sie|s|Die Feinde werden durch ihre Haltung zum Sprecher beschrieben.|2:4 Feind/Hasser
+22.21|3|nach der Reinheit|s|Reine Hände veranschaulichen gerechtes Handeln. Die Verben rahmen das Paar.|1:6 vergelten/erstatten;3~4 Gerechtigkeit/Reinheit
+22.26|3|gegen den vollkommenen|s|In beiden Gliedern spiegelt Gottes Handeln die Haltung des Menschen.|2~6 gütig/vollkommen;3~7 gütig handeln/vollkommen handeln
+22.27|3|und gegen den|g|Die gleich gebauten Glieder stellen gegensätzliche Haltungen gegenüber.|2!5 rein/verkehrt;3~6 rein handeln/entgegenstreiten
+22.28|4|aber deine Augen|g|Die Rettung der Niedrigen steht der Erniedrigung der Hochmütigen gegenüber.|3!7 elend/hochmütig;4~8 retten/erniedrigen
+22.29|4|und Jehova|p|Das Bild der Leuchte wird als Handeln an der Finsternis des Beters entfaltet.|3~6 Leuchte/erhellen;4=5 Jehova/Jehova
+22.30|4|mit meinem Gott|s|Schar und Mauer sind zwei Hindernisse, die der Beter mit Gott überwindet.|3~6 anrennen/überspringen;4~7 Schar/Mauer
+22.32|5|und wer|s|Zwei rhetorische Fragen setzen den Fels als Bild für Gott ein.|3~7 Gott/Fels;5~9 Jehova/Gott
+22.35|3|und meine Arme|p|Das Spannen des Bogens zeigt eine im Kampf erlernte Fertigkeit.|2~7 Hände/Arme;3~5 Streit/Bogen
+22.43|3|wie Straßenkot|s|Der besiegte Gegner wird mit zwei Stoffen am Boden verglichen.|2~4 Staub/Straßenkot;1:6 zermalmen/zertreten;3~5 Erde/Straßen
+22.47|4|Und erhoben|k|Der zweite Lobpreis erweitert das Bild des Felsens um das Heil.|3~5 preisen/erheben;4=7 Fels/Fels
+22.50|5|und Psalmen|s|Das Lob Jehovas wird im Singen für seinen Namen hörbar.|3:7 preisen/Psalmen singen;4~6 Jehova/Name
+23.2|4|und sein Wort|s|Geist und Wort stehen für den göttlichen Ursprung der Rede Davids.|1~5 Geist/Wort;3~7 reden/Zunge
+23.3|1:3:7|Es hat gesprochen~der Fels~ Ein Herrscher|s|Der Titel Fels Israels nimmt Gott Israels wieder auf.|1:5 sprechen/reden;2~6 Gott/Fels;3=7 Israel/Israel

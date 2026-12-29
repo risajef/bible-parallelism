@@ -10,7 +10,7 @@ let names,rows,view='words',chosen='H6666',limit=20,groups=[],options=[]
 const index=new Map(),forms=new Map()
 function prepare(){
  for(const r of rows){
-  const book=r.mt.split('.')[0],c=r.stelle.match(/\d+/)[0]
+  const book=r.mt.split('.')[0],c=r.stelle.match(/(\d+),/)[1]
   r.book=book;r.chap=book+'.'+c
   r.refs=r.stelle.split(',')[1].split('–')
   for(const p of r.pairs){
@@ -50,6 +50,9 @@ function suggest(all=false){
  $('options').hidden=false
 }
 const books=[
+ ['Deut','5. Mose',34,'959','5mose|5mos|deut|dtn|deuteronomium'],
+ ['Exod','2. Mose',40,'1.213','2mose|2mos|exod|ex|exodus'],
+ ['2Sam','2. Samuel',24,'695','2samuel|2sam'],
  ['Hag','Haggai',2,'38','haggai|hag'],
  ['Mal','Maleachi',4,'55','maleachi|mal'],
  ['Ezek','Hesekiel',48,'1.273','hesekiel|hes|ezechiel|ezekiel|ezek|ez'],
@@ -141,7 +144,7 @@ function wordView(){
  $('result').innerHTML=html
 }
 function verseView(){
- const s=norm($('passage').value.trim()),match=/^(?:([a-zäöü]+)\.?\s*)?(\d+)(?:[,.:]\s*(\d+))?$/.exec(s)
+ const s=norm($('passage').value.trim()),match=/^(?:([25]?[a-zäöü]+)\.?\s*)?(\d+)(?:[,.:]\s*(\d+))?$/.exec(s.replace(/^([25])\.?\s*(?=[a-zäöü])/,'$1'))
  const ref=match&&(!match[1]||aliases.has(match[1]))?match:null
  if(ref&&aliases.get(ref[1])==='Obad'&&!ref[3]){
   ref[3]=ref[2]
@@ -207,7 +210,7 @@ $('query').onkeydown=e=>{
 $('lookup').onsubmit=e=>{e.preventDefault();if(!$('options').hidden&&options.length)choose(options[0])}
 $('filters').onchange=e=>{if(e.target.id==='book')chapters();limit=20;render()}
 $('passage').oninput=()=>{limit=20;render()}
-fetch('data/suche.json?v=propheten5').then(res=>res.json()).then(data=>{
+fetch('data/suche.json?v=lieder1').then(res=>res.json()).then(data=>{
  ;[names,rows]=data
  prepare();chapters()
  $('totals').innerHTML=books.map(([k,title,ch,v])=>{
